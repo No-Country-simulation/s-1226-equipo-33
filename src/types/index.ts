@@ -1,0 +1,70 @@
+export interface EnergyAnalysisRequest {
+  consumo_kwh: number;
+  uso_horario_pico: boolean;
+  cantidad_equipos: number;
+  tipo_inmueble: 'Casa' | 'Departamento' | 'PH' | 'Local comercial';
+  horas_alto_consumo: number;
+}
+
+export interface EnergyAnalysisResponse {
+  id: string;
+  fecha: string;
+  categoria: 'Eficiente' | 'Moderado' | 'Ineficiente';
+  probabilidad: number;
+  recomendaciones: string[];
+  costo_estimado_mensual: number;
+  consumo_kwh: number;
+}
+
+export interface EnergyAnalysis extends EnergyAnalysisResponse {}
+
+export interface FormFieldError {
+  field: keyof EnergyAnalysisRequest;
+  message: string;
+}
+
+export interface ValidationErrors {
+  [key: string]: string;
+}
+
+export interface MockAnalysisData {
+  request: EnergyAnalysisRequest;
+  response: EnergyAnalysisResponse;
+}
+
+export interface ChartDataPoint {
+  fecha: string;
+  consumo_kwh: number;
+  costo_estimado_mensual: number;
+  categoria: string;
+}
+
+export interface PeriodComparison {
+  periodo1: {
+    inicio: string;
+    fin: string;
+    consumo_promedio: number;
+    costo_promedio: number;
+  };
+  periodo2: {
+    inicio: string;
+    fin: string;
+    consumo_promedio: number;
+    costo_promedio: number;
+  };
+  diferencia_consumo: number;
+  diferencia_costo: number;
+}
+
+export interface CSVRow {
+  consumo_kwh: string;
+  uso_horario_pico: string;
+  cantidad_equipos: string;
+  tipo_inmueble: string;
+  horas_alto_consumo: string;
+}
+
+export interface CSVProcessResult {
+  success: EnergyAnalysisResponse[];
+  errors: { row: number; error: string; data: CSVRow }[];
+}
