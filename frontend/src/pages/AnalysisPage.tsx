@@ -12,7 +12,6 @@ import {
   FORM_FIELD_HELP,
   PROPERTY_TYPES,
   REFERENCE_RATE,
-  DISTRIBUIDORAS,
   APPLIANCE_CONSUMPTION_GUIDE,
 } from '../constants';
 import { formatCurrency } from '../utils/helpers';
@@ -90,16 +89,20 @@ export function AnalysisPage() {
         horas_alto_consumo: Number(formData.horas_alto_consumo),
       };
       
-      const result = await api.analyze(request);
-      storage.addAnalysis(result);
+      if (USE_MOCKS) {
+        const result = await api.analyze(request);
+        storage.addAnalysis(result);
+        navigate(`/resultados/${result.id}`);
+      } else {
+        const result = await api.preview(request);
+        navigate('/resultados', { state: { draft: { input: request, result } } });
+      }
       
       showToast({
         type: 'success',
         title: 'Análisis completado',
-        message: `Perfil: ${result.categoria} (${Math.round(result.probabilidad * 100)}% confianza)`,
       });
       
-      navigate('/resultados', { state: { analysis: result } });
     } catch (error) {
       showToast({
         type: 'error',
@@ -134,8 +137,8 @@ export function AnalysisPage() {
           <Input
             label="Consumo mensual (kWh)"
             type="number"
-            step="1"
-            min="1"
+            step="0.01"
+            min="0.01"
             placeholder="Ej: 350"
             value={formData.consumo_kwh}
             onChange={e => handleChange('consumo_kwh', e.target.value)}
@@ -194,7 +197,7 @@ export function AnalysisPage() {
           <Input
             label="Horas de alto consumo al día"
             type="number"
-            step="0.5"
+            step="1"
             min="0"
             max="24"
             placeholder="Ej: 6"
@@ -239,7 +242,7 @@ export function AnalysisPage() {
 
       <div className="bg-gray-50 rounded-lg p-4 text-sm text-gray-600">
         <p className="font-medium text-gray-900 mb-2">Tarifa de referencia:</p>
-        <p>{formatCurrency(REFERENCE_RATE)}/kWh (precio medio estimado con subsidios). El costo real depende de tu distribuidora ({DISTRIBUIDORAS.slice(0, 5).join(', ')}, etc.) y tu categoría tarifaria.</p>
+        <p>Tarifa de referencia del reto: {formatCurrency(REFERENCE_RATE)}/kWh. Tu factura puede variar según tu distribuidora y categoría tarifaria.</p>
       </div>
 
       <Card>
@@ -258,7 +261,7 @@ export function AnalysisPage() {
             </div>
             <div className="p-3 bg-gray-50 rounded-lg space-y-1">
               <p className="font-medium text-gray-900">¿Por qué importa el horario pico?</p>
-              <p>Entre las 18:00 y 22:00 hs se registra la máxima demanda del sistema. Reducir cargas pesadas en esa franja mejora tu perfil y estabilidad de red.</p>
+              <p>La franja pico de referencia es de 18:00 a 23:00, hora de Buenos Aires.</p>
             </div>
           </div>
           <div>
