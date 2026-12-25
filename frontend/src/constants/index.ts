@@ -132,7 +132,7 @@ export const MOCK_ANALYSES: MockAnalysisData[] = [
       categoria: 'Moderado',
       probabilidad: 0.81,
       recomendaciones: [
-        'Evitá encender horno eléctrico, pava y aire acondicionado simultáneamente entre 18-22hs',
+        'Evitá encender horno eléctrico, pava y aire acondicionado simultáneamente entre 18:00–23:00',
         'Cambiá lámparas halógenas o bajo consumo restantes por tecnología LED',
         'Configurá el termotanque eléctrico entre 55°C y 60°C o sumá un timer',
       ],
@@ -154,7 +154,7 @@ export const MOCK_ANALYSES: MockAnalysisData[] = [
       categoria: 'Ineficiente',
       probabilidad: 0.88,
       recomendaciones: [
-        'Reducí el uso de equipos pesados en horario pico (18-22hs)',
+        'Reducí el uso de equipos pesados en horario pico (18:00–23:00)',
         'Cambiá a iluminación LED y poné sensores de presencia en baños/depósitos',
         'Revisá equipos en standby: desenchufá los que no uses',
         'Considerá una auditoría energética (muchas distribuidoras la ofrecen gratis)',
@@ -212,7 +212,7 @@ export const EXAMPLE_REQUEST: EnergyAnalysisRequest = {
 
 export const FORM_FIELD_HELP = {
   consumo_kwh: 'Consumo total facturado en el último mes (kWh). Lo encontrás en tu factura de Edenor/Edesur/Edelap/EPEC, etc.',
-  uso_horario_pico: 'Si usás lavarropas, horno, aire acondicionado o plancha entre 18-22hs (horario pico en Argentina).',
+  uso_horario_pico: 'Si usás lavarropas, horno, aire acondicionado o plancha entre 18:00–23:00 (horario pico en Argentina).',
   cantidad_equipos: 'Cantidad de artefactos eléctricos conectados (heladera, TV, PC, aires, lavarropas, microondas, etc.).',
   tipo_inmueble: 'Tipo de vivienda o local. Afecta la superficie a climatizar y el aislamiento térmico.',
   horas_alto_consumo: 'Horas al día con varios equipos encendidos a la vez (ej. cocinando + TV + aire acondicionado).',

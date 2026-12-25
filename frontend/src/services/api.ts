@@ -31,7 +31,7 @@ async function mockAnalyze(request: EnergyAnalysisRequest): Promise<EnergyAnalys
     categoria = 'Ineficiente';
     probabilidad = 0.87;
     recomendaciones.push(
-      'Reducí el uso simultáneo de equipos pesados en horario pico (18-22hs)',
+      'Reducí el uso simultáneo de equipos pesados en horario pico (18:00–23:00)',
       'Programá el aire acondicionado a 24°C en verano y 20°C en invierno (cada grado extra suma ~8% de consumo)',
       'Revisá el termotanque eléctrico o climatización: bajá el termostato a 55-60°C y sumá un timer',
       'Reemplazá luminarias halógenas por LED y desconectá equipos en standby nocturno',
@@ -41,7 +41,7 @@ async function mockAnalyze(request: EnergyAnalysisRequest): Promise<EnergyAnalys
     categoria = 'Moderado';
     probabilidad = 0.79;
     recomendaciones.push(
-      'Desplazá lavarropas, lavavajillas o bombeo de agua fuera de la franja pico (18-22hs)',
+      'Desplazá lavarropas, lavavajillas o bombeo de agua fuera de la franja pico (18:00–23:00)',
       'Revisá burletes en puertas y ventanas para evitar fugas térmicas en climatización',
       'Usá zapatillas con interruptor para apagar TV, decodificadores y cargadores en standby',
       'Limpiá los filtros del aire acondicionado cada mes para mantener su rendimiento'
