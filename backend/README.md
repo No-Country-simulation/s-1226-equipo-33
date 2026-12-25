@@ -28,10 +28,12 @@ El token va en `Authorization: Bearer <access_token>` y dura dos horas. La docum
 | --- | --- |
 | `consumo_kwh` | Consumo mensual, cero o mayor, con hasta dos decimales |
 | `uso_horario_pico` | `true` o `false` |
-| `cantidad_equipos` | Entero, cero o mayor |
+| `cantidad_equipos` | Artefactos eléctricos en uso, sin lámparas ni cargadores. Entero, cero o mayor |
 | `tipo_inmueble` | `Casa`, `Departamento` o `Local comercial` |
-| `horas_alto_consumo` | Horas al día, entero de 0 a 24 |
+| `horas_alto_consumo` | Suma de horas diarias de los equipos de más potencia (aire, estufa, horno o anafe eléctricos, plancha). Entero de 0 a 24 |
 | `hora_inicio_alto_consumo` | Opcional, `HH:mm` de Buenos Aires. Si se envía, la API calcula el uso en pico (18:00 a 23:00) |
+
+La categoría compara el consumo con el de perfiles parecidos: `Eficiente` por debajo del 80 %, `Moderado` entre 80 % y 125 %, e `Ineficiente` por encima. El [módulo de datos](../data/README.md) explica las fuentes argentinas y las métricas.
 
 `probabilidad` es la estimación del modelo para la categoría devuelta, de 0 a 1. Por debajo de 0,6 conviene presentar el resultado como orientativo.
 

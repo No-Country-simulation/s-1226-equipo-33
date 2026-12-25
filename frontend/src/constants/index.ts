@@ -169,20 +169,20 @@ export const MOCK_ANALYSES: MockAnalysisData[] = [
 export const EFFICIENCY_LEVELS_INFO = [
   {
     categoria: 'Eficiente' as const,
-    rango: 'Consumo esperado o menor',
-    criterio: 'Consumís lo esperado o menos para tu tipo de inmueble, tus equipos y tus horas de uso.',
+    rango: 'Menos del 80 % de lo esperado',
+    criterio: 'Consumís menos que perfiles parecidos en tipo de inmueble, equipos y horas de uso.',
     impacto: 'Factura controlada y menor huella eléctrica.',
   },
   {
     categoria: 'Moderado' as const,
-    rango: 'Algo por encima',
-    criterio: 'Consumís algo más de lo esperado para un perfil como el tuyo.',
+    rango: 'Entre 80 % y 125 %',
+    criterio: 'Consumís cerca de lo habitual para un perfil como el tuyo.',
     impacto: 'Ajustes de hábitos pueden ahorrar entre 10% y 25% mensual.',
   },
   {
     categoria: 'Ineficiente' as const,
-    rango: 'Muy por encima',
-    criterio: 'Consumís bastante más de lo esperado para un perfil como el tuyo.',
+    rango: 'Más del 125 %',
+    criterio: 'Consumís bastante más de lo habitual para un perfil como el tuyo.',
     impacto: 'Prioridad alta de intervención y revisión tarifaria.',
   },
 ] as const;
@@ -213,9 +213,9 @@ export const EXAMPLE_REQUEST: EnergyAnalysisRequest = {
 export const FORM_FIELD_HELP = {
   consumo_kwh: 'Consumo total facturado en el último mes (kWh). Lo encontrás en tu factura de Edenor/Edesur/Edelap/EPEC, etc.',
   uso_horario_pico: 'Si usás lavarropas, horno, aire acondicionado o plancha entre 18:00–23:00 (horario pico en Argentina).',
-  cantidad_equipos: 'Cantidad de artefactos eléctricos conectados (heladera, TV, PC, aires, lavarropas, microondas, etc.).',
+  cantidad_equipos: 'Contá cada artefacto eléctrico que usás (heladera, TV, PC, aires, lavarropas, microondas, etc.). No cuentes lámparas ni cargadores.',
   tipo_inmueble: 'Tipo de vivienda o local. Afecta la superficie a climatizar y el aislamiento térmico.',
-  horas_alto_consumo: 'Horas al día con varios equipos encendidos a la vez (ej. cocinando + TV + aire acondicionado).',
+  horas_alto_consumo: 'Sumá las horas diarias de los equipos de más potencia: aire, estufa eléctrica, horno o anafe eléctrico y plancha (máximo 24).',
 } as const;
 
 export const STORAGE_KEYS = {
