@@ -66,6 +66,12 @@ Se eligió la regresión logística por F1 macro en validación: 0,724, frente a
 | Departamento, 150 kWh, 6 equipos, 3 h | Moderado (0,531) |
 | Local comercial, 280 kWh, 12 equipos, 5 h | Moderado (0,567) |
 
+## Cómo se explica un resultado
+
+Una regresión estima el consumo habitual con los datos que pide la API, sin mirar el consumo ingresado. En la prueba, la diferencia con ese valor lleva a la misma categoría que el clasificador en el 97,8 % de los casos. En el resto, el caso está cerca de un límite.
+
+La meta se busca con el propio clasificador: es el mayor consumo entero que daría una categoría mejor.
+
 ## Límites
 
 - Los hogares son de 2017-2018 y los kWh los declaró cada familia.
@@ -105,4 +111,4 @@ El servicio expone `GET /health`, `POST /predict` y Swagger en `/docs`. Spring l
 }
 ```
 
-La respuesta contiene `categoria`, `probabilidad` y `modelo_version` (`argentina-v1`). Spring calcula el costo, arma las recomendaciones y guarda el análisis. Sus variables están en [backend/README.md](../backend/README.md).
+La respuesta contiene `categoria`, `probabilidad`, `modelo_version` (`argentina-v1`), `consumo_esperado_kwh`, `categoria_objetivo` y `consumo_objetivo_kwh`. Spring calcula el costo, arma las recomendaciones y guarda el análisis. Sus variables están en [backend/README.md](../backend/README.md).

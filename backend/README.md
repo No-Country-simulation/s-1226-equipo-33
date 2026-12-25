@@ -37,6 +37,27 @@ La categoría compara el consumo con el de perfiles parecidos: `Eficiente` por d
 
 `probabilidad` es la estimación del modelo para la categoría devuelta, de 0 a 1. Por debajo de 0,6 conviene presentar el resultado como orientativo.
 
+### Diagnóstico
+
+La respuesta incluye `diagnostico`, que explica la categoría:
+
+```json
+"diagnostico": {
+  "resumen": "Tu consumo es 39 % mayor que el de un perfil parecido (301 kWh al mes). Si bajas a 371 kWh, pasarías a Moderado.",
+  "consumo_esperado_kwh": 301.34,
+  "diferencia_porcentaje": 39,
+  "categoria_objetivo": "Moderado",
+  "consumo_objetivo_kwh": 371,
+  "ahorro_mensual_estimado": 36.75
+}
+```
+
+La meta es el mayor consumo entero con el que el modelo daría una categoría mejor, sin cambiar los demás datos. Si el resultado ya es `Eficiente`, los tres campos de la meta son nulos.
+
+No se guarda en la base. `GET /analisis-energetico/{id}` lo vuelve a calcular con los datos guardados. `diagnostico` es nulo en el historial, sin `ML_URL`, y al consultar un análisis si el modelo no responde o cambió de versión.
+
+Para simular un cambio, envía el mismo `POST` sin token con los valores nuevos. No se guarda nada.
+
 ### Errores
 
 Un dato inválido responde 400 con una lista de `campo` y `mensaje`. Los demás errores devuelven `status`, `error`, `mensaje` y `timestamp`, salvo el 401 por token ausente o vencido, que llega sin cuerpo.
