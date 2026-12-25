@@ -153,7 +153,7 @@ export function SimulatorPage() {
           <div className="bg-gray-50 rounded-lg p-4 text-sm text-gray-600">
             <h4 className="font-medium text-gray-900 mb-2">Ideas para reducir consumo en Argentina</h4>
             <ul className="space-y-1 list-disc list-inside">
-              <li>Corré lavarropas y lavavajillas en horario valle (22-08hs) si tenés tarifa horaria</li>
+              <li>Corré lavarropas y lavavajillas en horario valle (23:00–05:00) si tenés tarifa horaria</li>
               <li>Bajá la temperatura del termotanque a 55-60°C</li>
               <li>Cambiá a iluminación LED y poné sensores de presencia</li>
               <li>Desenchufá equipos en standby (microondas, TV, cargadores)</li>
