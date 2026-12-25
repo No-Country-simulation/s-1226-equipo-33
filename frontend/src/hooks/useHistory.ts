@@ -2,51 +2,33 @@ import { useState, useEffect, useCallback } from 'react';
 import type { EnergyAnalysisResponse } from '../types';
 import { api, USE_MOCKS } from '../services/api';
 import { storage } from '../services/storage';
+import { getSessionToken, useSessionToken } from '../services/session';
 
 export function useHistory() {
   const [history, setHistory] = useState<EnergyAnalysisResponse[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
+  const token = useSessionToken();
   
   const loadHistory = useCallback(async () => {
     try {
       setLoading(true);
       setError(null);
-      let data: EnergyAnalysisResponse[];
-      
-      if (USE_MOCKS) {
-        data = await api.getHistory();
-      } else {
-        data = await api.getHistory();
-        const localHistory = storage.getHistory();
-        const merged = [...data];
-        localHistory.forEach(local => {
-          if (!merged.some(m => m.id === local.id)) {
-            merged.push(local);
-          }
-        });
-        data = merged.sort((a, b) => new Date(b.fecha).getTime() - new Date(a.fecha).getTime());
+      if (!USE_MOCKS && !token) {
+        setHistory([]);
+        return;
       }
-      
-      setHistory(data);
+      const data = await api.getHistory();
+      if (USE_MOCKS || getSessionToken() === token) setHistory(data);
     } catch (err) {
-      setError(err instanceof Error ? err.message : 'Error al cargar el historial');
-      const localHistory = storage.getHistory();
-      setHistory(localHistory);
+      if (USE_MOCKS || getSessionToken() === token) {
+        setError(err instanceof Error ? err.message : 'Error al cargar el historial');
+        setHistory(USE_MOCKS ? storage.getHistory() : []);
+      }
     } finally {
-      setLoading(false);
+      if (USE_MOCKS || getSessionToken() === token) setLoading(false);
     }
-  }, []);
-  
-  const addAnalysis = useCallback((analysis: EnergyAnalysisResponse) => {
-    setHistory(prev => {
-      const exists = prev.some(a => a.id === analysis.id);
-      if (exists) return prev;
-      const updated = [analysis, ...prev];
-      storage.saveHistory(updated);
-      return updated;
-    });
-  }, []);
+  }, [token]);
   
   const removeAnalysis = useCallback((id: string) => {
     setHistory(prev => {
@@ -71,11 +53,10 @@ export function useHistory() {
   }, [loadHistory]);
   
   return {
-    history,
+    history: USE_MOCKS || token ? history : [],
     loading,
     error,
     loadHistory,
-    addAnalysis,
     removeAnalysis,
     clearHistory,
     restoreDemoHistory,
