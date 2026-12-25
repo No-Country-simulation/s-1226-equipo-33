@@ -2,8 +2,10 @@ package com.energiai.backend.analysis;
 
 import com.energiai.backend.analysis.dto.AnalysisRequest;
 import com.energiai.backend.analysis.dto.AnalysisResponse;
+import com.energiai.backend.analysis.dto.DiagnosisResponse;
 import com.energiai.backend.analysis.dto.PredictionResponse;
 import com.energiai.backend.exception.ResourceNotFoundException;
+import com.energiai.backend.exception.ServiceNotAvailableException;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -42,15 +44,20 @@ public class AnalysisService {
 
     @Transactional
     public AnalysisResponse analyze(Long userId, AnalysisRequest request) {
-        return new AnalysisResponse(analysisRepository.save(calculate(userId, request)));
+        Calculation result = calculate(userId, request);
+        return new AnalysisResponse(analysisRepository.save(result.analysis()), result.diagnosis());
     }
 
     @Transactional(readOnly = true)
     public AnalysisResponse preview(AnalysisRequest request) {
-        return new AnalysisResponse(calculate(null, request));
+        Calculation result = calculate(null, request);
+        return new AnalysisResponse(result.analysis(), result.diagnosis());
     }
 
-    private Analysis calculate(Long userId, AnalysisRequest request) {
+    private record Calculation(Analysis analysis, DiagnosisResponse diagnosis) {
+    }
+
+    private Calculation calculate(Long userId, AnalysisRequest request) {
         BigDecimal hoursInPeak = null;
         boolean peakHoursUsage = request.usoHorarioPico();
 
@@ -74,7 +81,7 @@ public class AnalysisService {
                 .multiply(kwhRate)
                 .setScale(2, RoundingMode.HALF_UP);
 
-        return new Analysis(
+        Analysis analysis = new Analysis(
                 userId,
                 request.consumoKwh(),
                 peakHoursUsage,
@@ -91,12 +98,13 @@ public class AnalysisService {
                 LocalDateTime.now(TIME_ZONE).withNano(0),
                 recommendations
         );
+        return new Calculation(analysis, DiagnosisResponse.from(request.consumoKwh(), kwhRate, prediction));
     }
 
     @Transactional(readOnly = true)
     public List<AnalysisResponse> getHistory(Long userId) {
         return analysisRepository.findByUserIdOrderByCreatedAtDesc(userId).stream()
-                .map(AnalysisResponse::new)
+                .map(analysis -> new AnalysisResponse(analysis, null))
                 .toList();
     }
 
@@ -104,8 +112,28 @@ public class AnalysisService {
     public AnalysisResponse findById(Long id, Long userId) {
         // Returns 404 whether the analysis does not exist or belongs to another user
         return analysisRepository.findByIdAndUserId(id, userId)
-                .map(AnalysisResponse::new)
+                .map(analysis -> new AnalysisResponse(analysis, explain(analysis)))
                 .orElseThrow(() -> new ResourceNotFoundException("Análisis no encontrado"));
+    }
+
+    // The diagnosis is not stored. It is rebuilt only with the model that produced the saved category
+    private DiagnosisResponse explain(Analysis analysis) {
+        try {
+            PredictionResponse prediction = classifierService.classify(new AnalysisRequest(
+                    analysis.getConsumptionKwh(),
+                    analysis.isPeakHoursUsage(),
+                    analysis.getEquipmentCount(),
+                    analysis.getPropertyType(),
+                    analysis.getHighConsumptionHours(),
+                    analysis.getHighConsumptionStartTime()
+            ));
+            if (!prediction.modeloVersion().equals(analysis.getModelVersion())) {
+                return null;
+            }
+            return DiagnosisResponse.from(analysis.getConsumptionKwh(), analysis.getKwhRate(), prediction);
+        } catch (ServiceNotAvailableException ex) {
+            return null;
+        }
     }
 }
 

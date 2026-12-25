@@ -25,11 +25,12 @@ public record AnalysisResponse(
         List<String> recomendaciones,
         @JsonProperty("costo_estimado_mensual") BigDecimal costoEstimadoMensual,
         @JsonProperty("modelo_version") String modeloVersion,
-        @JsonProperty("creado_en") OffsetDateTime creadoEn
+        @JsonProperty("creado_en") OffsetDateTime creadoEn,
+        @Schema(description = "Nulo en el historial y cuando no hay una referencia disponible") DiagnosisResponse diagnostico
 ) {
     private static final ZoneId DEFAULT_ZONE = ZoneId.of("America/Argentina/Buenos_Aires");
 
-    public AnalysisResponse(Analysis analysis) {
+    public AnalysisResponse(Analysis analysis, DiagnosisResponse diagnosis) {
         this(
                 analysis.getId(),
                 analysis.getConsumptionKwh(),
@@ -44,7 +45,8 @@ public record AnalysisResponse(
                 List.copyOf(analysis.getRecommendations()),
                 analysis.getEstimatedMonthlyCost(),
                 analysis.getModelVersion(),
-                analysis.getCreatedAt().atZone(DEFAULT_ZONE).toOffsetDateTime()
+                analysis.getCreatedAt().atZone(DEFAULT_ZONE).toOffsetDateTime(),
+                diagnosis
         );
     }
 }

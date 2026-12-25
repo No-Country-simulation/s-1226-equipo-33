@@ -57,7 +57,7 @@ public class ClassifierService {
                 + (request.usoHorarioPico() ? 1 : 0)
                 + (request.horasAltoConsumo() >= 6 ? 1 : 0);
         String category = score >= 3 ? "Ineficiente" : score >= 1 ? "Moderado" : "Eficiente";
-        return new PredictionResponse(category, new BigDecimal("0.500"), "reglas-provisorias");
+        return new PredictionResponse(category, new BigDecimal("0.500"), "reglas-provisorias", null, null, null);
     }
 }
 
