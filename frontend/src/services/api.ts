@@ -1,9 +1,10 @@
-import type { EnergyAnalysisRequest, EnergyAnalysisResponse } from '../types';
+import type { AnalysisPreview, EnergyAnalysisRequest, EnergyAnalysisResponse } from '../types';
 import { MOCK_ANALYSES, REFERENCE_RATE } from '../constants';
 import { storage } from './storage';
+import { getSessionToken, setSessionToken } from './session';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080/api';
-const USE_MOCKS = import.meta.env.VITE_USE_MOCKS !== 'false';
+const API_BASE_URL = (import.meta.env.VITE_API_URL || 'http://localhost:8080').replace(/\/+$/, '');
+const USE_MOCKS = import.meta.env.VITE_USE_MOCKS === 'true';
 
 function delay(ms: number): Promise<void> {
   return new Promise(resolve => setTimeout(resolve, ms));
@@ -81,7 +82,7 @@ async function mockGetById(id: string): Promise<EnergyAnalysisResponse | null> {
   return found ? { ...found.response } : null;
 }
 
-async function fetchWithTimeout(url: string, options: RequestInit, timeout = 10000): Promise<Response> {
+async function fetchWithTimeout(url: string, options: RequestInit, timeout = 15000): Promise<Response> {
   const controller = new AbortController();
   const id = setTimeout(() => controller.abort(), timeout);
   
@@ -96,68 +97,75 @@ async function fetchWithTimeout(url: string, options: RequestInit, timeout = 100
   }
 }
 
+type ApiAnalysis = Omit<EnergyAnalysisResponse, 'id' | 'fecha'> & {
+  id: number;
+  creado_en: string;
+};
+type ApiPreview = Omit<ApiAnalysis, 'id'> & { id: null };
+
+interface AuthResponse {
+  access_token: string;
+}
+
+function normalizeAnalysis({ id, creado_en, ...analysis }: ApiAnalysis): EnergyAnalysisResponse {
+  return { ...analysis, id: String(id), fecha: creado_en };
+}
+
+async function request(path: string, body?: object, requiresSession = true) {
+  const token = requiresSession ? getSessionToken() : null;
+  if (requiresSession && !token) throw new Error('Inicia sesión para continuar.');
+
+  const headers = new Headers({ Accept: 'application/json' });
+  if (token) headers.set('Authorization', `Bearer ${token}`);
+  if (body) headers.set('Content-Type', 'application/json');
+  const response = await fetchWithTimeout(`${API_BASE_URL}${path}`, {
+    method: body ? 'POST' : 'GET',
+    headers,
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  if (response.status === 401 && token && getSessionToken() === token) {
+    setSessionToken(null);
+    throw new Error('Tu sesión venció. Vuelve a iniciar sesión.');
+  }
+  return response;
+}
+
+async function readJson<T>(response: Response): Promise<T> {
+  if (!response.ok) {
+    const error = await response.json().catch(() => null);
+    throw new Error(error?.mensaje || error?.message || `Error de la API (${response.status})`);
+  }
+  return response.json();
+}
+
 export const api = {
-  async analyze(request: EnergyAnalysisRequest): Promise<EnergyAnalysisResponse> {
-    if (USE_MOCKS) {
-      return mockAnalyze(request);
-    }
-    
-    const response = await fetchWithTimeout(`${API_BASE_URL}/analisis-energetico`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify(request),
-    });
-    
-    if (!response.ok) {
-      const error = await response.json().catch(() => ({ message: 'Error del servidor' }));
-      throw new Error(error.message || `Error ${response.status}: ${response.statusText}`);
-    }
-    
-    return response.json();
+  async login(credentials: { email: string; password: string }) {
+    return readJson<AuthResponse>(await request('/auth/login', credentials, false));
   },
-  
+  async register(credentials: { nombre: string; email: string; password: string }) {
+    return readJson<AuthResponse>(await request('/auth/registro', credentials, false));
+  },
+  async preview(input: EnergyAnalysisRequest): Promise<AnalysisPreview> {
+    const { id, creado_en, ...analysis } = await readJson<ApiPreview>(
+      await request('/analisis-energetico', input, false),
+    );
+    if (id !== null) throw new Error('La API no devolvió una vista previa.');
+    return { ...analysis, fecha: creado_en };
+  },
+  async analyze(input: EnergyAnalysisRequest): Promise<EnergyAnalysisResponse> {
+    if (USE_MOCKS) return mockAnalyze(input);
+    return normalizeAnalysis(await readJson<ApiAnalysis>(await request('/analisis-energetico', input)));
+  },
   async getHistory(): Promise<EnergyAnalysisResponse[]> {
-    if (USE_MOCKS) {
-      return mockGetHistory();
-    }
-    
-    const response = await fetchWithTimeout(`${API_BASE_URL}/analisis-energetico`, {
-      method: 'GET',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-    });
-    
-    if (!response.ok) {
-      throw new Error(`Error ${response.status}: ${response.statusText}`);
-    }
-    
-    return response.json();
+    if (USE_MOCKS) return mockGetHistory();
+    const analyses = await readJson<ApiAnalysis[]>(await request('/analisis-energetico/mis-analisis'));
+    return analyses.map(normalizeAnalysis);
   },
-  
   async getById(id: string): Promise<EnergyAnalysisResponse | null> {
-    if (USE_MOCKS) {
-      return mockGetById(id);
-    }
-    
-    const response = await fetchWithTimeout(`${API_BASE_URL}/analisis-energetico/${id}`, {
-      method: 'GET',
-      headers: {
-        'Content-Type': 'application/json',
-      },
-    });
-    
-    if (response.status === 404) {
-      return null;
-    }
-    
-    if (!response.ok) {
-      throw new Error(`Error ${response.status}: ${response.statusText}`);
-    }
-    
-    return response.json();
+    if (USE_MOCKS) return mockGetById(id);
+    const response = await request(`/analisis-energetico/${encodeURIComponent(id)}`);
+    if (response.status === 404) return null;
+    return normalizeAnalysis(await readJson<ApiAnalysis>(response));
   },
 };
 

@@ -14,9 +14,17 @@ export interface EnergyAnalysisResponse {
   recomendaciones: string[];
   costo_estimado_mensual: number;
   consumo_kwh: number;
+  modelo_version?: string;
 }
 
 export interface EnergyAnalysis extends EnergyAnalysisResponse {}
+
+export type AnalysisPreview = Omit<EnergyAnalysisResponse, 'id'>;
+
+export interface AnalysisDraft {
+  input: EnergyAnalysisRequest;
+  result: AnalysisPreview;
+}
 
 export interface FormFieldError {
   field: keyof EnergyAnalysisRequest;
