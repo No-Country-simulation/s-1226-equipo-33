@@ -76,7 +76,7 @@ public class AnalysisService {
 
         AnalysisRequest normalizedRequest = request.withPeakHoursUsage(peakHoursUsage);
         PredictionResponse prediction = classifierService.classify(normalizedRequest);
-        List<String> recommendations = recommendationService.generate(normalizedRequest, prediction.categoria());
+        List<String> recommendations = recommendationService.generate(normalizedRequest, prediction);
         BigDecimal estimatedMonthlyCost = request.consumoKwh()
                 .multiply(kwhRate)
                 .setScale(2, RoundingMode.HALF_UP);
