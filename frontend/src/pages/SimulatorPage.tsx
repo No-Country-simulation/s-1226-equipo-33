@@ -14,13 +14,14 @@ export function SimulatorPage() {
   const location = useLocation();
   const navigate = useNavigate();
   const { history } = useHistory();
-  const passedKwh = (location.state as { consumo_kwh?: number } | null)?.consumo_kwh;
+  const passed = location.state as { consumo_kwh?: number; objetivo_kwh?: number | null } | null;
+  const passedKwh = passed?.consumo_kwh;
 
   const latestAnalysis = history[0];
   const defaultCurrent = passedKwh || latestAnalysis?.consumo_kwh || 380;
 
   const [currentKwh, setCurrentKwh] = useState(passedKwh ? String(passedKwh) : '');
-  const [targetKwh, setTargetKwh] = useState('');
+  const [targetKwh, setTargetKwh] = useState(passed?.objetivo_kwh ? String(passed.objetivo_kwh) : '');
   const [result, setResult] = useState<{ savingsKwh: number; savingsCost: number } | null>(null);
   
   const effectiveCurrent = Number(currentKwh) || defaultCurrent;

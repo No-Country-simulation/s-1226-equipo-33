@@ -21,6 +21,37 @@ export function ResultsPage() {
     initialSaveError={state?.saveError} />;
 }
 
+function DiagnosisCards({ diagnosis }: { diagnosis: Diagnosis }) {
+  const difference = diagnosis.diferencia_porcentaje;
+  const { categoria_objetivo: goal, consumo_objetivo_kwh: goalKwh, ahorro_mensual_estimado: saving } = diagnosis;
+  return (
+    <>
+      <Card>
+        <CardContent className="space-y-1">
+          <p className="text-sm text-gray-500">Frente a un perfil parecido</p>
+          <p className={cn('text-2xl font-bold', difference > 0 ? 'text-danger-600' : 'text-primary-700')}>
+            {difference > 0 ? '+' : ''}{difference.toLocaleString('es-AR')} %
+          </p>
+          <p className="text-xs text-gray-500">
+            Lo esperado son {Math.round(diagnosis.consumo_esperado_kwh).toLocaleString('es-AR')} kWh al mes
+          </p>
+        </CardContent>
+      </Card>
+      <Card>
+        <CardContent className="space-y-1">
+          <p className="text-sm text-gray-500">{goal ? `Meta para ser ${goal}` : 'Tu meta'}</p>
+          <p className="text-2xl font-bold text-primary-700">
+            {goalKwh !== null ? `${goalKwh.toLocaleString('es-AR')} kWh` : 'Mantenerte así'}
+          </p>
+          <p className="text-xs text-gray-500">
+            {saving !== null ? `Ahorrarías ${formatCurrency(saving)} al mes` : 'Ya estás en la mejor categoría'}
+          </p>
+        </CardContent>
+      </Card>
+    </>
+  );
+}
+
 function ResultDetail({ id, draft, initialSaveError }: {
   id?: string;
   draft?: AnalysisDraft;
@@ -91,6 +122,8 @@ function ResultDetail({ id, draft, initialSaveError }: {
   }
   
   const config = CATEGORY_CONFIG[analysis.categoria as keyof typeof CATEGORY_CONFIG];
+  const diagnosis = analysis.diagnostico;
+  const goalKwh = diagnosis?.consumo_objetivo_kwh ?? null;
   const nationalAvgKwh = 350;
   const diffFromAvg = analysis.consumo_kwh - nationalAvgKwh;
   const potentialMonthlySaving = Math.round(analysis.consumo_kwh * 0.15) * REFERENCE_RATE;
@@ -229,7 +262,7 @@ function ResultDetail({ id, draft, initialSaveError }: {
           <Icon name="refresh-cw" className="w-4 h-4" />
           Nuevo análisis
         </Button>
-        <Button onClick={() => navigate('/simulador', { state: { consumo_kwh: analysis.consumo_kwh } })}>
+        <Button onClick={() => navigate('/simulador', { state: { consumo_kwh: analysis.consumo_kwh, objetivo_kwh: goalKwh } })}>
           <Icon name="calculator" className="w-4 h-4" />
           Simular ahorro
         </Button>
