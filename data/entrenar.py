@@ -7,20 +7,24 @@ from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.compose import ColumnTransformer
+from sklearn.compose import ColumnTransformer, TransformedTargetRegressor
 from sklearn.dummy import DummyClassifier
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.linear_model import LogisticRegression
+from sklearn.linear_model import LinearRegression, LogisticRegression
 from sklearn.metrics import classification_report, confusion_matrix, f1_score, log_loss
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline, make_pipeline
 from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 
-from preparar_datos import COLUMNS, DATASET, FEATURES, LABELS, PROPERTIES, REAL, SEED, SIMULATED
+from preparar_datos import (
+    COLUMNS, DATASET, EFFICIENT_BELOW, FEATURES, INEFFICIENT_ABOVE, LABELS, PROPERTIES, REAL,
+    SEED, SIMULATED,
+)
 
 
 BASE = Path(__file__).resolve().parent
 TARGET = "categoria"
+PROFILE = [name for name in FEATURES if name != "consumo_kwh"]
 VERSION = "argentina-v1"
 MODEL_PATH = BASE / "artefactos" / "modelo.joblib"
 
@@ -42,17 +46,34 @@ def prepare(frame):
     return frame
 
 
-def pipeline(estimator):
+def pipeline(estimator, proportional=("consumo_kwh", "cantidad_equipos")):
     # El consumo se compara en proporción: pasar de 100 a 200 pesa como de 300 a 600.
     logarithm = make_pipeline(
         FunctionTransformer(np.log1p, feature_names_out="one-to-one"), StandardScaler(),
     )
     preprocessing = ColumnTransformer([
-        ("proporcion", logarithm, ["consumo_kwh", "cantidad_equipos"]),
+        ("proporcion", logarithm, list(proportional)),
         ("horas", StandardScaler(), ["horas_alto_consumo"]),
         ("inmueble", OneHotEncoder(categories=[PROPERTIES]), ["tipo_inmueble"]),
     ])
     return Pipeline([("preprocesamiento", preprocessing), ("clasificador", estimator)])
+
+
+def train_expected(frame):
+    """Estima el consumo habitual de un perfil sin mirar cuánto consume."""
+    model = TransformedTargetRegressor(
+        pipeline(LinearRegression(), ["cantidad_equipos"]), func=np.log, inverse_func=np.exp,
+    )
+    return model.fit(frame[PROFILE], frame["consumo_esperado_kwh"])
+
+
+def agreement(model, expected, frame):
+    """Proporción de casos en que la categoría coincide con la diferencia explicada."""
+    ratio = frame["consumo_kwh"] / expected.predict(frame[PROFILE])
+    explained = np.select(
+        [ratio < EFFICIENT_BELOW, ratio <= INEFFICIENT_ABOVE], LABELS[:2], default=LABELS[2],
+    )
+    return float((model.predict(frame[FEATURES]) == explained).mean())
 
 
 def evaluate(model, frame):
@@ -102,7 +123,8 @@ def train(frame):
 
     best_name = max(scores, key=scores.get)
     model = models[best_name]
-    return model, {
+    expected = train_expected(train_set)
+    return model, expected, {
         "modelo_version": VERSION,
         "modelo": best_name,
         "orden_clases": LABELS,
@@ -115,12 +137,13 @@ def train(frame):
         "prueba_por_inmueble": {
             name: evaluate(model, part)["f1_macro"] for name, part in test.groupby("tipo_inmueble")
         },
+        "coincidencia_explicacion": agreement(model, expected, test),
     }
 
 
-def save(model, metrics, path):
+def save(model, expected, metrics, path):
     path.parent.mkdir(parents=True, exist_ok=True)
-    joblib.dump({"modelo_version": VERSION, "pipeline": model}, path)
+    joblib.dump({"modelo_version": VERSION, "pipeline": model, "esperado": expected}, path)
     path.with_name("metricas.json").write_text(
         json.dumps(metrics, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",
     )
@@ -131,8 +154,8 @@ def main():
     parser.add_argument("--dataset", type=Path, default=DATASET)
     parser.add_argument("--salida", type=Path, default=MODEL_PATH)
     args = parser.parse_args()
-    model, metrics = train(prepare(pd.read_csv(args.dataset)))
-    save(model, metrics, args.salida)
+    model, expected, metrics = train(prepare(pd.read_csv(args.dataset)))
+    save(model, expected, metrics, args.salida)
     print(f"{metrics['modelo']} | F1 macro en hogares reales: "
           f"{metrics['prueba_hogares_reales']['f1_macro']:.3f} | en comercios simulados: "
           f"{metrics['prueba_comercios_simulados']['f1_macro']:.3f}")
