@@ -8,6 +8,7 @@ import { Icon } from '../components/ui/Icon';
 import { useToast } from '../hooks/useToast';
 import { processCSV, generateCSVTemplate } from '../services/csv';
 import { storage } from '../services/storage';
+import { USE_MOCKS } from '../services/api';
 import { SAMPLE_CSV_CONTENT } from '../constants';
 import type { CSVProcessResult } from '../types';
 
@@ -55,10 +56,9 @@ export function CSVUploadPage() {
       const processResult = await processCSV(text);
       setResult(processResult);
       
-      const existingHistory = storage.getHistory();
-      const merged = [...processResult.success, ...existingHistory];
-      const unique = merged.filter((a, i, arr) => arr.findIndex(x => x.id === a.id) === i);
-      storage.saveHistory(unique);
+      if (USE_MOCKS) {
+        processResult.success.forEach(analysis => storage.addAnalysis(analysis));
+      }
       
       showToast({
         type: processResult.errors.length > 0 ? 'warning' : 'success',
@@ -259,8 +259,7 @@ export function CSVUploadPage() {
                         <span className="text-sm font-medium text-gray-900">{formatCurrency(analysis.costo_estimado_mensual)}</span>
                       </div>
                       <Link
-                        to="/resultados"
-                        state={{ analysis }}
+                        to={`/resultados/${analysis.id}`}
                         className="text-sm font-medium text-primary-600 hover:text-primary-800"
                       >
                         Ver detalle
