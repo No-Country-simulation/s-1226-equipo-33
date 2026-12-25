@@ -22,7 +22,6 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/analisis-energetico")
-@SecurityRequirement(name = "bearer")
 @Tag(name = "Análisis energético", description = "Análisis de consumo e historial del usuario")
 public class AnalysisController {
 
@@ -33,24 +32,30 @@ public class AnalysisController {
     }
 
     @PostMapping
-    @Operation(summary = "Analiza el consumo y guarda el resultado")
+    @Operation(summary = "Analiza el consumo",
+            description = "Sin token devuelve una vista previa (200). Con Bearer guarda el análisis en la cuenta (201).")
     public ResponseEntity<AnalysisResponse> analyze(
             @AuthenticationPrincipal Jwt jwt,
             @Valid @RequestBody AnalysisRequest request,
             UriComponentsBuilder uriBuilder
     ) {
+        if (jwt == null) {
+            return ResponseEntity.ok(analysisService.preview(request));
+        }
         AnalysisResponse result = analysisService.analyze(extractUserId(jwt), request);
         URI uri = uriBuilder.path("/analisis-energetico/{id}").buildAndExpand(result.id()).toUri();
         return ResponseEntity.created(uri).body(result);
     }
 
     @GetMapping("/mis-analisis")
+    @SecurityRequirement(name = "bearer")
     @Operation(summary = "Historial del usuario autenticado")
     public ResponseEntity<List<AnalysisResponse>> history(@AuthenticationPrincipal Jwt jwt) {
         return ResponseEntity.ok(analysisService.getHistory(extractUserId(jwt)));
     }
 
     @GetMapping("/{id}")
+    @SecurityRequirement(name = "bearer")
     @Operation(summary = "Consulta un análisis propio")
     public ResponseEntity<AnalysisResponse> findById(
             @AuthenticationPrincipal Jwt jwt,
