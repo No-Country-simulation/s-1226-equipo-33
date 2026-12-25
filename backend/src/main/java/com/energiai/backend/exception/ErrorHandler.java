@@ -22,7 +22,7 @@ public class ErrorHandler {
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<List<ValidationErrorData>> handleValidationErrors(MethodArgumentNotValidException ex) {
         var errors = ex.getFieldErrors().stream()
-                .map(ValidationErrorData::new)
+                .map(error -> new ValidationErrorData(error, ex.getParameter().getParameterType()))
                 .toList();
         return ResponseEntity.badRequest().body(errors);
     }
