@@ -72,7 +72,7 @@ Un dato inválido responde 400 con una lista de `campo` y `mensaje`. Los demás 
 
 ## Configurarla
 
-Requiere Java 17 y MySQL 8. Flyway crea las tablas al arrancar.
+Con Docker, el [README general](../README.md) la levanta completa. Sin Docker requiere Java 17 y MySQL 8. Flyway crea las tablas al arrancar.
 
 | Variable | Uso |
 | --- | --- |
