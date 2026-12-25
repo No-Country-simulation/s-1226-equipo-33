@@ -1,4 +1,5 @@
-import { useLocation, useNavigate } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/Card';
 import { Button } from '../components/ui/Button';
 import { Badge } from '../components/ui/Badge';
@@ -6,19 +7,81 @@ import { Icon } from '../components/ui/Icon';
 import { CATEGORY_CONFIG, REFERENCE_RATE } from '../constants';
 import { formatCurrency, formatDate, calculatePercentage } from '../utils/helpers';
 import { cn } from '../utils/helpers';
-import type { EnergyAnalysisResponse } from '../types';
+import type { AnalysisDraft, EnergyAnalysisResponse } from '../types';
+import { api } from '../services/api';
+import { useSessionToken } from '../services/session';
+import { Loading } from '../components/ui/Loading';
+import { ErrorState } from '../components/ui/States';
 
 export function ResultsPage() {
+  const { id } = useParams();
   const location = useLocation();
+  const state = location.state as { draft?: AnalysisDraft; saveError?: string } | null;
+  return <ResultDetail key={id ?? location.key} id={id} draft={id ? undefined : state?.draft}
+    initialSaveError={state?.saveError} />;
+}
+
+function ResultDetail({ id, draft, initialSaveError }: {
+  id?: string;
+  draft?: AnalysisDraft;
+  initialSaveError?: string;
+}) {
   const navigate = useNavigate();
-  const analysis = location.state?.analysis as EnergyAnalysisResponse | undefined;
+  const token = useSessionToken();
+  const [savedAnalysis, setSavedAnalysis] = useState<EnergyAnalysisResponse | null>(null);
+  const [loading, setLoading] = useState(Boolean(id));
+  const [error, setError] = useState('');
+  const [attempt, setAttempt] = useState(0);
+  const [saving, setSaving] = useState(false);
+  const [saveError, setSaveError] = useState(initialSaveError ?? '');
+  const analysis = draft?.result ?? savedAnalysis;
+
+  useEffect(() => {
+    if (!id) return;
+    let active = true;
+    api.getById(id).then(result => {
+      if (active) setSavedAnalysis(result);
+    }).catch(failure => {
+      if (active) setError(failure instanceof Error ? failure.message : 'No se pudo consultar el análisis.');
+    }).finally(() => {
+      if (active) setLoading(false);
+    });
+    return () => { active = false; };
+  }, [id, attempt]);
+
+  async function saveDraft() {
+    if (!draft || saving) return;
+    if (!token) {
+      navigate('/sesion', { replace: true, state: { draft } });
+      return;
+    }
+    setSaveError('');
+    setSaving(true);
+    try {
+      const saved = await api.analyze(draft.input);
+      navigate(`/resultados/${saved.id}`, { replace: true });
+    } catch (failure) {
+      setSaveError(failure instanceof Error ? failure.message : 'No se pudo guardar el análisis.');
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  if (loading) return <Loading text="Cargando análisis..." />;
+  if (error) return <ErrorState message={error} onRetry={() => {
+    setError('');
+    setLoading(true);
+    setAttempt(attempt + 1);
+  }} />;
   
   if (!analysis) {
     return (
       <div className="max-w-2xl mx-auto text-center py-12">
         <Icon name="alert-triangle" className="w-16 h-16 text-amber-500 mx-auto mb-4" />
         <h1 className="text-2xl font-bold text-gray-900 mb-2">No hay análisis para mostrar</h1>
-        <p className="text-gray-600 mb-6">Realiza un análisis primero para ver los resultados.</p>
+          <p className="text-gray-600 mb-6">
+            {id ? 'Este análisis no está disponible en tu historial.' : 'Realiza un análisis primero para ver los resultados.'}
+          </p>
         <Button onClick={() => navigate('/analisis')}>
           <Icon name="zap" className="w-4 h-4" />
           Analizar mi consumo
@@ -39,11 +102,24 @@ export function ResultsPage() {
         <div>
           <h1 className="text-3xl font-bold text-gray-900">Resultado del análisis</h1>
           <p className="text-gray-500">Análisis del {formatDate(analysis.fecha)}</p>
+          {analysis.modelo_version && <p className="text-sm text-gray-500">Modelo: {analysis.modelo_version}</p>}
         </div>
         <Badge variant={config.color === 'primary' ? 'success' : config.color === 'amber' ? 'warning' : 'danger'}>
           {analysis.categoria}
         </Badge>
       </div>
+
+      {draft ? (
+        <div className="space-y-2">
+          <div className="flex flex-wrap items-center gap-3">
+            <Button onClick={saveDraft} loading={saving}>Guardar en mi historial</Button>
+            {!token && <p className="text-sm text-gray-600">Inicia sesión para guardar este resultado.</p>}
+          </div>
+          {saveError && <p role="alert" className="text-sm text-danger-600">{saveError}</p>}
+        </div>
+      ) : (
+        <p className="text-sm font-medium text-primary-700">Guardado en tu historial</p>
+      )}
 
       <Card className={config.bgClass}>
         <CardContent className="space-y-6">
@@ -71,7 +147,7 @@ export function ResultsPage() {
               <p className="text-sm text-gray-500">Costo mensual estimado</p>
               <p className="text-3xl font-bold text-gray-900">{formatCurrency(analysis.costo_estimado_mensual)}</p>
               <p className="text-sm text-gray-500 mt-1">
-                Basado en {formatCurrency(REFERENCE_RATE)}/kWh · {analysis.consumo_kwh} kWh/mes
+                Basado en {formatCurrency(REFERENCE_RATE)}/kWh
               </p>
             </div>
           </div>
