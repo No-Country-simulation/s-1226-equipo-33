@@ -1,4 +1,4 @@
-import { Outlet, Link, useLocation } from 'react-router-dom';
+import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
 import { useState } from 'react';
 import { cn } from '../../utils/helpers';
 import { Icon } from '../ui/Icon';
@@ -6,6 +6,7 @@ import { Badge } from '../ui/Badge';
 import { USE_MOCKS } from '../../services/api';
 import { REFERENCE_RATE } from '../../constants';
 import { formatCurrency } from '../../utils/helpers';
+import { setSessionToken, useSessionToken } from '../../services/session';
 
 const navigation = [
   { path: '/', label: 'Inicio', icon: 'home' },
@@ -18,6 +19,8 @@ const navigation = [
 
 export function Layout({ children }: { children?: React.ReactNode }) {
   const location = useLocation();
+  const navigate = useNavigate();
+  const token = useSessionToken();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   
   return (
@@ -61,6 +64,18 @@ export function Layout({ children }: { children?: React.ReactNode }) {
                   Modo demo
                 </Badge>
               )}
+              {!USE_MOCKS && (token ? (
+                <button className="text-sm font-medium text-gray-700 whitespace-nowrap" onClick={() => {
+                  setSessionToken(null);
+                  navigate('/', { replace: true });
+                }}>
+                  Cerrar sesión
+                </button>
+              ) : (
+                <Link to="/sesion" className="text-sm font-medium text-primary-700 whitespace-nowrap">
+                  Iniciar sesión
+                </Link>
+              ))}
               <button
                 className="md:hidden p-2 rounded-lg text-gray-600 hover:bg-gray-100"
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
