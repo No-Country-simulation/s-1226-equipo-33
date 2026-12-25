@@ -10,6 +10,7 @@ import { useHistory } from '../hooks/useHistory';
 import { useToast } from '../hooks/useToast';
 import { formatCurrency, formatDate, formatShortDate, downloadFile } from '../utils/helpers';
 import { CATEGORY_CONFIG } from '../constants';
+import { USE_MOCKS } from '../services/api';
 
 type CategoryFilter = 'Todos' | 'Eficiente' | 'Moderado' | 'Ineficiente';
 
@@ -117,10 +118,10 @@ export function HistoryPage() {
                 <Icon name="download" className="w-4 h-4" />
                 Exportar CSV
               </Button>
-              <Button variant="outline" onClick={() => setShowClearConfirm(true)}>
+              {USE_MOCKS && <Button variant="outline" onClick={() => setShowClearConfirm(true)}>
                 <Icon name="trash-2" className="w-4 h-4" />
                 Limpiar todo
-              </Button>
+              </Button>}
             </>
           )}
           <Link to="/analisis">
@@ -185,12 +186,12 @@ export function HistoryPage() {
             description="Completa tu primer formulario para ver los resultados aquí y poder hacer seguimiento en el tiempo."
             action={{ label: 'Analizar mi consumo', onClick: () => navigate('/analisis') }}
           />
-          <div className="text-center">
+          {USE_MOCKS && <div className="text-center">
             <Button variant="outline" onClick={handleRestoreDemo}>
               <Icon name="refresh-cw" className="w-4 h-4" />
               Cargar datos de ejemplo
             </Button>
-          </div>
+          </div>}
         </div>
       ) : (
         <Card className="overflow-hidden">
@@ -227,19 +228,18 @@ export function HistoryPage() {
                     <td className="px-4 py-4">
                       <div className="flex items-center gap-2">
                         <Link
-                          to="/resultados"
-                          state={{ analysis }}
+                          to={`/resultados/${analysis.id}`}
                           className="text-primary-600 hover:text-primary-800 text-sm font-medium"
                         >
                           Ver detalle
                         </Link>
-                        <button
+                        {USE_MOCKS && <button
                           onClick={() => handleDelete(analysis.id)}
                           className="text-danger-600 hover:text-danger-800 text-sm font-medium"
                           aria-label={`Eliminar análisis del ${formatShortDate(analysis.fecha)}`}
                         >
                           Eliminar
-                        </button>
+                        </button>}
                       </div>
                     </td>
                   </tr>
