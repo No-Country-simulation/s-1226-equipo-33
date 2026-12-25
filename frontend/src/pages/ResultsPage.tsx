@@ -7,7 +7,7 @@ import { Icon } from '../components/ui/Icon';
 import { CATEGORY_CONFIG, REFERENCE_RATE } from '../constants';
 import { formatCurrency, formatDate } from '../utils/helpers';
 import { cn } from '../utils/helpers';
-import type { AnalysisDraft, EnergyAnalysisResponse } from '../types';
+import type { AnalysisDraft, Diagnosis, EnergyAnalysisResponse } from '../types';
 import { api } from '../services/api';
 import { useSessionToken } from '../services/session';
 import { Loading } from '../components/ui/Loading';
@@ -130,7 +130,7 @@ function ResultDetail({ id, draft, initialSaveError }: {
               <h2 id="category-title" className="text-2xl font-bold text-gray-900">
                 Perfil: <span className={config.textClass}>{analysis.categoria}</span>
               </h2>
-              <p className="mt-1 text-gray-600">{config.description}</p>
+              <p className="mt-1 text-gray-600">{diagnosis?.resumen ?? config.description}</p>
               {analysis.probabilidad < 0.6 && (
                 <p className="mt-2 text-sm text-gray-600">
                   Tu caso está cerca del límite entre categorías. Tómalo como una orientación.
@@ -165,6 +165,7 @@ function ResultDetail({ id, draft, initialSaveError }: {
             <p className="text-xs text-gray-500">{(analysis.consumo_kwh * 12).toLocaleString('es-AR')} kWh/año</p>
           </CardContent>
         </Card>
+        {diagnosis ? <DiagnosisCards diagnosis={diagnosis} /> : <>
         <Card>
           <CardContent className="space-y-1">
             <p className="text-sm text-gray-500">Vs. promedio hogar ({nationalAvgKwh} kWh)</p>
@@ -187,6 +188,7 @@ function ResultDetail({ id, draft, initialSaveError }: {
             </p>
           </CardContent>
         </Card>
+        </>}
       </div>
 
       <Card>
@@ -216,9 +218,9 @@ function ResultDetail({ id, draft, initialSaveError }: {
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-3 text-sm text-gray-600">
-          <p><strong>Categoría:</strong> Se clasifica según tu consumo mensual, uso en horario pico (18:00–23:00), cantidad de equipos, horas de alto consumo y tipo de inmueble.</p>
+          <p><strong>Categoría:</strong> Se compara tu consumo mensual con el de perfiles parecidos en tipo de inmueble, cantidad de equipos y horas de alto consumo.</p>
           <p><strong>Costo estimado:</strong> Consumo (kWh) × {formatCurrency(REFERENCE_RATE)}/kWh. Tu factura real puede variar según tu distribuidora, subsidios, impuestos y cargos fijos.</p>
-          <p><strong>Recomendaciones:</strong> Generadas con criterios prácticos de eficiencia energética residencial y comercial.</p>
+          <p><strong>Recomendaciones:</strong> Dependen de tu categoría, tus horas de alto consumo y el uso en horario pico (18:00–23:00).</p>
         </CardContent>
       </Card>
 

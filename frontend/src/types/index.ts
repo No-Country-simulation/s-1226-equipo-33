@@ -6,6 +6,15 @@ export interface EnergyAnalysisRequest {
   horas_alto_consumo: number;
 }
 
+export interface Diagnosis {
+  resumen: string;
+  consumo_esperado_kwh: number;
+  diferencia_porcentaje: number;
+  categoria_objetivo: 'Eficiente' | 'Moderado' | null;
+  consumo_objetivo_kwh: number | null;
+  ahorro_mensual_estimado: number | null;
+}
+
 export interface EnergyAnalysisResponse {
   id: string;
   fecha: string;
@@ -15,6 +24,7 @@ export interface EnergyAnalysisResponse {
   costo_estimado_mensual: number;
   consumo_kwh: number;
   modelo_version?: string;
+  diagnostico?: Diagnosis | null;
 }
 
 export interface EnergyAnalysis extends EnergyAnalysisResponse {}
