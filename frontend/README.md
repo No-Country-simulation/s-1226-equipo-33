@@ -4,29 +4,28 @@ MVP para hackathon: aplicación web que analiza el consumo eléctrico, clasifica
 
 ## Stack tecnológico
 
-- **Frontend**: React 18 + Vite + TypeScript
+- **Frontend**: React + Vite + TypeScript
 - **Estilos**: Tailwind CSS
-- **Routing**: React Router v6
+- **Routing**: React Router
 - **Gráficos**: Recharts
 - **Iconos**: Lucide React
 - **Utilidades**: clsx, date-fns (formato nativo Intl)
 
 ## Requisitos previos
 
-- Node.js 18+
-- npm 9+
-- Backend Spring Boot (opcional, ver modo demo)
+- Node.js 24 y npm
+- Spring Boot, MySQL y el servicio de predicción para el modo real
 
 ## Instalación y ejecución local
 
 ```bash
 # 1. Clonar e instalar dependencias
-cd energiai
-npm install
+cd frontend
+npm ci
 
 # 2. Configurar variables de entorno
 cp .env.example .env
-# Edita .env con tu URL de API o deja VITE_USE_MOCKS=true
+# Edita .env si Spring escucha en otro puerto.
 
 # 3. Ejecutar en desarrollo
 npm run dev
@@ -38,8 +37,15 @@ npm run dev
 
 | Variable | Descripción | Valor por defecto |
 |----------|-------------|-------------------|
-| `VITE_API_URL` | URL base de la API REST (Spring Boot) | `http://localhost:8080/api` |
-| `VITE_USE_MOCKS` | Activar modo demo con datos simulados | `true` |
+| `VITE_API_URL` | URL base de la API REST (Spring Boot) | `http://localhost:8080` |
+| `VITE_USE_MOCKS` | Activar modo demo con datos simulados | `false` |
+
+### Modo real
+
+Arranca FastAPI, Spring Boot y MySQL siguiendo el [README de data](../data/README.md).
+Si Vite abre en otro puerto u origen, pasa el origen exacto a Spring con `CORS_ORIGINS`.
+En la web puedes enviar el formulario y ver la predicción sin cuenta. Para conservarla, pulsa «Guardar en mi historial». Si necesitas iniciar sesión o crear una cuenta, la web conserva el formulario y completa el guardado al terminar la autenticación. Spring calcula de nuevo el resultado con el modelo activo al guardar.
+El historial y los detalles guardados se consultan con el token de la cuenta. La carga por CSV pide sesión porque guarda cada fila procesada. La exportación a CSV está disponible en ambos modos.
 
 ### Modo demostración
 
@@ -83,10 +89,10 @@ src/
 
 1. **Inicio** (`/`) - Presentación, características y CTA
 2. **Formulario** (`/analisis`) - 5 campos con validación tiempo real, ayuda contextual, botón "Cargar ejemplo"
-3. **Resultados** (`/resultados`) - Categoría con color/icono, probabilidad, coste estimado, recomendaciones
-4. **Historial** (`/historial`) - Tabla con todos los análisis, eliminación individual y masiva
+3. **Resultados** (`/resultados`) - Categoría con color/icono, consumo, costo estimado y recomendaciones
+4. **Historial** (`/historial`) - Análisis de la cuenta y exportación. El borrado está disponible en el historial local del modo demo.
 5. **Dashboard** (`/dashboard`) - Gráficos de consumo/coste en tiempo, barras por categoría, comparación de períodos
-6. **Simulador** (`/simulador`) - Calcula ahorro variando kWh (kWh × 0,75 €)
+6. **Simulador** (`/simulador`) - Calcula ahorro variando kWh (kWh × R$ 0,75)
 7. **Carga CSV** (`/csv`) - Subida masiva, validación fila a fila, exportación de errores
 
 ## Accesibilidad
@@ -142,7 +148,7 @@ En el build, Vite inyecta las variables en tiempo de compilación. Para producci
 
 ```bash
 # .env.production
-VITE_API_URL=https://api.tudominio.com/api
+VITE_API_URL=https://api.tudominio.com
 VITE_USE_MOCKS=false
 
 npm run build
@@ -195,7 +201,7 @@ GET    /analisis-energetico/{id} # Detalle por ID
 }
 ```
 
-**Tarifa de referencia:** 0,75 €/kWh (configurable en `constants/index.ts`)
+**Tarifa de referencia:** R$ 0,75/kWh (configurable en `constants/index.ts`)
 
 ## Licencia
 
