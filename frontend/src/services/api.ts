@@ -133,6 +133,9 @@ async function request(path: string, body?: object, requiresSession = true) {
 async function readJson<T>(response: Response): Promise<T> {
   if (!response.ok) {
     const error = await response.json().catch(() => null);
+    if (Array.isArray(error) && error.length) {
+      throw new Error(error.map(item => `${item.campo}: ${item.mensaje}`).join('. '));
+    }
     throw new Error(error?.mensaje || error?.message || `Error de la API (${response.status})`);
   }
   return response.json();
