@@ -2,7 +2,7 @@ export interface EnergyAnalysisRequest {
   consumo_kwh: number;
   uso_horario_pico: boolean;
   cantidad_equipos: number;
-  tipo_inmueble: 'Casa' | 'Departamento' | 'PH' | 'Local comercial';
+  tipo_inmueble: 'Casa' | 'Departamento' | 'Local comercial';
   horas_alto_consumo: number;
 }
 

@@ -9,7 +9,6 @@ export const CURRENCY_LOCALE = 'es-AR';
 export const PROPERTY_TYPES = [
   { value: 'Casa', label: 'Casa' },
   { value: 'Departamento', label: 'Departamento' },
-  { value: 'PH', label: 'PH (Propiedad Horizontal)' },
   { value: 'Local comercial', label: 'Local comercial' },
 ] as const;
 
@@ -79,7 +78,7 @@ export const MOCK_ANALYSES: MockAnalysisData[] = [
       consumo_kwh: 245,
       uso_horario_pico: false,
       cantidad_equipos: 6,
-      tipo_inmueble: 'PH',
+      tipo_inmueble: 'Departamento',
       horas_alto_consumo: 3.5,
     },
     response: {
@@ -199,7 +198,7 @@ export const APPLIANCE_CONSUMPTION_GUIDE = [
 
 export const SAMPLE_CSV_CONTENT = `consumo_kwh,uso_horario_pico,cantidad_equipos,tipo_inmueble,horas_alto_consumo
 185,false,5,Departamento,2
-290,false,6,PH,4
+290,false,6,Departamento,4
 380,true,8,Casa,6
 590,true,12,Local comercial,9`;
 

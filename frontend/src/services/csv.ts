@@ -46,8 +46,8 @@ export function validateCSVRow(row: CSVRow): { valid: boolean; errors: string[];
   }
   
   const tipo_inmueble = row.tipo_inmueble;
-  if (!['Casa', 'Departamento', 'PH', 'Local comercial'].includes(tipo_inmueble)) {
-    errors.push('tipo_inmueble debe ser: Casa, Departamento, PH o Local comercial');
+  if (!PROPERTY_TYPES.some(type => type.value === tipo_inmueble)) {
+    errors.push('tipo_inmueble debe ser: Casa, Departamento o Local comercial');
   }
   
   const horas_alto_consumo = parseFloat(row.horas_alto_consumo);
@@ -108,7 +108,7 @@ export function generateCSVTemplate(): string {
   const rows = [
     ['185', 'false', '5', 'Departamento', '2'],
     ['380', 'true', '8', 'Casa', '6'],
-    ['290', 'false', '6', 'PH', '4'],
+    ['290', 'false', '6', 'Departamento', '4'],
     ['590', 'true', '12', 'Local comercial', '9'],
   ];
   return [headers.join(','), ...rows.map(r => r.join(','))].join('\n');

@@ -7,7 +7,7 @@ type FormData = {
   consumo_kwh: string | number;
   uso_horario_pico: boolean;
   cantidad_equipos: string | number;
-  tipo_inmueble: 'Casa' | 'Departamento' | 'PH' | 'Local comercial' | '';
+  tipo_inmueble: 'Casa' | 'Departamento' | 'Local comercial' | '';
   horas_alto_consumo: string | number;
 };
 

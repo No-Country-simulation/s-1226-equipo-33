@@ -202,7 +202,7 @@ export function CSVUploadPage() {
                 <li>• <strong>consumo_kwh:</strong> Número mayor que 0 (ej. 350)</li>
                 <li>• <strong>uso_horario_pico:</strong> true/false, sí/no, 1/0</li>
                 <li>• <strong>cantidad_equipos:</strong> Entero &gt;= 0 (ej. 8)</li>
-                <li>• <strong>tipo_inmueble:</strong> Casa, Departamento, PH o Local comercial</li>
+                <li>• <strong>tipo_inmueble:</strong> Casa, Departamento o Local comercial</li>
                 <li>• <strong>horas_alto_consumo:</strong> Número entre 0 y 24 (ej. 6)</li>
               </ul>
             </div>
