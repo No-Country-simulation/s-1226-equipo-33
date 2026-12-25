@@ -53,7 +53,7 @@ def predict(payload: AnalysisInput, request: Request):
     model = artifact["pipeline"]
     fields = payload.model_dump()
     fields["consumo_kwh"] = float(payload.consumo_kwh)
-    fields["uso_horario_pico"] = int(payload.uso_horario_pico)
+    # El horario pico no entra al modelo: Spring lo usa para las recomendaciones.
     frame = pd.DataFrame([fields], columns=FEATURES)
     probabilities = model.predict_proba(frame)[0]
     best = probabilities.argmax()
