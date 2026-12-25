@@ -277,7 +277,7 @@ export function DashboardPage() {
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
               <Icon name="bar-chart-2" className="w-5 h-5" />
-              Costo estimado en el tiempo ($ ARS)
+              Costo estimado en el tiempo (BRL)
             </CardTitle>
           </CardHeader>
           <CardContent>

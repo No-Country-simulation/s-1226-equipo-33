@@ -9,8 +9,8 @@ export function formatCurrency(amount: number): string {
   return new Intl.NumberFormat(CURRENCY_LOCALE, {
     style: 'currency',
     currency: CURRENCY,
-    minimumFractionDigits: 0,
-    maximumFractionDigits: 0,
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
   }).format(amount);
 }
 

@@ -145,7 +145,7 @@ export function HistoryPage() {
             <CardContent className="space-y-1">
               <p className="text-sm text-gray-500">Costo promedio mensual</p>
               <p className="text-2xl font-bold text-gray-900">{formatCurrency(summary.avgCost)}</p>
-              <p className="text-xs text-gray-500">Estimado en pesos argentinos</p>
+              <p className="text-xs text-gray-500">Estimado en reales brasileños</p>
             </CardContent>
           </Card>
           <Card>

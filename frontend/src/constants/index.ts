@@ -1,9 +1,9 @@
 import type { MockAnalysisData, EnergyAnalysisRequest } from '../types';
 
-export const REFERENCE_RATE = 38.50; // ARS por kWh (tarifa residencial promedio con subsidios 2024)
+export const REFERENCE_RATE = 0.75; // Tarifa de referencia del reto en BRL por kWh
 
-export const CURRENCY = 'ARS';
-export const CURRENCY_SYMBOL = '$';
+export const CURRENCY = 'BRL';
+export const CURRENCY_SYMBOL = 'R$';
 export const CURRENCY_LOCALE = 'es-AR';
 
 export const PROPERTY_TYPES = [
