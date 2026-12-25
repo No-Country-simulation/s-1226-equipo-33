@@ -1,0 +1,3601 @@
+consumo_kwh,uso_horario_pico,cantidad_equipos,tipo_inmueble,horas_alto_consumo,categoria
+80.69,true,4,Departamento,1,Eficiente
+259.92,false,8,Casa,10,Eficiente
+229.44,false,8,Local comercial,6,Eficiente
+211.63,true,6,Departamento,6,Moderado
+577.78,true,19,Casa,6,Ineficiente
+345.31,true,11,Local comercial,9,Eficiente
+127.23,false,8,Departamento,1,Eficiente
+334.37,true,16,Casa,6,Moderado
+559.30,false,9,Local comercial,9,Ineficiente
+338.48,true,12,Departamento,7,Ineficiente
+165.53,true,6,Casa,5,Eficiente
+389.96,false,13,Local comercial,4,Ineficiente
+177.33,false,8,Departamento,2,Ineficiente
+198.46,true,7,Casa,4,Eficiente
+436.50,true,18,Local comercial,7,Eficiente
+214.31,true,8,Departamento,7,Eficiente
+219.47,true,6,Casa,7,Eficiente
+611.24,false,24,Local comercial,8,Moderado
+193.84,false,10,Departamento,2,Ineficiente
+311.47,true,13,Casa,8,Eficiente
+291.97,true,10,Local comercial,11,Eficiente
+128.46,true,4,Departamento,2,Ineficiente
+336.18,true,7,Casa,8,Moderado
+722.15,true,14,Local comercial,11,Ineficiente
+249.59,true,4,Departamento,6,Ineficiente
+305.50,false,15,Casa,3,Moderado
+664.50,true,14,Local comercial,11,Ineficiente
+185.30,true,7,Departamento,7,Eficiente
+533.17,true,16,Casa,4,Ineficiente
+332.33,true,6,Local comercial,12,Eficiente
+156.45,true,8,Departamento,7,Eficiente
+152.88,true,7,Casa,3,Eficiente
+765.60,false,23,Local comercial,5,Ineficiente
+159.66,false,5,Departamento,3,Moderado
+353.32,true,11,Casa,10,Eficiente
+526.13,true,15,Local comercial,9,Moderado
+141.10,false,11,Departamento,4,Eficiente
+229.08,true,5,Casa,10,Eficiente
+485.35,false,7,Local comercial,6,Ineficiente
+162.88,false,4,Departamento,5,Moderado
+508.10,true,9,Casa,9,Ineficiente
+340.43,false,12,Local comercial,4,Eficiente
+250.71,true,9,Departamento,4,Ineficiente
+284.39,false,8,Casa,2,Ineficiente
+322.33,false,9,Local comercial,6,Moderado
+220.37,false,9,Departamento,2,Ineficiente
+409.95,true,7,Casa,9,Moderado
+273.61,true,7,Local comercial,11,Eficiente
+113.54,false,6,Departamento,2,Eficiente
+427.46,false,17,Casa,2,Ineficiente
+705.31,true,14,Local comercial,10,Ineficiente
+199.04,true,11,Departamento,6,Eficiente
+181.84,false,11,Casa,2,Eficiente
+409.33,false,16,Local comercial,3,Moderado
+150.65,false,11,Departamento,2,Eficiente
+290.81,true,10,Casa,3,Ineficiente
+446.40,true,18,Local comercial,4,Moderado
+204.31,false,12,Departamento,1,Moderado
+350.57,false,15,Casa,6,Eficiente
+459.04,false,14,Local comercial,9,Eficiente
+231.08,false,8,Departamento,7,Ineficiente
+179.82,true,8,Casa,3,Eficiente
+338.26,true,17,Local comercial,4,Eficiente
+307.72,true,10,Departamento,7,Ineficiente
+280.97,true,5,Casa,10,Eficiente
+538.55,false,10,Local comercial,7,Ineficiente
+182.85,false,5,Departamento,3,Ineficiente
+441.32,true,11,Casa,6,Ineficiente
+238.17,true,7,Local comercial,4,Eficiente
+161.07,true,3,Departamento,3,Ineficiente
+435.64,true,10,Casa,9,Moderado
+372.90,true,9,Local comercial,4,Moderado
+138.44,true,8,Departamento,5,Eficiente
+296.99,true,14,Casa,7,Eficiente
+314.80,true,17,Local comercial,6,Eficiente
+375.84,true,11,Departamento,7,Ineficiente
+433.60,true,12,Casa,4,Ineficiente
+413.11,true,6,Local comercial,5,Ineficiente
+352.88,true,9,Departamento,7,Ineficiente
+309.82,true,13,Casa,4,Eficiente
+522.16,true,7,Local comercial,10,Ineficiente
+156.96,true,8,Departamento,3,Eficiente
+297.09,false,5,Casa,5,Ineficiente
+557.09,true,14,Local comercial,8,Ineficiente
+251.31,false,11,Departamento,3,Ineficiente
+274.92,false,10,Casa,6,Moderado
+442.13,true,16,Local comercial,9,Eficiente
+166.68,false,12,Departamento,2,Moderado
+353.35,true,11,Casa,7,Ineficiente
+463.06,true,16,Local comercial,12,Eficiente
+187.38,false,7,Departamento,5,Eficiente
+471.15,true,14,Casa,10,Ineficiente
+450.88,true,18,Local comercial,5,Moderado
+147.68,false,3,Departamento,3,Ineficiente
+349.09,true,15,Casa,9,Eficiente
+459.09,true,21,Local comercial,5,Moderado
+285.89,false,12,Departamento,3,Ineficiente
+207.18,true,14,Casa,5,Eficiente
+392.89,true,13,Local comercial,10,Eficiente
+251.35,true,9,Departamento,6,Ineficiente
+500.67,true,20,Casa,8,Ineficiente
+535.59,true,9,Local comercial,9,Ineficiente
+302.94,false,11,Departamento,4,Ineficiente
+452.20,false,8,Casa,9,Ineficiente
+1050.07,true,23,Local comercial,12,Ineficiente
+302.92,true,12,Departamento,7,Moderado
+418.67,true,19,Casa,4,Moderado
+483.14,true,13,Local comercial,7,Moderado
+118.73,false,6,Departamento,3,Eficiente
+295.16,true,13,Casa,7,Eficiente
+469.25,true,10,Local comercial,6,Ineficiente
+147.63,false,4,Departamento,4,Moderado
+328.28,true,6,Casa,5,Ineficiente
+604.74,true,24,Local comercial,3,Moderado
+143.79,false,10,Departamento,1,Moderado
+668.67,true,18,Casa,10,Ineficiente
+482.31,true,13,Local comercial,10,Moderado
+186.63,true,9,Departamento,3,Moderado
+460.48,false,10,Casa,9,Moderado
+464.13,true,18,Local comercial,12,Eficiente
+113.99,true,9,Departamento,2,Eficiente
+375.23,false,17,Casa,7,Eficiente
+559.08,true,18,Local comercial,7,Moderado
+113.90,false,4,Departamento,4,Eficiente
+441.94,true,16,Casa,5,Ineficiente
+156.59,false,7,Local comercial,3,Eficiente
+95.62,false,5,Departamento,2,Eficiente
+337.97,true,11,Casa,9,Eficiente
+196.48,false,9,Local comercial,5,Eficiente
+208.78,true,7,Departamento,5,Eficiente
+318.24,true,11,Casa,3,Ineficiente
+510.53,true,9,Local comercial,7,Ineficiente
+258.95,false,12,Departamento,7,Moderado
+221.83,false,16,Casa,3,Eficiente
+535.69,false,19,Local comercial,10,Eficiente
+289.07,false,10,Departamento,6,Ineficiente
+426.14,true,13,Casa,10,Moderado
+841.09,true,24,Local comercial,7,Ineficiente
+128.34,false,4,Departamento,3,Moderado
+375.70,false,17,Casa,7,Eficiente
+520.11,true,21,Local comercial,6,Eficiente
+277.94,false,12,Departamento,6,Moderado
+290.43,false,11,Casa,3,Moderado
+534.82,true,13,Local comercial,10,Moderado
+104.41,false,3,Departamento,1,Ineficiente
+356.28,true,14,Casa,7,Eficiente
+544.02,true,23,Local comercial,8,Eficiente
+142.24,false,7,Departamento,2,Eficiente
+272.94,false,10,Casa,5,Eficiente
+462.03,true,24,Local comercial,11,Eficiente
+132.22,false,6,Departamento,3,Eficiente
+374.93,false,9,Casa,6,Moderado
+563.32,false,10,Local comercial,10,Moderado
+279.03,false,10,Departamento,4,Ineficiente
+434.81,false,13,Casa,9,Moderado
+389.44,true,8,Local comercial,12,Eficiente
+179.99,false,12,Departamento,3,Eficiente
+389.70,true,18,Casa,5,Moderado
+536.41,true,20,Local comercial,7,Moderado
+308.62,false,12,Departamento,5,Ineficiente
+247.58,false,11,Casa,5,Eficiente
+433.08,true,11,Local comercial,11,Moderado
+170.95,false,12,Departamento,4,Eficiente
+613.05,false,14,Casa,9,Ineficiente
+411.03,true,24,Local comercial,6,Eficiente
+91.11,true,5,Departamento,3,Eficiente
+380.43,true,14,Casa,6,Ineficiente
+504.76,true,18,Local comercial,7,Moderado
+214.57,false,12,Departamento,1,Moderado
+289.08,false,5,Casa,3,Ineficiente
+947.35,true,24,Local comercial,12,Ineficiente
+167.46,false,7,Departamento,5,Eficiente
+476.47,false,19,Casa,6,Moderado
+412.86,true,21,Local comercial,4,Eficiente
+228.22,false,4,Departamento,7,Ineficiente
+294.63,true,14,Casa,8,Eficiente
+516.47,true,8,Local comercial,8,Ineficiente
+177.21,true,9,Departamento,7,Eficiente
+388.94,false,19,Casa,8,Eficiente
+455.99,true,21,Local comercial,10,Eficiente
+167.87,false,5,Departamento,3,Moderado
+229.21,true,5,Casa,5,Moderado
+741.17,false,23,Local comercial,9,Ineficiente
+123.42,false,4,Departamento,4,Eficiente
+538.69,true,14,Casa,10,Ineficiente
+502.66,true,21,Local comercial,6,Eficiente
+359.01,true,12,Departamento,5,Ineficiente
+462.46,true,13,Casa,8,Moderado
+350.69,true,6,Local comercial,7,Moderado
+260.22,false,10,Departamento,7,Moderado
+464.09,true,15,Casa,10,Moderado
+395.49,true,16,Local comercial,6,Eficiente
+194.71,false,9,Departamento,1,Ineficiente
+551.10,true,17,Casa,8,Ineficiente
+574.92,false,10,Local comercial,10,Ineficiente
+263.92,false,8,Departamento,7,Moderado
+398.70,true,19,Casa,2,Ineficiente
+300.16,false,10,Local comercial,4,Eficiente
+356.57,true,12,Departamento,6,Ineficiente
+551.43,true,17,Casa,7,Ineficiente
+477.32,true,23,Local comercial,3,Ineficiente
+184.49,true,7,Departamento,2,Ineficiente
+507.79,false,8,Casa,9,Ineficiente
+301.25,true,7,Local comercial,8,Eficiente
+184.31,false,9,Departamento,2,Moderado
+317.59,false,10,Casa,4,Ineficiente
+453.57,true,13,Local comercial,10,Moderado
+257.02,false,7,Departamento,4,Ineficiente
+300.52,true,19,Casa,6,Eficiente
+617.83,true,17,Local comercial,12,Moderado
+243.59,true,7,Departamento,4,Ineficiente
+330.12,false,20,Casa,3,Eficiente
+613.95,false,15,Local comercial,7,Ineficiente
+185.07,false,7,Departamento,1,Ineficiente
+324.24,true,6,Casa,9,Eficiente
+601.83,true,13,Local comercial,12,Ineficiente
+283.87,true,12,Departamento,3,Ineficiente
+224.29,true,9,Casa,3,Eficiente
+316.57,true,20,Local comercial,3,Eficiente
+129.72,true,7,Departamento,3,Eficiente
+681.69,true,16,Casa,10,Ineficiente
+644.73,true,14,Local comercial,10,Ineficiente
+192.22,false,4,Departamento,4,Ineficiente
+402.25,true,17,Casa,10,Moderado
+625.79,true,14,Local comercial,11,Ineficiente
+299.36,false,7,Departamento,5,Ineficiente
+311.50,true,8,Casa,5,Ineficiente
+381.55,true,23,Local comercial,8,Eficiente
+186.70,false,10,Departamento,6,Eficiente
+158.04,false,6,Casa,2,Eficiente
+477.75,true,13,Local comercial,11,Eficiente
+180.25,true,11,Departamento,4,Eficiente
+333.01,true,18,Casa,3,Moderado
+340.16,true,14,Local comercial,3,Moderado
+229.73,true,6,Departamento,7,Ineficiente
+394.73,false,16,Casa,2,Ineficiente
+484.42,true,20,Local comercial,4,Ineficiente
+129.32,true,3,Departamento,1,Ineficiente
+231.50,true,11,Casa,3,Eficiente
+543.50,false,12,Local comercial,6,Ineficiente
+151.10,false,12,Departamento,1,Eficiente
+309.86,true,9,Casa,10,Eficiente
+352.17,false,6,Local comercial,5,Ineficiente
+131.62,false,12,Departamento,3,Eficiente
+537.83,false,18,Casa,10,Moderado
+535.40,true,17,Local comercial,11,Moderado
+257.35,true,12,Departamento,1,Ineficiente
+336.45,true,14,Casa,9,Eficiente
+643.97,true,21,Local comercial,9,Moderado
+116.25,false,10,Departamento,1,Eficiente
+340.10,true,9,Casa,6,Moderado
+528.37,true,16,Local comercial,9,Moderado
+182.81,false,12,Departamento,4,Eficiente
+399.74,true,11,Casa,8,Moderado
+551.17,true,20,Local comercial,9,Eficiente
+164.81,false,8,Departamento,6,Eficiente
+292.49,false,20,Casa,3,Eficiente
+248.74,true,9,Local comercial,8,Eficiente
+238.90,false,11,Departamento,5,Moderado
+308.71,false,18,Casa,2,Eficiente
+624.06,true,24,Local comercial,11,Moderado
+103.27,true,4,Departamento,3,Eficiente
+350.03,true,13,Casa,5,Moderado
+702.69,true,23,Local comercial,3,Ineficiente
+153.93,false,7,Departamento,1,Ineficiente
+271.07,false,15,Casa,7,Eficiente
+655.02,false,18,Local comercial,4,Ineficiente
+166.07,true,4,Departamento,6,Moderado
+282.14,false,15,Casa,4,Eficiente
+603.37,true,24,Local comercial,12,Eficiente
+155.71,true,12,Departamento,1,Moderado
+398.26,true,18,Casa,9,Eficiente
+417.13,false,22,Local comercial,4,Eficiente
+163.61,true,12,Departamento,4,Eficiente
+395.35,false,17,Casa,2,Ineficiente
+244.09,false,10,Local comercial,7,Eficiente
+193.37,false,9,Departamento,2,Ineficiente
+243.73,false,16,Casa,3,Eficiente
+494.89,false,6,Local comercial,10,Moderado
+207.45,true,12,Departamento,4,Eficiente
+391.61,false,17,Casa,2,Ineficiente
+398.03,false,20,Local comercial,8,Eficiente
+208.34,false,9,Departamento,5,Moderado
+283.40,false,14,Casa,7,Eficiente
+665.68,true,22,Local comercial,4,Ineficiente
+228.59,true,8,Departamento,3,Ineficiente
+203.14,false,9,Casa,5,Eficiente
+418.10,false,10,Local comercial,4,Ineficiente
+277.41,true,10,Departamento,7,Moderado
+392.44,false,15,Casa,7,Moderado
+418.38,true,15,Local comercial,7,Moderado
+146.29,false,7,Departamento,4,Eficiente
+436.63,true,14,Casa,3,Ineficiente
+863.33,true,22,Local comercial,9,Ineficiente
+117.40,true,3,Departamento,4,Eficiente
+584.79,true,20,Casa,10,Moderado
+288.52,true,16,Local comercial,4,Eficiente
+162.71,true,10,Departamento,4,Eficiente
+341.55,true,16,Casa,6,Eficiente
+384.97,false,7,Local comercial,8,Moderado
+227.51,false,9,Departamento,3,Ineficiente
+252.64,false,9,Casa,7,Eficiente
+495.41,true,17,Local comercial,7,Moderado
+231.03,false,12,Departamento,6,Eficiente
+487.87,true,15,Casa,4,Ineficiente
+538.22,true,22,Local comercial,4,Moderado
+94.61,false,3,Departamento,3,Eficiente
+363.12,false,20,Casa,5,Eficiente
+552.03,true,15,Local comercial,4,Ineficiente
+201.27,true,11,Departamento,1,Ineficiente
+402.57,false,9,Casa,8,Ineficiente
+544.83,false,11,Local comercial,10,Ineficiente
+198.44,true,6,Departamento,4,Ineficiente
+514.86,true,19,Casa,5,Ineficiente
+601.59,true,21,Local comercial,6,Moderado
+185.00,true,10,Departamento,4,Eficiente
+373.30,true,18,Casa,4,Moderado
+331.96,true,14,Local comercial,3,Eficiente
+139.48,true,4,Departamento,6,Eficiente
+247.07,false,7,Casa,4,Moderado
+656.91,false,19,Local comercial,4,Ineficiente
+131.60,false,3,Departamento,4,Eficiente
+274.88,false,17,Casa,3,Eficiente
+244.01,true,9,Local comercial,8,Eficiente
+258.09,true,10,Departamento,6,Ineficiente
+235.09,false,19,Casa,2,Eficiente
+490.51,true,10,Local comercial,11,Moderado
+110.32,false,7,Departamento,2,Eficiente
+408.20,false,19,Casa,3,Moderado
+404.44,true,23,Local comercial,3,Eficiente
+115.30,false,5,Departamento,3,Eficiente
+406.63,true,18,Casa,4,Moderado
+537.65,true,17,Local comercial,4,Ineficiente
+230.32,false,11,Departamento,5,Moderado
+415.47,false,17,Casa,7,Eficiente
+472.87,true,8,Local comercial,8,Ineficiente
+168.80,true,12,Departamento,6,Eficiente
+363.34,true,15,Casa,4,Moderado
+536.41,true,21,Local comercial,5,Ineficiente
+185.03,false,10,Departamento,1,Ineficiente
+413.59,true,6,Casa,7,Ineficiente
+637.74,true,23,Local comercial,10,Ineficiente
+237.10,true,7,Departamento,3,Ineficiente
+402.43,false,15,Casa,6,Moderado
+433.40,true,18,Local comercial,10,Eficiente
+247.08,true,10,Departamento,3,Ineficiente
+459.24,false,18,Casa,3,Ineficiente
+456.58,true,23,Local comercial,7,Eficiente
+167.08,false,7,Departamento,3,Moderado
+503.89,true,19,Casa,7,Ineficiente
+797.34,true,17,Local comercial,12,Ineficiente
+93.08,true,3,Departamento,1,Eficiente
+302.02,false,10,Casa,2,Ineficiente
+479.68,false,20,Local comercial,3,Ineficiente
+133.52,false,8,Departamento,3,Eficiente
+437.97,true,9,Casa,9,Ineficiente
+464.12,true,24,Local comercial,5,Eficiente
+101.52,false,7,Departamento,2,Eficiente
+379.28,false,17,Casa,10,Eficiente
+648.35,true,20,Local comercial,6,Ineficiente
+111.29,false,10,Departamento,2,Eficiente
+579.38,false,10,Casa,9,Ineficiente
+465.00,true,16,Local comercial,8,Moderado
+335.37,false,7,Departamento,7,Ineficiente
+436.86,true,10,Casa,7,Ineficiente
+343.32,true,10,Local comercial,6,Eficiente
+248.89,false,12,Departamento,3,Moderado
+255.64,false,7,Casa,3,Ineficiente
+889.49,true,21,Local comercial,11,Ineficiente
+126.45,false,4,Departamento,2,Moderado
+406.65,true,16,Casa,4,Moderado
+607.81,true,24,Local comercial,5,Moderado
+171.89,false,3,Departamento,7,Eficiente
+427.98,true,10,Casa,7,Ineficiente
+391.84,true,22,Local comercial,7,Eficiente
+236.57,false,11,Departamento,3,Ineficiente
+453.17,true,7,Casa,10,Ineficiente
+486.04,true,10,Local comercial,5,Ineficiente
+272.65,true,8,Departamento,7,Ineficiente
+182.72,true,7,Casa,2,Eficiente
+373.43,true,12,Local comercial,12,Eficiente
+235.71,true,11,Departamento,3,Moderado
+240.42,true,17,Casa,6,Eficiente
+522.45,true,20,Local comercial,9,Eficiente
+190.91,true,5,Departamento,3,Ineficiente
+482.79,false,16,Casa,8,Moderado
+341.30,true,9,Local comercial,8,Eficiente
+167.59,false,6,Departamento,2,Ineficiente
+556.44,true,18,Casa,5,Ineficiente
+682.72,false,24,Local comercial,8,Moderado
+252.09,true,11,Departamento,4,Moderado
+266.24,true,7,Casa,8,Eficiente
+546.07,false,24,Local comercial,8,Moderado
+120.54,true,10,Departamento,3,Eficiente
+280.91,true,9,Casa,6,Moderado
+324.98,false,7,Local comercial,9,Eficiente
+195.29,false,11,Departamento,3,Moderado
+314.22,false,13,Casa,3,Moderado
+492.11,true,16,Local comercial,11,Eficiente
+127.91,true,11,Departamento,4,Eficiente
+482.15,true,15,Casa,9,Moderado
+519.85,false,22,Local comercial,5,Eficiente
+264.86,true,9,Departamento,5,Moderado
+441.62,true,20,Casa,6,Eficiente
+540.57,true,9,Local comercial,9,Ineficiente
+173.16,true,3,Departamento,5,Ineficiente
+268.44,false,12,Casa,2,Moderado
+324.96,true,18,Local comercial,5,Eficiente
+116.23,false,4,Departamento,2,Moderado
+435.85,false,18,Casa,5,Ineficiente
+327.29,true,21,Local comercial,3,Eficiente
+200.77,true,8,Departamento,6,Eficiente
+332.98,true,10,Casa,9,Eficiente
+430.49,true,14,Local comercial,12,Eficiente
+323.83,false,11,Departamento,3,Ineficiente
+324.21,true,14,Casa,5,Eficiente
+542.36,true,17,Local comercial,11,Eficiente
+353.98,true,12,Departamento,6,Ineficiente
+412.42,false,16,Casa,4,Ineficiente
+500.36,true,8,Local comercial,8,Ineficiente
+194.58,true,6,Departamento,2,Ineficiente
+353.11,false,13,Casa,4,Moderado
+316.41,true,13,Local comercial,3,Eficiente
+145.45,false,6,Departamento,1,Ineficiente
+403.03,false,8,Casa,4,Ineficiente
+682.71,true,11,Local comercial,9,Ineficiente
+226.96,false,10,Departamento,6,Eficiente
+267.68,true,14,Casa,2,Moderado
+610.19,false,23,Local comercial,3,Ineficiente
+166.49,true,3,Departamento,7,Eficiente
+292.65,false,14,Casa,2,Moderado
+585.35,true,16,Local comercial,7,Moderado
+152.51,true,10,Departamento,2,Eficiente
+386.42,false,8,Casa,7,Ineficiente
+262.72,true,11,Local comercial,3,Eficiente
+208.57,true,6,Departamento,2,Ineficiente
+503.48,true,18,Casa,10,Ineficiente
+287.58,true,11,Local comercial,5,Eficiente
+152.99,false,7,Departamento,4,Eficiente
+261.99,true,15,Casa,6,Eficiente
+495.99,false,17,Local comercial,6,Moderado
+219.51,true,5,Departamento,4,Ineficiente
+295.86,true,14,Casa,3,Eficiente
+410.07,false,13,Local comercial,6,Moderado
+305.01,false,12,Departamento,3,Ineficiente
+438.10,true,11,Casa,5,Ineficiente
+429.54,true,8,Local comercial,11,Eficiente
+266.09,false,12,Departamento,1,Ineficiente
+484.99,true,11,Casa,10,Ineficiente
+464.87,true,20,Local comercial,4,Moderado
+186.00,true,4,Departamento,5,Moderado
+411.65,true,18,Casa,9,Moderado
+223.13,false,15,Local comercial,3,Eficiente
+149.22,false,6,Departamento,5,Eficiente
+289.17,false,7,Casa,10,Eficiente
+549.84,false,21,Local comercial,3,Ineficiente
+246.62,false,9,Departamento,3,Ineficiente
+537.94,false,17,Casa,8,Ineficiente
+432.91,true,23,Local comercial,5,Eficiente
+273.77,true,11,Departamento,4,Ineficiente
+208.63,false,5,Casa,2,Ineficiente
+563.44,true,19,Local comercial,11,Eficiente
+190.98,false,8,Departamento,2,Ineficiente
+247.26,true,8,Casa,2,Ineficiente
+304.04,false,6,Local comercial,6,Moderado
+164.23,true,10,Departamento,5,Eficiente
+234.08,true,6,Casa,8,Eficiente
+291.19,true,7,Local comercial,5,Eficiente
+255.30,true,12,Departamento,3,Ineficiente
+555.69,false,15,Casa,5,Ineficiente
+351.10,true,22,Local comercial,6,Eficiente
+264.91,false,12,Departamento,6,Moderado
+461.62,false,20,Casa,2,Ineficiente
+434.50,true,22,Local comercial,8,Eficiente
+141.79,true,9,Departamento,2,Eficiente
+459.15,true,12,Casa,6,Ineficiente
+548.04,true,7,Local comercial,11,Moderado
+136.81,false,5,Departamento,4,Eficiente
+351.77,true,7,Casa,9,Moderado
+354.08,false,12,Local comercial,3,Moderado
+217.31,false,3,Departamento,7,Ineficiente
+392.95,true,11,Casa,9,Eficiente
+264.98,false,6,Local comercial,6,Eficiente
+147.39,true,10,Departamento,2,Eficiente
+431.76,true,12,Casa,10,Eficiente
+580.43,true,23,Local comercial,8,Moderado
+276.45,false,10,Departamento,4,Ineficiente
+227.76,false,15,Casa,5,Eficiente
+496.30,false,13,Local comercial,5,Ineficiente
+195.67,true,12,Departamento,6,Eficiente
+434.06,true,12,Casa,8,Moderado
+731.77,true,16,Local comercial,7,Ineficiente
+206.61,false,10,Departamento,4,Eficiente
+470.16,true,9,Casa,10,Ineficiente
+345.60,false,7,Local comercial,11,Eficiente
+245.26,false,3,Departamento,7,Ineficiente
+202.61,true,12,Casa,3,Eficiente
+670.95,false,20,Local comercial,8,Ineficiente
+148.38,true,12,Departamento,4,Eficiente
+282.71,false,18,Casa,2,Eficiente
+474.91,false,15,Local comercial,3,Ineficiente
+96.42,false,5,Departamento,1,Eficiente
+286.90,false,13,Casa,7,Eficiente
+630.61,true,18,Local comercial,10,Ineficiente
+273.44,true,7,Departamento,6,Ineficiente
+215.20,false,6,Casa,3,Moderado
+242.27,true,7,Local comercial,3,Moderado
+310.97,true,9,Departamento,6,Ineficiente
+466.24,false,8,Casa,10,Ineficiente
+400.89,true,24,Local comercial,10,Eficiente
+163.25,true,7,Departamento,5,Eficiente
+367.54,false,15,Casa,2,Ineficiente
+326.58,false,18,Local comercial,4,Eficiente
+272.93,true,9,Departamento,6,Ineficiente
+238.14,false,9,Casa,3,Eficiente
+428.31,true,9,Local comercial,9,Eficiente
+251.21,false,12,Departamento,5,Eficiente
+409.11,true,13,Casa,9,Moderado
+674.53,true,18,Local comercial,9,Ineficiente
+159.63,true,4,Departamento,7,Eficiente
+235.54,false,7,Casa,3,Ineficiente
+303.08,true,10,Local comercial,9,Eficiente
+142.56,false,7,Departamento,4,Eficiente
+254.63,false,7,Casa,4,Moderado
+424.88,false,19,Local comercial,4,Moderado
+219.22,true,12,Departamento,5,Eficiente
+530.41,true,14,Casa,8,Ineficiente
+654.71,true,23,Local comercial,6,Ineficiente
+126.85,false,5,Departamento,2,Moderado
+196.91,false,7,Casa,4,Eficiente
+532.64,true,8,Local comercial,8,Ineficiente
+149.95,true,10,Departamento,5,Eficiente
+299.40,false,14,Casa,2,Ineficiente
+689.19,true,16,Local comercial,10,Ineficiente
+256.26,false,12,Departamento,2,Ineficiente
+337.41,true,11,Casa,9,Moderado
+519.79,true,16,Local comercial,7,Moderado
+227.03,false,12,Departamento,7,Eficiente
+379.17,false,17,Casa,7,Eficiente
+381.39,true,23,Local comercial,5,Eficiente
+207.64,false,10,Departamento,6,Eficiente
+368.20,true,7,Casa,8,Ineficiente
+381.07,true,13,Local comercial,7,Moderado
+177.53,false,9,Departamento,1,Moderado
+716.87,true,17,Casa,10,Ineficiente
+616.29,false,19,Local comercial,11,Eficiente
+193.64,true,11,Departamento,5,Eficiente
+256.48,false,12,Casa,7,Eficiente
+339.10,true,18,Local comercial,8,Eficiente
+173.50,false,7,Departamento,2,Moderado
+485.08,true,12,Casa,9,Ineficiente
+432.88,true,24,Local comercial,11,Eficiente
+110.87,false,4,Departamento,3,Eficiente
+389.83,true,9,Casa,7,Ineficiente
+618.07,true,22,Local comercial,10,Moderado
+232.22,false,10,Departamento,3,Ineficiente
+146.34,true,8,Casa,2,Eficiente
+267.86,true,11,Local comercial,6,Eficiente
+193.70,false,11,Departamento,4,Moderado
+274.50,true,10,Casa,4,Moderado
+312.94,true,12,Local comercial,10,Eficiente
+192.36,false,6,Departamento,2,Ineficiente
+192.92,true,7,Casa,3,Eficiente
+469.17,true,16,Local comercial,6,Ineficiente
+202.45,true,10,Departamento,5,Eficiente
+320.93,false,17,Casa,3,Moderado
+489.83,true,11,Local comercial,7,Ineficiente
+105.94,false,8,Departamento,1,Eficiente
+285.63,true,9,Casa,10,Eficiente
+584.87,true,18,Local comercial,9,Moderado
+135.40,false,5,Departamento,5,Eficiente
+350.39,true,15,Casa,9,Eficiente
+350.36,true,6,Local comercial,10,Eficiente
+276.93,true,11,Departamento,5,Ineficiente
+461.21,true,18,Casa,9,Moderado
+432.59,false,13,Local comercial,7,Moderado
+269.70,true,5,Departamento,7,Ineficiente
+335.46,true,20,Casa,10,Eficiente
+445.65,true,23,Local comercial,8,Eficiente
+188.35,false,10,Departamento,5,Eficiente
+389.03,true,12,Casa,6,Moderado
+345.59,false,17,Local comercial,4,Eficiente
+177.62,true,6,Departamento,2,Ineficiente
+264.59,true,18,Casa,4,Eficiente
+272.10,true,12,Local comercial,3,Eficiente
+186.60,false,11,Departamento,2,Eficiente
+357.93,true,13,Casa,10,Eficiente
+353.04,false,19,Local comercial,3,Eficiente
+179.72,false,5,Departamento,2,Ineficiente
+402.91,false,17,Casa,9,Eficiente
+623.94,true,19,Local comercial,9,Ineficiente
+196.61,true,4,Departamento,4,Ineficiente
+276.03,true,16,Casa,9,Eficiente
+423.08,true,8,Local comercial,10,Eficiente
+275.02,true,4,Departamento,7,Ineficiente
+320.76,true,11,Casa,9,Eficiente
+721.37,true,23,Local comercial,12,Moderado
+140.09,true,8,Departamento,6,Eficiente
+293.07,false,19,Casa,2,Eficiente
+474.02,false,20,Local comercial,3,Ineficiente
+241.14,false,5,Departamento,6,Ineficiente
+196.63,true,13,Casa,3,Eficiente
+396.11,false,11,Local comercial,3,Ineficiente
+109.24,true,6,Departamento,4,Eficiente
+285.94,false,11,Casa,9,Eficiente
+597.57,false,20,Local comercial,3,Ineficiente
+190.88,false,9,Departamento,6,Eficiente
+275.28,false,7,Casa,3,Ineficiente
+638.99,true,10,Local comercial,9,Ineficiente
+131.07,false,5,Departamento,1,Moderado
+458.79,true,10,Casa,9,Ineficiente
+611.52,true,10,Local comercial,9,Ineficiente
+125.36,false,4,Departamento,1,Moderado
+298.59,true,17,Casa,7,Eficiente
+429.90,false,14,Local comercial,4,Moderado
+160.42,true,12,Departamento,3,Eficiente
+280.04,true,14,Casa,5,Eficiente
+588.56,true,18,Local comercial,7,Ineficiente
+157.98,false,6,Departamento,4,Moderado
+574.20,false,7,Casa,10,Ineficiente
+472.55,true,10,Local comercial,9,Moderado
+376.67,false,11,Departamento,6,Ineficiente
+146.73,true,7,Casa,2,Eficiente
+218.85,true,7,Local comercial,3,Eficiente
+250.99,true,11,Departamento,7,Moderado
+300.13,false,9,Casa,6,Moderado
+392.49,true,12,Local comercial,5,Moderado
+187.77,true,4,Departamento,3,Ineficiente
+220.87,false,12,Casa,2,Moderado
+654.82,true,20,Local comercial,12,Ineficiente
+145.28,false,5,Departamento,1,Ineficiente
+478.97,true,10,Casa,9,Ineficiente
+449.06,false,14,Local comercial,5,Ineficiente
+155.33,false,7,Departamento,6,Eficiente
+426.81,true,18,Casa,6,Ineficiente
+474.73,true,24,Local comercial,4,Eficiente
+178.95,true,10,Departamento,7,Eficiente
+160.52,false,8,Casa,3,Eficiente
+295.23,false,6,Local comercial,6,Eficiente
+143.23,true,5,Departamento,2,Ineficiente
+487.55,false,18,Casa,5,Ineficiente
+390.60,true,16,Local comercial,7,Eficiente
+289.07,false,11,Departamento,6,Ineficiente
+457.95,false,6,Casa,8,Ineficiente
+323.08,false,15,Local comercial,8,Eficiente
+207.42,true,6,Departamento,3,Ineficiente
+425.72,true,12,Casa,9,Moderado
+428.08,true,12,Local comercial,11,Eficiente
+175.39,false,9,Departamento,1,Ineficiente
+282.74,false,5,Casa,7,Eficiente
+330.81,false,15,Local comercial,4,Eficiente
+123.25,false,10,Departamento,1,Eficiente
+419.98,true,12,Casa,10,Eficiente
+551.47,true,8,Local comercial,12,Ineficiente
+152.58,false,9,Departamento,1,Moderado
+235.05,false,9,Casa,5,Eficiente
+431.67,true,18,Local comercial,8,Eficiente
+110.93,true,6,Departamento,2,Eficiente
+239.68,false,8,Casa,4,Moderado
+483.68,true,23,Local comercial,8,Eficiente
+257.78,false,7,Departamento,7,Ineficiente
+277.23,false,14,Casa,2,Eficiente
+227.72,true,8,Local comercial,6,Eficiente
+127.63,true,7,Departamento,3,Eficiente
+415.83,true,17,Casa,9,Eficiente
+374.02,true,20,Local comercial,4,Eficiente
+165.87,true,3,Departamento,7,Eficiente
+498.98,true,17,Casa,7,Ineficiente
+559.28,true,24,Local comercial,12,Eficiente
+89.38,true,4,Departamento,2,Eficiente
+242.41,false,15,Casa,3,Eficiente
+699.84,true,24,Local comercial,9,Moderado
+170.98,true,9,Departamento,6,Eficiente
+237.36,false,10,Casa,6,Eficiente
+455.99,true,13,Local comercial,7,Moderado
+90.28,false,3,Departamento,1,Moderado
+341.83,true,12,Casa,10,Eficiente
+556.16,true,17,Local comercial,10,Eficiente
+185.95,false,12,Departamento,5,Eficiente
+494.99,false,15,Casa,5,Ineficiente
+444.46,true,7,Local comercial,10,Moderado
+108.16,false,6,Departamento,2,Eficiente
+348.35,true,6,Casa,5,Ineficiente
+366.45,false,17,Local comercial,5,Eficiente
+202.56,false,8,Departamento,5,Eficiente
+433.51,true,9,Casa,5,Ineficiente
+390.73,true,21,Local comercial,11,Eficiente
+108.69,true,3,Departamento,2,Moderado
+190.33,true,5,Casa,7,Eficiente
+407.21,false,11,Local comercial,8,Moderado
+308.00,false,5,Departamento,7,Ineficiente
+326.95,true,7,Casa,7,Moderado
+536.48,true,9,Local comercial,8,Ineficiente
+326.51,true,9,Departamento,7,Ineficiente
+501.82,true,10,Casa,10,Ineficiente
+376.54,true,17,Local comercial,6,Eficiente
+157.96,true,7,Departamento,6,Eficiente
+481.40,true,5,Casa,8,Ineficiente
+368.89,true,7,Local comercial,5,Ineficiente
+274.51,true,12,Departamento,2,Ineficiente
+260.66,true,9,Casa,7,Eficiente
+344.39,true,16,Local comercial,5,Eficiente
+149.48,false,8,Departamento,4,Eficiente
+396.40,false,7,Casa,7,Ineficiente
+596.97,true,7,Local comercial,9,Ineficiente
+179.79,false,9,Departamento,4,Eficiente
+513.97,false,20,Casa,5,Ineficiente
+461.81,false,7,Local comercial,7,Ineficiente
+118.88,false,4,Departamento,3,Eficiente
+490.51,false,7,Casa,10,Ineficiente
+398.96,false,21,Local comercial,3,Eficiente
+119.36,false,9,Departamento,2,Eficiente
+513.18,true,11,Casa,8,Ineficiente
+446.71,true,23,Local comercial,7,Eficiente
+151.20,true,3,Departamento,4,Moderado
+249.26,false,6,Casa,7,Eficiente
+350.37,false,21,Local comercial,6,Eficiente
+130.35,false,7,Departamento,1,Eficiente
+438.93,true,17,Casa,9,Eficiente
+563.33,true,23,Local comercial,9,Eficiente
+153.07,false,5,Departamento,4,Moderado
+363.13,true,12,Casa,6,Ineficiente
+316.06,true,9,Local comercial,4,Moderado
+161.18,false,12,Departamento,2,Eficiente
+555.45,true,18,Casa,10,Moderado
+595.20,true,13,Local comercial,10,Ineficiente
+228.94,true,3,Departamento,5,Ineficiente
+330.14,true,9,Casa,3,Ineficiente
+237.62,true,11,Local comercial,6,Eficiente
+218.48,true,4,Departamento,6,Ineficiente
+464.61,false,9,Casa,6,Ineficiente
+324.59,false,8,Local comercial,4,Moderado
+146.44,true,7,Departamento,5,Eficiente
+337.12,false,18,Casa,3,Moderado
+383.80,false,24,Local comercial,4,Eficiente
+341.43,true,7,Departamento,7,Ineficiente
+438.14,true,13,Casa,8,Moderado
+334.86,false,7,Local comercial,5,Ineficiente
+153.38,false,9,Departamento,1,Eficiente
+217.54,true,12,Casa,2,Eficiente
+385.33,false,17,Local comercial,3,Eficiente
+301.13,true,7,Departamento,7,Ineficiente
+337.24,false,12,Casa,4,Moderado
+534.68,true,16,Local comercial,7,Ineficiente
+186.98,false,6,Departamento,4,Moderado
+342.78,true,20,Casa,10,Eficiente
+345.44,false,11,Local comercial,4,Moderado
+281.59,false,11,Departamento,5,Ineficiente
+144.34,false,11,Casa,2,Eficiente
+453.16,false,17,Local comercial,6,Moderado
+205.09,false,9,Departamento,6,Eficiente
+572.07,true,20,Casa,9,Moderado
+721.40,true,23,Local comercial,8,Ineficiente
+103.07,false,4,Departamento,3,Eficiente
+227.60,true,11,Casa,5,Eficiente
+949.18,false,19,Local comercial,11,Ineficiente
+168.51,false,3,Departamento,4,Moderado
+338.39,false,5,Casa,5,Ineficiente
+550.31,true,14,Local comercial,9,Moderado
+234.11,false,6,Departamento,4,Ineficiente
+390.37,false,17,Casa,3,Ineficiente
+520.46,true,17,Local comercial,11,Eficiente
+126.32,false,4,Departamento,4,Eficiente
+543.36,false,15,Casa,6,Ineficiente
+369.09,false,15,Local comercial,6,Eficiente
+234.98,true,3,Departamento,7,Moderado
+294.79,true,15,Casa,4,Moderado
+549.05,true,15,Local comercial,7,Ineficiente
+260.83,true,12,Departamento,6,Eficiente
+620.39,true,12,Casa,10,Ineficiente
+838.00,true,17,Local comercial,11,Ineficiente
+122.47,false,11,Departamento,2,Eficiente
+675.21,true,13,Casa,10,Ineficiente
+478.07,false,16,Local comercial,4,Ineficiente
+190.03,true,7,Departamento,4,Eficiente
+259.38,true,14,Casa,9,Eficiente
+821.43,true,24,Local comercial,12,Ineficiente
+190.12,true,11,Departamento,1,Moderado
+271.58,true,18,Casa,2,Eficiente
+683.76,true,12,Local comercial,8,Ineficiente
+154.76,false,10,Departamento,2,Eficiente
+280.63,true,7,Casa,9,Eficiente
+299.62,false,7,Local comercial,3,Ineficiente
+202.65,true,5,Departamento,5,Ineficiente
+230.57,true,7,Casa,4,Moderado
+532.16,true,19,Local comercial,10,Moderado
+162.67,false,8,Departamento,1,Moderado
+154.09,true,5,Casa,2,Eficiente
+449.28,false,17,Local comercial,7,Moderado
+144.13,false,7,Departamento,2,Eficiente
+451.10,true,14,Casa,9,Moderado
+558.33,false,19,Local comercial,5,Moderado
+112.27,true,6,Departamento,2,Eficiente
+252.71,true,9,Casa,5,Moderado
+285.02,true,9,Local comercial,8,Eficiente
+265.06,true,7,Departamento,7,Moderado
+156.34,true,6,Casa,3,Eficiente
+440.83,true,9,Local comercial,9,Moderado
+260.49,false,10,Departamento,6,Ineficiente
+314.77,true,5,Casa,6,Ineficiente
+583.07,true,14,Local comercial,12,Moderado
+152.87,true,4,Departamento,5,Eficiente
+459.76,true,8,Casa,9,Ineficiente
+500.10,true,22,Local comercial,6,Eficiente
+213.78,true,3,Departamento,5,Ineficiente
+450.59,false,20,Casa,7,Ineficiente
+685.51,true,9,Local comercial,12,Ineficiente
+245.38,true,11,Departamento,1,Ineficiente
+256.37,true,12,Casa,9,Eficiente
+375.08,true,11,Local comercial,3,Ineficiente
+221.33,true,8,Departamento,4,Ineficiente
+191.26,true,6,Casa,2,Ineficiente
+486.80,true,16,Local comercial,8,Eficiente
+96.66,true,4,Departamento,3,Eficiente
+599.07,true,17,Casa,9,Ineficiente
+514.24,true,21,Local comercial,9,Eficiente
+234.34,true,5,Departamento,6,Ineficiente
+291.39,false,10,Casa,3,Moderado
+851.84,true,24,Local comercial,10,Ineficiente
+246.13,true,12,Departamento,1,Ineficiente
+313.86,true,9,Casa,9,Moderado
+194.35,false,7,Local comercial,4,Eficiente
+297.40,true,11,Departamento,7,Moderado
+545.18,true,15,Casa,10,Ineficiente
+554.60,true,19,Local comercial,6,Ineficiente
+247.21,true,9,Departamento,2,Ineficiente
+219.29,true,6,Casa,2,Moderado
+682.62,true,21,Local comercial,10,Ineficiente
+124.33,false,8,Departamento,2,Eficiente
+522.43,true,12,Casa,10,Ineficiente
+472.83,true,8,Local comercial,10,Moderado
+191.98,false,10,Departamento,4,Moderado
+205.93,false,5,Casa,3,Moderado
+312.74,true,6,Local comercial,4,Ineficiente
+211.22,true,7,Departamento,5,Ineficiente
+280.82,true,15,Casa,7,Eficiente
+668.85,true,20,Local comercial,8,Moderado
+244.61,true,8,Departamento,6,Ineficiente
+279.10,false,12,Casa,2,Ineficiente
+390.57,true,15,Local comercial,11,Eficiente
+219.28,false,5,Departamento,4,Ineficiente
+283.85,false,18,Casa,3,Eficiente
+420.68,true,18,Local comercial,6,Eficiente
+189.83,true,8,Departamento,1,Ineficiente
+517.95,true,8,Casa,9,Ineficiente
+320.38,false,10,Local comercial,10,Eficiente
+258.28,true,9,Departamento,7,Moderado
+218.74,true,10,Casa,4,Eficiente
+623.08,true,16,Local comercial,11,Moderado
+249.65,false,6,Departamento,3,Ineficiente
+439.45,false,19,Casa,4,Ineficiente
+782.53,true,22,Local comercial,7,Ineficiente
+259.11,false,11,Departamento,6,Ineficiente
+409.20,true,14,Casa,7,Ineficiente
+475.54,true,11,Local comercial,11,Eficiente
+227.21,true,4,Departamento,7,Moderado
+534.70,true,18,Casa,10,Moderado
+280.99,true,6,Local comercial,11,Eficiente
+93.31,false,3,Departamento,2,Eficiente
+473.00,false,14,Casa,6,Ineficiente
+412.70,true,15,Local comercial,6,Eficiente
+218.48,false,10,Departamento,1,Ineficiente
+489.56,true,12,Casa,10,Ineficiente
+498.14,false,15,Local comercial,3,Ineficiente
+149.21,false,8,Departamento,5,Eficiente
+488.07,true,19,Casa,5,Ineficiente
+878.15,true,24,Local comercial,11,Ineficiente
+166.37,false,6,Departamento,3,Ineficiente
+259.28,true,10,Casa,4,Eficiente
+372.53,true,19,Local comercial,7,Eficiente
+181.43,false,7,Departamento,1,Ineficiente
+293.20,false,6,Casa,4,Ineficiente
+504.00,true,15,Local comercial,10,Eficiente
+248.02,false,8,Departamento,5,Moderado
+260.18,true,10,Casa,8,Eficiente
+363.30,true,13,Local comercial,6,Eficiente
+317.45,true,6,Departamento,7,Ineficiente
+155.76,true,5,Casa,3,Eficiente
+361.04,true,13,Local comercial,3,Eficiente
+135.22,false,4,Departamento,4,Eficiente
+482.45,true,16,Casa,10,Moderado
+611.83,false,15,Local comercial,6,Ineficiente
+242.90,true,5,Departamento,7,Ineficiente
+420.20,true,11,Casa,5,Ineficiente
+767.08,true,12,Local comercial,11,Ineficiente
+323.58,true,9,Departamento,6,Ineficiente
+159.51,false,9,Casa,2,Eficiente
+321.62,false,8,Local comercial,3,Moderado
+299.84,false,12,Departamento,7,Moderado
+414.93,true,19,Casa,8,Moderado
+555.67,false,9,Local comercial,11,Ineficiente
+183.51,true,12,Departamento,1,Eficiente
+346.15,true,8,Casa,6,Moderado
+599.08,true,15,Local comercial,10,Ineficiente
+199.29,false,10,Departamento,2,Ineficiente
+458.82,false,14,Casa,4,Ineficiente
+335.70,true,17,Local comercial,3,Eficiente
+105.34,false,3,Departamento,1,Moderado
+408.15,false,7,Casa,6,Ineficiente
+687.14,true,17,Local comercial,6,Ineficiente
+155.43,false,5,Departamento,2,Ineficiente
+303.48,false,11,Casa,3,Moderado
+326.88,true,7,Local comercial,11,Eficiente
+137.69,false,4,Departamento,3,Moderado
+344.57,false,15,Casa,7,Eficiente
+580.18,true,15,Local comercial,12,Eficiente
+240.45,true,10,Departamento,3,Ineficiente
+301.49,true,9,Casa,7,Moderado
+471.18,true,6,Local comercial,8,Ineficiente
+207.37,true,9,Departamento,3,Ineficiente
+536.68,true,15,Casa,9,Ineficiente
+645.79,true,21,Local comercial,11,Moderado
+219.18,true,7,Departamento,7,Moderado
+166.61,true,13,Casa,3,Eficiente
+461.37,true,22,Local comercial,3,Moderado
+212.65,false,12,Departamento,2,Moderado
+506.25,false,20,Casa,4,Ineficiente
+607.85,false,24,Local comercial,7,Moderado
+130.91,false,9,Departamento,3,Eficiente
+309.30,true,10,Casa,10,Eficiente
+798.54,true,24,Local comercial,5,Ineficiente
+77.95,true,3,Departamento,2,Eficiente
+402.44,false,16,Casa,5,Moderado
+805.92,true,17,Local comercial,9,Ineficiente
+218.57,false,3,Departamento,6,Ineficiente
+278.31,true,13,Casa,6,Eficiente
+716.38,true,18,Local comercial,8,Ineficiente
+189.95,false,11,Departamento,3,Eficiente
+476.25,true,17,Casa,7,Moderado
+500.82,true,21,Local comercial,12,Eficiente
+113.80,false,5,Departamento,2,Eficiente
+303.70,false,9,Casa,4,Ineficiente
+470.86,true,9,Local comercial,6,Ineficiente
+266.19,true,10,Departamento,6,Moderado
+307.02,false,18,Casa,2,Moderado
+485.97,true,11,Local comercial,5,Ineficiente
+83.74,false,5,Departamento,1,Eficiente
+388.67,true,17,Casa,2,Ineficiente
+550.27,false,15,Local comercial,4,Ineficiente
+217.06,false,10,Departamento,2,Moderado
+424.61,true,10,Casa,10,Ineficiente
+531.64,true,20,Local comercial,12,Eficiente
+137.37,false,5,Departamento,1,Ineficiente
+328.28,true,18,Casa,4,Moderado
+344.45,true,7,Local comercial,11,Eficiente
+265.09,true,5,Departamento,5,Ineficiente
+322.32,true,18,Casa,10,Eficiente
+701.96,true,22,Local comercial,9,Moderado
+271.93,true,9,Departamento,3,Ineficiente
+385.32,false,8,Casa,8,Ineficiente
+393.14,true,8,Local comercial,7,Moderado
+86.85,true,6,Departamento,1,Eficiente
+292.44,false,8,Casa,10,Eficiente
+451.86,true,16,Local comercial,9,Moderado
+229.06,false,12,Departamento,3,Moderado
+301.24,true,16,Casa,6,Eficiente
+652.26,true,23,Local comercial,11,Moderado
+247.24,false,10,Departamento,3,Ineficiente
+291.88,true,17,Casa,4,Eficiente
+413.84,true,13,Local comercial,10,Eficiente
+260.31,false,6,Departamento,5,Ineficiente
+169.41,false,6,Casa,4,Eficiente
+355.41,true,8,Local comercial,5,Moderado
+148.49,false,4,Departamento,3,Moderado
+399.86,true,17,Casa,8,Eficiente
+200.21,true,7,Local comercial,5,Eficiente
+194.10,false,11,Departamento,3,Moderado
+213.56,true,12,Casa,4,Eficiente
+420.35,false,6,Local comercial,5,Ineficiente
+174.45,true,8,Departamento,6,Eficiente
+240.72,false,5,Casa,3,Ineficiente
+843.97,true,23,Local comercial,12,Ineficiente
+179.05,false,6,Departamento,5,Moderado
+183.36,false,5,Casa,6,Eficiente
+322.44,true,8,Local comercial,11,Eficiente
+259.12,true,11,Departamento,3,Ineficiente
+524.90,true,13,Casa,9,Ineficiente
+596.17,true,16,Local comercial,10,Moderado
+126.86,false,3,Departamento,4,Eficiente
+418.25,true,12,Casa,5,Ineficiente
+590.21,false,22,Local comercial,11,Eficiente
+180.15,false,7,Departamento,1,Ineficiente
+334.11,true,7,Casa,10,Eficiente
+786.31,false,24,Local comercial,7,Ineficiente
+191.42,true,6,Departamento,4,Ineficiente
+253.03,false,13,Casa,5,Eficiente
+534.51,true,17,Local comercial,5,Ineficiente
+260.41,false,10,Departamento,5,Moderado
+354.82,true,6,Casa,9,Moderado
+660.93,true,24,Local comercial,7,Ineficiente
+203.56,false,11,Departamento,3,Moderado
+475.47,true,6,Casa,10,Ineficiente
+508.45,true,7,Local comercial,11,Ineficiente
+173.89,false,5,Departamento,4,Moderado
+175.53,true,5,Casa,2,Moderado
+439.83,true,16,Local comercial,8,Eficiente
+166.49,false,7,Departamento,2,Ineficiente
+327.13,true,16,Casa,4,Moderado
+497.81,true,17,Local comercial,8,Moderado
+264.57,false,12,Departamento,2,Ineficiente
+305.11,true,13,Casa,5,Eficiente
+297.69,true,10,Local comercial,5,Eficiente
+195.66,true,10,Departamento,2,Moderado
+531.15,true,15,Casa,9,Ineficiente
+292.40,false,7,Local comercial,9,Eficiente
+188.38,true,7,Departamento,4,Moderado
+387.37,true,15,Casa,6,Moderado
+423.41,false,14,Local comercial,8,Eficiente
+230.62,false,12,Departamento,2,Ineficiente
+312.84,true,10,Casa,6,Moderado
+482.87,false,20,Local comercial,4,Moderado
+302.42,false,5,Departamento,7,Ineficiente
+358.46,true,18,Casa,8,Eficiente
+374.99,false,16,Local comercial,6,Eficiente
+256.56,true,7,Departamento,5,Ineficiente
+361.21,true,16,Casa,10,Eficiente
+226.48,true,6,Local comercial,5,Eficiente
+85.07,false,4,Departamento,2,Eficiente
+422.74,false,20,Casa,10,Moderado
+218.92,false,8,Local comercial,4,Eficiente
+147.80,false,9,Departamento,3,Eficiente
+193.97,true,9,Casa,4,Eficiente
+717.43,true,17,Local comercial,8,Ineficiente
+279.25,true,11,Departamento,3,Ineficiente
+541.03,true,10,Casa,9,Ineficiente
+565.89,true,19,Local comercial,11,Eficiente
+125.83,true,8,Departamento,4,Eficiente
+314.28,true,14,Casa,7,Eficiente
+349.79,true,6,Local comercial,11,Eficiente
+211.45,true,7,Departamento,4,Ineficiente
+591.31,false,20,Casa,6,Ineficiente
+319.11,true,13,Local comercial,3,Moderado
+243.60,false,11,Departamento,4,Ineficiente
+397.82,false,17,Casa,8,Moderado
+647.09,true,13,Local comercial,11,Ineficiente
+226.75,true,7,Departamento,3,Ineficiente
+254.58,true,18,Casa,5,Eficiente
+528.02,true,9,Local comercial,10,Ineficiente
+104.05,false,10,Departamento,2,Eficiente
+150.75,false,5,Casa,4,Eficiente
+254.38,false,20,Local comercial,3,Eficiente
+187.17,false,6,Departamento,3,Ineficiente
+440.71,true,16,Casa,9,Eficiente
+229.21,false,10,Local comercial,3,Eficiente
+166.90,false,10,Departamento,2,Eficiente
+431.32,false,17,Casa,2,Ineficiente
+414.54,true,18,Local comercial,10,Eficiente
+247.67,true,10,Departamento,6,Ineficiente
+366.32,true,11,Casa,9,Eficiente
+564.51,true,16,Local comercial,5,Ineficiente
+249.01,false,11,Departamento,5,Ineficiente
+315.81,false,11,Casa,7,Eficiente
+230.53,true,9,Local comercial,6,Eficiente
+160.48,false,7,Departamento,5,Eficiente
+320.16,true,6,Casa,9,Eficiente
+404.73,false,8,Local comercial,6,Ineficiente
+192.25,true,8,Departamento,7,Eficiente
+351.42,true,9,Casa,10,Moderado
+545.48,true,16,Local comercial,11,Eficiente
+195.10,false,10,Departamento,6,Eficiente
+299.48,false,9,Casa,6,Moderado
+603.02,true,15,Local comercial,11,Moderado
+186.79,false,11,Departamento,3,Eficiente
+199.50,true,10,Casa,3,Eficiente
+668.48,true,14,Local comercial,11,Ineficiente
+131.26,true,11,Departamento,4,Eficiente
+450.91,false,16,Casa,5,Ineficiente
+646.65,true,23,Local comercial,9,Moderado
+168.41,true,11,Departamento,2,Moderado
+219.41,false,15,Casa,3,Eficiente
+218.20,true,10,Local comercial,5,Eficiente
+164.21,false,6,Departamento,1,Ineficiente
+462.60,true,20,Casa,10,Eficiente
+327.87,true,17,Local comercial,6,Eficiente
+299.40,true,6,Departamento,6,Ineficiente
+472.05,false,19,Casa,2,Ineficiente
+741.56,true,19,Local comercial,8,Ineficiente
+274.71,false,7,Departamento,5,Ineficiente
+277.45,true,7,Casa,5,Ineficiente
+652.69,true,23,Local comercial,9,Ineficiente
+286.71,false,12,Departamento,6,Moderado
+360.98,true,8,Casa,7,Ineficiente
+289.39,true,9,Local comercial,5,Moderado
+251.49,false,8,Departamento,6,Moderado
+419.74,true,16,Casa,7,Eficiente
+720.70,true,17,Local comercial,9,Ineficiente
+171.91,false,8,Departamento,5,Eficiente
+349.87,true,13,Casa,7,Moderado
+226.51,true,7,Local comercial,7,Eficiente
+124.25,false,7,Departamento,1,Eficiente
+377.29,true,15,Casa,2,Ineficiente
+753.52,true,14,Local comercial,11,Ineficiente
+87.11,false,5,Departamento,1,Eficiente
+291.16,true,13,Casa,7,Eficiente
+519.76,true,15,Local comercial,4,Ineficiente
+158.62,false,4,Departamento,6,Eficiente
+343.19,false,8,Casa,6,Moderado
+345.79,true,8,Local comercial,3,Ineficiente
+221.27,true,9,Departamento,4,Ineficiente
+191.91,false,5,Casa,8,Eficiente
+778.62,true,23,Local comercial,12,Ineficiente
+116.85,true,5,Departamento,1,Moderado
+403.04,false,19,Casa,10,Eficiente
+443.66,false,18,Local comercial,5,Moderado
+143.13,false,3,Departamento,5,Moderado
+353.80,true,18,Casa,4,Moderado
+656.34,true,21,Local comercial,9,Moderado
+203.32,false,11,Departamento,2,Ineficiente
+319.97,false,15,Casa,3,Moderado
+516.06,false,17,Local comercial,6,Ineficiente
+219.09,false,7,Departamento,2,Ineficiente
+419.68,false,19,Casa,4,Ineficiente
+627.77,false,12,Local comercial,8,Ineficiente
+194.49,false,4,Departamento,6,Ineficiente
+369.40,false,9,Casa,6,Ineficiente
+369.75,true,15,Local comercial,10,Eficiente
+232.67,false,11,Departamento,2,Ineficiente
+273.73,true,20,Casa,4,Eficiente
+438.12,false,24,Local comercial,11,Eficiente
+157.77,true,6,Departamento,7,Eficiente
+238.54,false,5,Casa,3,Ineficiente
+527.39,false,17,Local comercial,4,Ineficiente
+201.88,false,9,Departamento,2,Ineficiente
+321.72,true,15,Casa,9,Eficiente
+628.95,true,12,Local comercial,11,Ineficiente
+108.76,false,3,Departamento,2,Moderado
+226.93,false,10,Casa,2,Eficiente
+285.62,true,15,Local comercial,6,Eficiente
+288.10,true,7,Departamento,4,Ineficiente
+299.59,false,13,Casa,5,Moderado
+436.10,true,10,Local comercial,4,Ineficiente
+284.07,true,12,Departamento,7,Moderado
+351.32,true,9,Casa,8,Eficiente
+607.01,false,23,Local comercial,5,Moderado
+249.31,false,6,Departamento,7,Ineficiente
+424.73,true,9,Casa,8,Ineficiente
+606.85,false,11,Local comercial,8,Ineficiente
+101.92,false,4,Departamento,2,Eficiente
+280.66,true,5,Casa,7,Eficiente
+273.91,true,14,Local comercial,5,Eficiente
+223.86,true,3,Departamento,7,Moderado
+311.76,false,12,Casa,5,Eficiente
+558.83,true,21,Local comercial,5,Moderado
+155.73,true,8,Departamento,2,Moderado
+315.25,false,10,Casa,5,Ineficiente
+362.51,true,6,Local comercial,7,Ineficiente
+263.23,false,6,Departamento,7,Ineficiente
+459.02,true,19,Casa,9,Moderado
+584.32,true,13,Local comercial,9,Moderado
+310.46,false,9,Departamento,6,Ineficiente
+449.15,false,6,Casa,10,Ineficiente
+469.74,true,7,Local comercial,6,Ineficiente
+184.03,false,3,Departamento,5,Ineficiente
+326.35,false,6,Casa,5,Ineficiente
+584.91,true,15,Local comercial,10,Ineficiente
+200.21,true,3,Departamento,6,Moderado
+281.80,true,19,Casa,3,Eficiente
+592.54,true,24,Local comercial,11,Eficiente
+138.62,false,3,Departamento,2,Ineficiente
+427.87,false,11,Casa,9,Ineficiente
+298.08,false,11,Local comercial,4,Moderado
+183.45,false,8,Departamento,1,Ineficiente
+429.45,true,10,Casa,8,Ineficiente
+474.85,true,16,Local comercial,12,Eficiente
+135.53,true,5,Departamento,2,Moderado
+325.99,true,14,Casa,9,Eficiente
+324.40,false,10,Local comercial,6,Eficiente
+267.18,true,10,Departamento,4,Ineficiente
+429.39,false,20,Casa,5,Moderado
+395.67,false,19,Local comercial,10,Eficiente
+270.47,true,11,Departamento,3,Ineficiente
+252.52,false,11,Casa,2,Ineficiente
+288.31,true,7,Local comercial,5,Moderado
+163.65,false,12,Departamento,3,Eficiente
+433.37,false,18,Casa,4,Moderado
+954.71,true,24,Local comercial,11,Ineficiente
+138.30,false,8,Departamento,1,Eficiente
+352.08,true,17,Casa,3,Moderado
+621.33,true,15,Local comercial,10,Ineficiente
+248.17,true,8,Departamento,5,Ineficiente
+251.81,true,6,Casa,3,Ineficiente
+631.88,true,8,Local comercial,10,Ineficiente
+170.55,true,7,Departamento,4,Eficiente
+368.46,true,16,Casa,4,Moderado
+624.45,true,21,Local comercial,10,Moderado
+133.46,false,7,Departamento,2,Moderado
+273.08,true,8,Casa,5,Moderado
+436.67,true,7,Local comercial,8,Ineficiente
+158.32,false,3,Departamento,6,Eficiente
+253.60,false,7,Casa,6,Eficiente
+243.86,true,6,Local comercial,4,Moderado
+214.53,false,12,Departamento,5,Eficiente
+546.57,true,15,Casa,9,Ineficiente
+652.60,true,21,Local comercial,5,Ineficiente
+286.18,true,8,Departamento,4,Ineficiente
+423.00,true,6,Casa,10,Ineficiente
+718.45,false,23,Local comercial,11,Ineficiente
+89.40,false,8,Departamento,1,Eficiente
+483.61,true,17,Casa,10,Moderado
+715.25,true,11,Local comercial,12,Ineficiente
+148.87,false,8,Departamento,6,Eficiente
+349.38,true,12,Casa,7,Eficiente
+622.92,false,22,Local comercial,7,Ineficiente
+157.48,false,6,Departamento,1,Ineficiente
+389.13,false,9,Casa,5,Ineficiente
+662.02,true,22,Local comercial,7,Ineficiente
+160.22,true,4,Departamento,7,Eficiente
+372.62,true,6,Casa,9,Moderado
+396.23,false,6,Local comercial,7,Moderado
+112.00,false,4,Departamento,3,Eficiente
+344.08,false,14,Casa,2,Ineficiente
+348.23,false,12,Local comercial,8,Eficiente
+216.62,true,8,Departamento,7,Eficiente
+305.77,false,10,Casa,6,Ineficiente
+534.37,false,22,Local comercial,4,Moderado
+178.30,true,7,Departamento,2,Moderado
+238.87,false,10,Casa,3,Eficiente
+510.00,false,20,Local comercial,3,Ineficiente
+81.51,false,3,Departamento,1,Moderado
+328.20,true,10,Casa,9,Eficiente
+725.23,true,12,Local comercial,11,Ineficiente
+252.00,false,10,Departamento,5,Ineficiente
+387.59,false,19,Casa,3,Ineficiente
+518.64,true,20,Local comercial,10,Eficiente
+244.30,false,12,Departamento,3,Ineficiente
+274.78,true,15,Casa,7,Eficiente
+310.84,true,9,Local comercial,8,Eficiente
+133.97,true,8,Departamento,5,Eficiente
+414.30,true,8,Casa,7,Ineficiente
+550.95,true,23,Local comercial,10,Eficiente
+203.94,false,6,Departamento,5,Eficiente
+367.31,true,15,Casa,5,Moderado
+717.68,true,19,Local comercial,12,Ineficiente
+234.35,true,5,Departamento,6,Ineficiente
+342.25,true,20,Casa,3,Eficiente
+407.78,true,9,Local comercial,10,Moderado
+244.94,true,12,Departamento,1,Ineficiente
+303.37,true,17,Casa,7,Eficiente
+480.33,true,12,Local comercial,5,Ineficiente
+202.66,false,3,Departamento,7,Moderado
+330.77,true,14,Casa,8,Eficiente
+610.52,true,16,Local comercial,7,Ineficiente
+293.84,false,9,Departamento,6,Moderado
+311.75,true,17,Casa,4,Eficiente
+657.07,false,23,Local comercial,3,Ineficiente
+89.45,true,8,Departamento,1,Eficiente
+402.53,true,18,Casa,8,Eficiente
+393.92,true,18,Local comercial,9,Eficiente
+172.58,false,5,Departamento,2,Ineficiente
+492.93,false,18,Casa,4,Ineficiente
+238.88,false,10,Local comercial,3,Eficiente
+208.26,true,10,Departamento,6,Eficiente
+430.79,true,9,Casa,8,Ineficiente
+611.69,true,19,Local comercial,12,Moderado
+188.08,false,10,Departamento,4,Moderado
+411.97,true,5,Casa,9,Ineficiente
+341.54,true,14,Local comercial,9,Eficiente
+125.68,true,3,Departamento,5,Eficiente
+417.34,false,20,Casa,3,Moderado
+606.90,true,14,Local comercial,10,Ineficiente
+147.02,false,4,Departamento,2,Ineficiente
+419.84,true,7,Casa,10,Ineficiente
+486.38,true,16,Local comercial,11,Moderado
+197.66,true,10,Departamento,5,Eficiente
+425.76,false,14,Casa,6,Ineficiente
+510.57,true,15,Local comercial,12,Moderado
+164.31,false,5,Departamento,5,Eficiente
+235.07,true,5,Casa,6,Moderado
+400.55,false,14,Local comercial,7,Eficiente
+92.17,true,7,Departamento,1,Eficiente
+341.13,true,9,Casa,9,Eficiente
+725.00,true,13,Local comercial,10,Ineficiente
+188.47,false,8,Departamento,1,Ineficiente
+530.67,true,20,Casa,8,Ineficiente
+376.86,true,11,Local comercial,6,Eficiente
+158.62,true,7,Departamento,7,Eficiente
+632.03,true,17,Casa,9,Ineficiente
+552.96,true,23,Local comercial,6,Moderado
+109.03,false,7,Departamento,2,Eficiente
+462.59,true,19,Casa,8,Moderado
+409.18,true,7,Local comercial,4,Ineficiente
+217.76,true,9,Departamento,5,Eficiente
+287.11,false,13,Casa,3,Moderado
+455.64,true,13,Local comercial,12,Eficiente
+82.09,true,5,Departamento,3,Eficiente
+126.83,false,7,Casa,2,Eficiente
+500.50,false,20,Local comercial,8,Eficiente
+116.15,false,3,Departamento,1,Ineficiente
+215.59,true,11,Casa,3,Eficiente
+546.68,true,10,Local comercial,9,Ineficiente
+90.98,true,5,Departamento,1,Eficiente
+440.73,true,7,Casa,9,Ineficiente
+446.50,false,16,Local comercial,7,Eficiente
+95.46,false,3,Departamento,4,Eficiente
+379.33,false,13,Casa,4,Ineficiente
+500.09,true,12,Local comercial,12,Moderado
+197.73,true,5,Departamento,5,Ineficiente
+222.54,true,8,Casa,9,Eficiente
+443.10,true,8,Local comercial,12,Moderado
+253.45,true,10,Departamento,2,Ineficiente
+568.70,false,17,Casa,6,Ineficiente
+656.47,false,24,Local comercial,3,Ineficiente
+290.11,false,10,Departamento,4,Ineficiente
+431.24,true,7,Casa,10,Ineficiente
+683.85,true,21,Local comercial,4,Ineficiente
+246.99,false,8,Departamento,6,Ineficiente
+304.85,true,7,Casa,7,Eficiente
+523.38,true,20,Local comercial,7,Moderado
+207.97,false,9,Departamento,6,Moderado
+313.05,true,8,Casa,7,Ineficiente
+411.18,false,12,Local comercial,5,Ineficiente
+239.07,false,12,Departamento,2,Ineficiente
+619.17,true,14,Casa,9,Ineficiente
+268.11,false,6,Local comercial,3,Ineficiente
+152.84,false,3,Departamento,4,Ineficiente
+447.65,true,19,Casa,10,Eficiente
+281.91,true,8,Local comercial,3,Ineficiente
+240.03,false,10,Departamento,5,Ineficiente
+166.06,true,5,Casa,4,Eficiente
+448.25,true,9,Local comercial,10,Moderado
+122.05,false,4,Departamento,1,Ineficiente
+321.52,true,7,Casa,5,Ineficiente
+660.94,false,18,Local comercial,8,Moderado
+136.30,true,5,Departamento,3,Eficiente
+170.59,false,6,Casa,4,Eficiente
+352.29,true,19,Local comercial,5,Eficiente
+212.09,false,6,Departamento,5,Ineficiente
+281.32,false,17,Casa,4,Eficiente
+343.73,false,6,Local comercial,5,Moderado
+247.84,true,7,Departamento,4,Ineficiente
+311.64,false,9,Casa,5,Moderado
+346.62,false,19,Local comercial,6,Eficiente
+144.85,true,5,Departamento,6,Eficiente
+271.12,true,14,Casa,7,Eficiente
+645.01,true,9,Local comercial,11,Ineficiente
+263.84,false,11,Departamento,5,Ineficiente
+377.00,false,11,Casa,6,Ineficiente
+754.96,true,21,Local comercial,10,Ineficiente
+163.35,true,3,Departamento,6,Moderado
+264.88,false,15,Casa,9,Eficiente
+587.41,false,23,Local comercial,5,Moderado
+124.55,false,4,Departamento,1,Moderado
+600.99,false,15,Casa,8,Ineficiente
+279.57,false,13,Local comercial,4,Eficiente
+196.33,false,9,Departamento,7,Eficiente
+419.99,false,20,Casa,9,Eficiente
+469.50,false,20,Local comercial,5,Moderado
+188.50,true,6,Departamento,6,Eficiente
+195.43,true,9,Casa,2,Eficiente
+542.86,true,9,Local comercial,10,Ineficiente
+177.42,true,6,Departamento,3,Ineficiente
+355.23,true,10,Casa,10,Moderado
+801.38,true,22,Local comercial,10,Moderado
+252.18,false,10,Departamento,3,Ineficiente
+256.14,false,12,Casa,5,Eficiente
+589.92,true,24,Local comercial,5,Moderado
+106.91,false,3,Departamento,1,Moderado
+620.11,true,18,Casa,10,Ineficiente
+448.19,true,9,Local comercial,10,Moderado
+140.71,true,3,Departamento,6,Eficiente
+289.21,false,16,Casa,6,Eficiente
+762.26,false,21,Local comercial,7,Ineficiente
+134.11,false,12,Departamento,1,Eficiente
+448.41,true,17,Casa,4,Ineficiente
+272.25,false,6,Local comercial,4,Eficiente
+164.59,false,3,Departamento,3,Ineficiente
+360.34,true,11,Casa,3,Ineficiente
+293.34,true,7,Local comercial,11,Eficiente
+177.69,false,9,Departamento,3,Eficiente
+416.78,true,10,Casa,10,Ineficiente
+254.46,false,12,Local comercial,5,Eficiente
+345.26,true,10,Departamento,6,Ineficiente
+250.92,false,11,Casa,5,Eficiente
+412.95,false,19,Local comercial,7,Eficiente
+251.38,true,10,Departamento,5,Moderado
+477.96,true,14,Casa,9,Ineficiente
+285.71,true,8,Local comercial,6,Moderado
+111.93,false,5,Departamento,3,Eficiente
+429.76,false,9,Casa,9,Moderado
+412.18,true,6,Local comercial,7,Moderado
+194.59,false,5,Departamento,4,Ineficiente
+297.35,false,5,Casa,6,Ineficiente
+550.97,true,13,Local comercial,11,Moderado
+212.55,true,8,Departamento,4,Moderado
+662.99,true,19,Casa,9,Ineficiente
+396.16,true,15,Local comercial,5,Moderado
+183.64,true,7,Departamento,7,Eficiente
+512.60,true,19,Casa,4,Ineficiente
+544.82,false,15,Local comercial,5,Ineficiente
+164.46,false,5,Departamento,2,Ineficiente
+284.70,true,9,Casa,9,Eficiente
+334.29,true,7,Local comercial,8,Moderado
+106.13,false,5,Departamento,5,Eficiente
+338.59,false,20,Casa,4,Eficiente
+611.07,true,23,Local comercial,11,Eficiente
+307.10,true,7,Departamento,7,Ineficiente
+397.66,true,19,Casa,7,Moderado
+275.35,true,7,Local comercial,5,Eficiente
+183.59,true,9,Departamento,5,Eficiente
+333.62,true,15,Casa,2,Moderado
+397.71,false,13,Local comercial,7,Moderado
+387.02,true,10,Departamento,6,Ineficiente
+397.73,true,17,Casa,5,Moderado
+440.01,true,7,Local comercial,8,Ineficiente
+149.36,false,8,Departamento,4,Eficiente
+352.84,true,14,Casa,9,Eficiente
+440.97,true,20,Local comercial,9,Eficiente
+229.18,true,9,Departamento,6,Moderado
+319.35,false,7,Casa,4,Ineficiente
+729.87,false,22,Local comercial,8,Moderado
+200.46,false,9,Departamento,1,Ineficiente
+395.23,true,18,Casa,4,Moderado
+355.60,false,10,Local comercial,6,Eficiente
+229.08,true,10,Departamento,1,Ineficiente
+374.55,true,14,Casa,9,Eficiente
+314.24,false,6,Local comercial,5,Ineficiente
+147.22,true,10,Departamento,1,Eficiente
+264.64,true,10,Casa,9,Eficiente
+496.16,false,14,Local comercial,10,Eficiente
+284.80,true,10,Departamento,5,Ineficiente
+405.93,false,20,Casa,3,Moderado
+313.29,true,14,Local comercial,5,Eficiente
+118.22,false,5,Departamento,3,Eficiente
+324.22,false,16,Casa,2,Ineficiente
+391.27,true,8,Local comercial,11,Eficiente
+137.66,true,4,Departamento,5,Eficiente
+466.96,false,15,Casa,6,Ineficiente
+342.80,true,9,Local comercial,11,Eficiente
+176.89,false,5,Departamento,5,Moderado
+316.05,false,15,Casa,4,Moderado
+754.22,true,12,Local comercial,11,Ineficiente
+338.88,true,11,Departamento,6,Ineficiente
+312.68,false,18,Casa,9,Eficiente
+357.45,true,6,Local comercial,10,Eficiente
+222.59,true,10,Departamento,5,Eficiente
+250.59,true,14,Casa,2,Eficiente
+246.31,false,10,Local comercial,6,Eficiente
+122.05,true,4,Departamento,4,Eficiente
+251.41,true,5,Casa,9,Eficiente
+285.59,true,7,Local comercial,11,Eficiente
+82.12,false,7,Departamento,1,Eficiente
+283.20,true,8,Casa,3,Ineficiente
+493.18,false,11,Local comercial,8,Ineficiente
+248.33,false,7,Departamento,5,Ineficiente
+472.67,true,12,Casa,10,Ineficiente
+640.80,true,6,Local comercial,11,Ineficiente
+218.54,true,5,Departamento,7,Ineficiente
+407.23,true,11,Casa,10,Eficiente
+416.83,true,24,Local comercial,5,Eficiente
+144.04,false,8,Departamento,4,Eficiente
+326.64,false,8,Casa,7,Moderado
+645.01,true,21,Local comercial,8,Ineficiente
+105.83,false,4,Departamento,3,Eficiente
+377.24,true,14,Casa,9,Eficiente
+561.70,true,19,Local comercial,6,Ineficiente
+311.45,true,10,Departamento,6,Ineficiente
+420.36,false,20,Casa,3,Ineficiente
+341.02,false,8,Local comercial,4,Ineficiente
+227.84,false,4,Departamento,6,Ineficiente
+374.79,true,15,Casa,5,Moderado
+598.19,true,13,Local comercial,9,Ineficiente
+334.22,false,12,Departamento,5,Ineficiente
+608.42,true,17,Casa,7,Ineficiente
+572.17,true,21,Local comercial,11,Moderado
+156.42,false,4,Departamento,3,Ineficiente
+306.38,false,9,Casa,2,Ineficiente
+514.83,false,21,Local comercial,3,Ineficiente
+188.87,true,5,Departamento,3,Ineficiente
+479.91,true,20,Casa,9,Moderado
+702.87,true,22,Local comercial,7,Ineficiente
+143.70,true,11,Departamento,1,Moderado
+297.13,true,8,Casa,8,Eficiente
+461.03,false,20,Local comercial,3,Ineficiente
+160.73,false,7,Departamento,6,Eficiente
+475.78,true,17,Casa,9,Ineficiente
+716.92,true,23,Local comercial,11,Moderado
+179.22,false,5,Departamento,5,Moderado
+428.61,true,17,Casa,7,Eficiente
+376.06,true,6,Local comercial,12,Eficiente
+183.09,true,12,Departamento,1,Eficiente
+371.69,true,8,Casa,8,Moderado
+269.46,false,7,Local comercial,6,Eficiente
+152.54,false,4,Departamento,6,Eficiente
+221.92,false,10,Casa,2,Moderado
+607.83,true,19,Local comercial,12,Eficiente
+243.52,false,10,Departamento,5,Eficiente
+377.59,true,17,Casa,7,Moderado
+552.81,true,12,Local comercial,8,Ineficiente
+208.91,true,8,Departamento,2,Ineficiente
+542.71,true,11,Casa,9,Ineficiente
+450.25,false,23,Local comercial,6,Eficiente
+256.48,true,12,Departamento,4,Ineficiente
+145.69,true,7,Casa,3,Eficiente
+728.10,true,22,Local comercial,10,Ineficiente
+216.53,true,7,Departamento,5,Ineficiente
+388.57,true,15,Casa,5,Ineficiente
+791.28,true,20,Local comercial,11,Ineficiente
+222.54,false,11,Departamento,7,Eficiente
+477.62,true,19,Casa,6,Ineficiente
+694.01,true,19,Local comercial,12,Moderado
+216.32,false,8,Departamento,4,Ineficiente
+494.09,true,14,Casa,8,Ineficiente
+429.84,true,8,Local comercial,6,Ineficiente
+145.94,true,5,Departamento,3,Moderado
+273.30,false,8,Casa,4,Ineficiente
+534.99,true,15,Local comercial,10,Moderado
+70.16,false,3,Departamento,2,Eficiente
+308.30,true,13,Casa,10,Eficiente
+358.52,false,21,Local comercial,3,Eficiente
+255.99,true,12,Departamento,3,Ineficiente
+443.10,false,16,Casa,3,Ineficiente
+392.25,false,10,Local comercial,6,Moderado
+259.17,true,4,Departamento,5,Ineficiente
+282.91,false,13,Casa,9,Eficiente
+487.64,true,16,Local comercial,8,Moderado
+120.81,false,6,Departamento,4,Eficiente
+423.45,true,13,Casa,9,Moderado
+498.27,true,21,Local comercial,11,Eficiente
+322.36,true,11,Departamento,4,Ineficiente
+445.55,true,9,Casa,7,Ineficiente
+581.68,true,6,Local comercial,12,Ineficiente
+157.29,true,3,Departamento,6,Eficiente
+420.05,true,17,Casa,6,Eficiente
+431.40,true,9,Local comercial,11,Moderado
+187.19,false,3,Departamento,4,Ineficiente
+290.25,false,12,Casa,6,Eficiente
+698.19,true,20,Local comercial,8,Ineficiente
+140.82,true,3,Departamento,3,Ineficiente
+626.71,true,20,Casa,9,Ineficiente
+343.19,true,19,Local comercial,4,Eficiente
+181.77,false,4,Departamento,3,Ineficiente
+257.83,true,15,Casa,9,Eficiente
+323.27,true,11,Local comercial,10,Eficiente
+137.70,false,6,Departamento,6,Eficiente
+390.96,true,10,Casa,5,Ineficiente
+683.12,true,10,Local comercial,12,Ineficiente
+190.79,true,10,Departamento,4,Eficiente
+305.58,false,15,Casa,6,Eficiente
+505.42,true,18,Local comercial,9,Eficiente
+137.33,true,3,Departamento,5,Eficiente
+418.25,true,7,Casa,9,Ineficiente
+331.32,true,7,Local comercial,9,Eficiente
+115.48,false,4,Departamento,3,Eficiente
+366.82,true,18,Casa,9,Eficiente
+372.42,true,12,Local comercial,6,Eficiente
+165.92,false,10,Departamento,4,Eficiente
+335.75,true,11,Casa,6,Moderado
+376.82,false,19,Local comercial,5,Eficiente
+258.55,false,12,Departamento,4,Ineficiente
+469.67,false,19,Casa,3,Ineficiente
+454.04,true,18,Local comercial,6,Moderado
+129.09,false,12,Departamento,3,Eficiente
+563.88,true,15,Casa,5,Ineficiente
+245.13,false,7,Local comercial,3,Eficiente
+277.71,true,9,Departamento,6,Ineficiente
+211.84,false,6,Casa,4,Moderado
+574.99,true,16,Local comercial,10,Ineficiente
+101.35,false,9,Departamento,2,Eficiente
+363.07,true,9,Casa,9,Eficiente
+513.25,true,17,Local comercial,9,Eficiente
+150.68,false,7,Departamento,5,Eficiente
+500.03,true,20,Casa,4,Ineficiente
+325.28,false,20,Local comercial,3,Eficiente
+131.54,false,3,Departamento,4,Moderado
+494.63,false,8,Casa,9,Ineficiente
+838.49,true,23,Local comercial,10,Ineficiente
+133.12,false,5,Departamento,1,Ineficiente
+236.55,true,10,Casa,4,Eficiente
+422.76,true,24,Local comercial,6,Eficiente
+184.90,false,12,Departamento,2,Eficiente
+373.01,false,20,Casa,3,Ineficiente
+607.06,true,9,Local comercial,9,Ineficiente
+179.39,false,8,Departamento,2,Ineficiente
+623.52,true,20,Casa,9,Moderado
+524.48,false,6,Local comercial,8,Ineficiente
+317.76,true,8,Departamento,6,Ineficiente
+281.58,true,9,Casa,5,Ineficiente
+464.73,true,16,Local comercial,3,Ineficiente
+117.26,false,9,Departamento,1,Eficiente
+286.52,false,17,Casa,3,Eficiente
+627.88,true,18,Local comercial,7,Ineficiente
+183.24,false,4,Departamento,3,Ineficiente
+435.80,false,14,Casa,4,Ineficiente
+501.72,true,22,Local comercial,6,Eficiente
+239.03,true,7,Departamento,5,Ineficiente
+257.30,false,16,Casa,4,Eficiente
+707.31,true,22,Local comercial,8,Ineficiente
+179.03,true,5,Departamento,4,Moderado
+471.83,true,14,Casa,9,Ineficiente
+387.64,false,15,Local comercial,5,Eficiente
+121.32,true,6,Departamento,5,Eficiente
+170.85,false,7,Casa,2,Moderado
+612.83,true,9,Local comercial,10,Ineficiente
+158.87,true,8,Departamento,3,Moderado
+502.91,true,8,Casa,9,Ineficiente
+276.44,false,7,Local comercial,4,Eficiente
+279.93,true,12,Departamento,6,Moderado
+329.79,true,13,Casa,7,Eficiente
+391.03,true,8,Local comercial,12,Eficiente
+108.48,false,11,Departamento,1,Eficiente
+556.70,true,20,Casa,9,Ineficiente
+673.86,true,21,Local comercial,7,Ineficiente
+164.21,true,9,Departamento,7,Eficiente
+317.78,true,11,Casa,3,Ineficiente
+379.24,true,6,Local comercial,6,Ineficiente
+293.99,true,9,Departamento,7,Moderado
+282.77,true,7,Casa,6,Moderado
+367.89,false,6,Local comercial,4,Ineficiente
+178.86,true,10,Departamento,4,Moderado
+421.22,false,12,Casa,5,Ineficiente
+431.74,false,7,Local comercial,8,Ineficiente
+219.56,true,9,Departamento,4,Moderado
+283.31,false,14,Casa,2,Moderado
+301.04,true,21,Local comercial,6,Eficiente
+247.08,true,12,Departamento,3,Ineficiente
+648.18,false,18,Casa,9,Ineficiente
+424.99,true,17,Local comercial,10,Eficiente
+176.49,false,6,Departamento,4,Moderado
+588.76,false,15,Casa,9,Ineficiente
+720.78,true,18,Local comercial,9,Ineficiente
+340.70,true,8,Departamento,7,Ineficiente
+410.72,true,11,Casa,6,Ineficiente
+320.99,false,10,Local comercial,5,Moderado
+199.22,false,9,Departamento,4,Moderado
+205.92,false,5,Casa,7,Eficiente
+399.42,true,22,Local comercial,3,Moderado
+204.46,false,12,Departamento,2,Moderado
+453.71,true,15,Casa,7,Ineficiente
+446.51,true,14,Local comercial,5,Moderado
+207.77,false,4,Departamento,6,Moderado
+435.20,false,19,Casa,3,Moderado
+368.14,false,9,Local comercial,11,Eficiente
+175.21,false,4,Departamento,7,Eficiente
+518.13,true,14,Casa,9,Ineficiente
+410.82,true,9,Local comercial,5,Ineficiente
+193.14,false,4,Departamento,7,Moderado
+236.82,true,5,Casa,5,Eficiente
+575.36,false,22,Local comercial,5,Ineficiente
+147.92,true,9,Departamento,3,Eficiente
+409.92,false,18,Casa,5,Moderado
+696.26,true,19,Local comercial,10,Ineficiente
+188.62,false,3,Departamento,4,Ineficiente
+291.62,false,7,Casa,3,Ineficiente
+297.25,false,11,Local comercial,9,Eficiente
+289.22,false,5,Departamento,5,Ineficiente
+537.64,true,14,Casa,8,Ineficiente
+358.64,true,15,Local comercial,8,Eficiente
+247.82,false,11,Departamento,5,Moderado
+515.63,true,11,Casa,10,Ineficiente
+430.88,true,17,Local comercial,9,Eficiente
+187.77,false,3,Departamento,5,Ineficiente
+261.13,true,9,Casa,10,Eficiente
+624.43,true,23,Local comercial,7,Ineficiente
+82.55,true,3,Departamento,1,Eficiente
+247.79,true,14,Casa,8,Eficiente
+366.07,true,17,Local comercial,7,Eficiente
+102.56,false,4,Departamento,4,Eficiente
+417.03,true,15,Casa,5,Moderado
+572.70,true,23,Local comercial,12,Eficiente
+291.60,false,12,Departamento,6,Moderado
+221.76,false,12,Casa,3,Eficiente
+490.28,false,17,Local comercial,10,Moderado
+176.34,false,9,Departamento,1,Ineficiente
+421.42,true,20,Casa,5,Ineficiente
+595.81,true,18,Local comercial,12,Moderado
+293.14,true,7,Departamento,5,Ineficiente
+443.07,true,20,Casa,8,Moderado
+735.24,true,21,Local comercial,10,Moderado
+157.97,true,11,Departamento,1,Moderado
+333.03,true,10,Casa,10,Eficiente
+376.78,false,19,Local comercial,4,Eficiente
+254.16,false,11,Departamento,2,Ineficiente
+236.05,true,14,Casa,6,Eficiente
+635.09,false,24,Local comercial,9,Eficiente
+168.19,false,7,Departamento,2,Moderado
+223.50,true,8,Casa,10,Eficiente
+910.08,true,21,Local comercial,12,Ineficiente
+238.85,true,9,Departamento,4,Moderado
+382.37,true,9,Casa,10,Moderado
+372.60,true,20,Local comercial,5,Eficiente
+210.04,true,12,Departamento,6,Eficiente
+422.01,true,17,Casa,7,Ineficiente
+362.51,true,20,Local comercial,7,Eficiente
+209.87,true,3,Departamento,5,Ineficiente
+385.53,false,8,Casa,10,Ineficiente
+614.10,true,24,Local comercial,3,Ineficiente
+189.19,false,11,Departamento,1,Moderado
+304.31,true,5,Casa,6,Ineficiente
+804.01,false,24,Local comercial,10,Moderado
+296.66,false,9,Departamento,5,Ineficiente
+533.04,false,15,Casa,8,Ineficiente
+647.08,true,16,Local comercial,9,Ineficiente
+140.93,false,11,Departamento,2,Eficiente
+319.88,false,7,Casa,4,Ineficiente
+508.62,true,7,Local comercial,12,Ineficiente
+166.58,false,7,Departamento,4,Moderado
+570.47,true,15,Casa,6,Ineficiente
+390.23,false,7,Local comercial,6,Moderado
+313.28,true,10,Departamento,5,Ineficiente
+255.16,false,13,Casa,2,Moderado
+641.06,false,21,Local comercial,3,Ineficiente
+171.64,true,3,Departamento,3,Ineficiente
+405.80,true,12,Casa,10,Eficiente
+673.15,false,19,Local comercial,10,Moderado
+211.52,true,5,Departamento,3,Ineficiente
+543.04,true,18,Casa,10,Ineficiente
+493.63,false,15,Local comercial,5,Ineficiente
+205.78,false,7,Departamento,5,Eficiente
+348.30,true,16,Casa,5,Eficiente
+312.58,true,11,Local comercial,11,Eficiente
+308.05,false,4,Departamento,7,Ineficiente
+493.78,true,18,Casa,5,Ineficiente
+435.80,true,16,Local comercial,7,Eficiente
+192.38,false,8,Departamento,3,Moderado
+273.45,true,5,Casa,4,Moderado
+239.09,true,6,Local comercial,3,Moderado
+328.98,true,10,Departamento,7,Ineficiente
+522.67,false,7,Casa,10,Ineficiente
+497.17,false,20,Local comercial,4,Eficiente
+238.19,false,12,Departamento,3,Ineficiente
+150.04,false,5,Casa,3,Eficiente
+233.52,true,6,Local comercial,6,Eficiente
+196.91,false,8,Departamento,2,Ineficiente
+245.55,true,12,Casa,5,Eficiente
+797.35,true,21,Local comercial,12,Ineficiente
+146.74,true,9,Departamento,1,Moderado
+455.23,true,10,Casa,10,Moderado
+682.80,false,24,Local comercial,5,Ineficiente
+216.85,true,5,Departamento,3,Ineficiente
+493.18,true,13,Casa,5,Ineficiente
+970.60,true,23,Local comercial,12,Ineficiente
+175.54,true,3,Departamento,4,Ineficiente
+410.93,true,15,Casa,8,Eficiente
+747.22,true,22,Local comercial,10,Ineficiente
+148.03,false,6,Departamento,1,Moderado
+187.79,false,15,Casa,2,Eficiente
+538.33,true,24,Local comercial,3,Ineficiente
+97.24,false,4,Departamento,2,Eficiente
+136.81,false,8,Casa,2,Eficiente
+350.63,false,16,Local comercial,7,Eficiente
+276.39,false,8,Departamento,7,Moderado
+281.78,true,12,Casa,3,Moderado
+560.25,true,9,Local comercial,10,Ineficiente
+191.85,false,3,Departamento,4,Ineficiente
+191.67,true,9,Casa,2,Eficiente
+512.20,false,19,Local comercial,4,Moderado
+252.15,true,7,Departamento,7,Ineficiente
+463.60,true,18,Casa,5,Ineficiente
+395.33,true,6,Local comercial,10,Moderado
+320.12,false,12,Departamento,5,Ineficiente
+242.55,true,5,Casa,9,Eficiente
+338.70,true,9,Local comercial,3,Moderado
+166.43,false,6,Departamento,5,Eficiente
+386.89,true,18,Casa,9,Eficiente
+294.72,false,10,Local comercial,3,Moderado
+264.93,true,11,Departamento,6,Moderado
+226.51,false,9,Casa,4,Eficiente
+480.14,false,17,Local comercial,3,Ineficiente
+133.23,false,3,Departamento,2,Moderado
+227.39,true,6,Casa,8,Eficiente
+324.78,false,12,Local comercial,4,Moderado
+235.21,true,10,Departamento,5,Moderado
+258.71,true,15,Casa,6,Eficiente
+543.02,true,7,Local comercial,10,Ineficiente
+161.05,true,6,Departamento,4,Moderado
+520.12,false,15,Casa,8,Ineficiente
+211.43,false,6,Local comercial,8,Eficiente
+135.94,false,4,Departamento,2,Ineficiente
+238.79,false,16,Casa,2,Eficiente
+513.22,true,13,Local comercial,7,Ineficiente
+156.34,false,6,Departamento,2,Ineficiente
+207.99,true,8,Casa,2,Eficiente
+316.55,false,9,Local comercial,8,Eficiente
+356.09,false,8,Departamento,6,Ineficiente
+422.49,false,18,Casa,3,Ineficiente
+360.21,true,12,Local comercial,6,Eficiente
+143.99,true,12,Departamento,4,Eficiente
+403.17,true,11,Casa,10,Eficiente
+325.93,true,7,Local comercial,7,Moderado
+306.43,false,12,Departamento,4,Ineficiente
+308.92,true,7,Casa,4,Ineficiente
+461.80,true,22,Local comercial,8,Eficiente
+286.78,true,8,Departamento,5,Ineficiente
+571.49,true,20,Casa,6,Ineficiente
+365.61,false,24,Local comercial,3,Eficiente
+217.49,false,6,Departamento,4,Ineficiente
+257.27,false,10,Casa,7,Eficiente
+304.17,true,8,Local comercial,7,Eficiente
+146.84,true,3,Departamento,4,Moderado
+458.92,true,19,Casa,8,Moderado
+371.54,false,14,Local comercial,9,Eficiente
+134.17,false,4,Departamento,3,Moderado
+174.02,false,7,Casa,6,Eficiente
+495.32,true,7,Local comercial,11,Ineficiente
+213.70,true,7,Departamento,3,Ineficiente
+256.89,true,13,Casa,5,Eficiente
+538.15,false,23,Local comercial,7,Eficiente
+349.60,true,8,Departamento,7,Ineficiente
+399.02,true,5,Casa,9,Ineficiente
+496.87,true,10,Local comercial,9,Ineficiente
+195.83,false,10,Departamento,2,Moderado
+467.93,true,19,Casa,9,Eficiente
+515.18,true,12,Local comercial,9,Moderado
+200.24,true,10,Departamento,4,Eficiente
+331.84,true,9,Casa,6,Ineficiente
+592.31,false,17,Local comercial,8,Ineficiente
+231.76,true,9,Departamento,7,Eficiente
+217.50,false,5,Casa,2,Ineficiente
+877.31,true,16,Local comercial,12,Ineficiente
+255.32,true,12,Departamento,7,Eficiente
+328.65,true,17,Casa,3,Moderado
+546.25,true,16,Local comercial,12,Eficiente
+78.33,true,5,Departamento,1,Eficiente
+429.95,false,20,Casa,2,Ineficiente
+538.90,false,18,Local comercial,7,Ineficiente
+97.09,false,4,Departamento,4,Eficiente
+273.65,true,15,Casa,8,Eficiente
+632.66,true,23,Local comercial,9,Moderado
+125.65,true,6,Departamento,2,Moderado
+354.68,true,20,Casa,4,Eficiente
+467.63,true,12,Local comercial,11,Eficiente
+93.53,false,3,Departamento,2,Moderado
+631.83,true,12,Casa,10,Ineficiente
+372.81,true,20,Local comercial,10,Eficiente
+269.46,true,10,Departamento,3,Ineficiente
+442.87,false,17,Casa,4,Ineficiente
+522.17,true,19,Local comercial,10,Eficiente
+129.63,false,12,Departamento,1,Eficiente
+372.72,true,10,Casa,6,Ineficiente
+413.65,true,8,Local comercial,6,Ineficiente
+154.25,false,4,Departamento,3,Moderado
+302.44,true,15,Casa,8,Eficiente
+436.43,false,7,Local comercial,10,Ineficiente
+295.46,false,10,Departamento,4,Ineficiente
+348.05,false,17,Casa,2,Ineficiente
+458.92,true,10,Local comercial,8,Moderado
+132.66,false,4,Departamento,1,Ineficiente
+540.31,true,19,Casa,4,Ineficiente
+242.93,true,11,Local comercial,3,Eficiente
+264.64,true,11,Departamento,6,Ineficiente
+199.35,false,5,Casa,6,Eficiente
+299.21,true,7,Local comercial,11,Eficiente
+359.88,true,11,Departamento,6,Ineficiente
+223.95,true,17,Casa,6,Eficiente
+386.22,false,18,Local comercial,6,Eficiente
+59.61,false,4,Departamento,1,Eficiente
+218.04,false,11,Casa,3,Eficiente
+257.55,false,11,Local comercial,5,Eficiente
+205.68,true,8,Departamento,3,Ineficiente
+294.65,false,17,Casa,8,Eficiente
+373.58,false,16,Local comercial,5,Eficiente
+178.27,false,9,Departamento,2,Ineficiente
+264.45,false,13,Casa,7,Eficiente
+481.81,true,15,Local comercial,12,Eficiente
+230.31,true,11,Departamento,7,Eficiente
+390.30,true,8,Casa,7,Ineficiente
+579.00,false,10,Local comercial,8,Ineficiente
+216.51,true,8,Departamento,7,Eficiente
+398.86,true,19,Casa,8,Eficiente
+525.25,false,24,Local comercial,3,Ineficiente
+182.51,false,4,Departamento,3,Ineficiente
+167.35,false,7,Casa,2,Eficiente
+382.03,true,10,Local comercial,9,Eficiente
+190.98,true,12,Departamento,4,Eficiente
+306.66,false,15,Casa,2,Moderado
+370.32,false,15,Local comercial,3,Eficiente
+165.18,false,6,Departamento,2,Ineficiente
+372.81,true,12,Casa,5,Moderado
+537.96,true,11,Local comercial,10,Ineficiente
+95.84,false,4,Departamento,2,Eficiente
+277.18,false,11,Casa,4,Moderado
+421.40,true,12,Local comercial,6,Ineficiente
+132.73,true,7,Departamento,2,Moderado
+485.83,false,12,Casa,6,Ineficiente
+324.46,true,12,Local comercial,7,Eficiente
+170.43,false,8,Departamento,4,Moderado
+426.35,true,18,Casa,4,Moderado
+652.14,true,18,Local comercial,9,Ineficiente
+215.07,true,7,Departamento,5,Ineficiente
+320.82,true,13,Casa,8,Eficiente
+453.49,true,23,Local comercial,12,Eficiente
+129.72,false,10,Departamento,2,Eficiente
+696.64,true,16,Casa,9,Ineficiente
+716.55,true,17,Local comercial,9,Ineficiente
+131.59,false,4,Departamento,4,Eficiente
+245.06,true,10,Casa,5,Eficiente
+687.94,true,17,Local comercial,11,Ineficiente
+243.70,true,3,Departamento,6,Ineficiente
+420.30,false,12,Casa,9,Eficiente
+415.91,false,6,Local comercial,5,Ineficiente
+210.29,false,5,Departamento,3,Ineficiente
+289.05,false,10,Casa,2,Ineficiente
+762.19,true,18,Local comercial,9,Ineficiente
+235.41,true,11,Departamento,2,Ineficiente
+463.90,true,13,Casa,6,Ineficiente
+818.67,true,18,Local comercial,12,Ineficiente
+136.48,false,4,Departamento,1,Ineficiente
+341.75,true,9,Casa,6,Ineficiente
+263.28,false,15,Local comercial,3,Eficiente
+192.05,true,4,Departamento,7,Moderado
+289.20,false,14,Casa,8,Eficiente
+464.21,true,10,Local comercial,6,Ineficiente
+165.86,true,10,Departamento,5,Eficiente
+447.98,false,10,Casa,5,Ineficiente
+559.39,true,20,Local comercial,12,Eficiente
+82.44,false,7,Departamento,1,Eficiente
+292.76,true,5,Casa,5,Ineficiente
+172.49,false,6,Local comercial,3,Eficiente
+256.34,false,12,Departamento,7,Moderado
+421.03,true,5,Casa,8,Ineficiente
+624.36,true,14,Local comercial,10,Moderado
+278.23,true,8,Departamento,3,Ineficiente
+391.90,true,12,Casa,7,Moderado
+453.74,true,17,Local comercial,8,Moderado
+196.34,true,9,Departamento,6,Eficiente
+526.27,true,8,Casa,10,Ineficiente
+550.71,true,13,Local comercial,8,Ineficiente
+153.86,true,10,Departamento,5,Eficiente
+190.26,true,15,Casa,2,Eficiente
+540.77,true,16,Local comercial,10,Moderado
+363.90,false,12,Departamento,7,Ineficiente
+399.28,true,20,Casa,3,Moderado
+652.65,true,10,Local comercial,11,Ineficiente
+121.70,false,11,Departamento,1,Eficiente
+440.00,false,19,Casa,4,Moderado
+620.89,false,23,Local comercial,6,Ineficiente
+81.10,false,4,Departamento,1,Eficiente
+468.56,true,15,Casa,8,Ineficiente
+451.78,true,21,Local comercial,4,Moderado
+225.60,true,10,Departamento,1,Ineficiente
+415.84,true,7,Casa,7,Ineficiente
+486.01,true,18,Local comercial,11,Eficiente
+83.67,false,7,Departamento,1,Eficiente
+333.83,true,11,Casa,3,Ineficiente
+367.29,true,18,Local comercial,12,Eficiente
+176.03,true,11,Departamento,2,Moderado
+399.36,true,16,Casa,4,Moderado
+433.47,false,9,Local comercial,9,Moderado
+241.79,true,5,Departamento,7,Moderado
+434.89,true,19,Casa,4,Ineficiente
+625.07,true,7,Local comercial,12,Ineficiente
+149.18,true,4,Departamento,3,Moderado
+389.48,true,11,Casa,9,Eficiente
+599.54,true,16,Local comercial,5,Ineficiente
+234.29,true,6,Departamento,6,Ineficiente
+517.59,true,10,Casa,9,Ineficiente
+297.48,true,11,Local comercial,3,Moderado
+131.61,true,10,Departamento,3,Eficiente
+487.11,true,14,Casa,6,Ineficiente
+680.20,false,23,Local comercial,9,Ineficiente
+329.41,true,12,Departamento,7,Ineficiente
+288.33,true,14,Casa,9,Eficiente
+635.12,false,21,Local comercial,7,Ineficiente
+211.82,true,6,Departamento,6,Ineficiente
+279.43,false,8,Casa,4,Moderado
+306.14,false,11,Local comercial,3,Moderado
+111.38,false,3,Departamento,1,Moderado
+248.65,true,9,Casa,8,Eficiente
+439.60,true,21,Local comercial,7,Eficiente
+333.92,true,9,Departamento,7,Ineficiente
+355.90,true,7,Casa,9,Eficiente
+350.59,false,20,Local comercial,8,Eficiente
+223.45,true,10,Departamento,6,Eficiente
+586.63,true,20,Casa,6,Ineficiente
+623.21,true,11,Local comercial,9,Ineficiente
+121.44,false,7,Departamento,5,Eficiente
+361.82,true,10,Casa,8,Moderado
+752.69,true,23,Local comercial,11,Ineficiente
+203.26,true,11,Departamento,6,Eficiente
+349.25,false,11,Casa,3,Ineficiente
+349.06,true,6,Local comercial,11,Eficiente
+134.39,false,5,Departamento,5,Eficiente
+318.57,false,13,Casa,2,Moderado
+788.13,true,17,Local comercial,11,Ineficiente
+134.17,false,3,Departamento,2,Ineficiente
+409.13,true,14,Casa,10,Moderado
+614.04,true,16,Local comercial,11,Moderado
+108.85,true,4,Departamento,6,Eficiente
+466.17,true,9,Casa,6,Ineficiente
+394.62,true,23,Local comercial,6,Eficiente
+196.87,false,12,Departamento,4,Eficiente
+264.63,true,10,Casa,8,Eficiente
+489.44,true,19,Local comercial,5,Ineficiente
+268.96,true,7,Departamento,6,Ineficiente
+454.97,true,10,Casa,8,Ineficiente
+540.78,false,19,Local comercial,9,Eficiente
+126.27,false,7,Departamento,1,Moderado
+358.86,true,7,Casa,7,Ineficiente
+377.71,true,14,Local comercial,5,Eficiente
+108.23,false,4,Departamento,4,Eficiente
+237.87,true,8,Casa,4,Eficiente
+497.53,true,21,Local comercial,4,Moderado
+274.82,false,7,Departamento,5,Ineficiente
+298.42,true,10,Casa,7,Eficiente
+714.17,true,23,Local comercial,11,Moderado
+174.72,false,12,Departamento,2,Moderado
+308.84,false,9,Casa,4,Ineficiente
+477.47,true,7,Local comercial,8,Ineficiente
+297.87,true,9,Departamento,6,Ineficiente
+460.52,true,19,Casa,10,Moderado
+667.33,true,13,Local comercial,7,Ineficiente
+313.48,true,9,Departamento,7,Ineficiente
+162.25,false,7,Casa,5,Eficiente
+398.35,true,15,Local comercial,11,Eficiente
+198.19,true,9,Departamento,6,Eficiente
+792.42,true,20,Casa,10,Ineficiente
+597.84,false,9,Local comercial,9,Ineficiente
+231.23,true,3,Departamento,6,Ineficiente
+488.78,true,12,Casa,10,Moderado
+421.18,true,11,Local comercial,11,Eficiente
+199.00,false,5,Departamento,5,Moderado
+369.23,false,17,Casa,4,Eficiente
+421.57,true,13,Local comercial,11,Eficiente
+109.73,false,7,Departamento,4,Eficiente
+591.79,false,17,Casa,5,Ineficiente
+683.46,false,22,Local comercial,3,Ineficiente
+120.10,false,3,Departamento,3,Eficiente
+373.04,false,16,Casa,3,Ineficiente
+478.88,false,18,Local comercial,8,Moderado
+184.27,true,4,Departamento,5,Moderado
+317.24,false,20,Casa,2,Eficiente
+546.37,true,21,Local comercial,9,Moderado
+236.68,true,5,Departamento,5,Ineficiente
+356.60,false,19,Casa,4,Moderado
+288.06,false,17,Local comercial,6,Eficiente
+127.85,true,9,Departamento,4,Eficiente
+330.62,true,11,Casa,9,Eficiente
+838.03,true,21,Local comercial,11,Ineficiente
+249.07,true,8,Departamento,7,Moderado
+510.96,false,17,Casa,4,Ineficiente
+432.19,false,10,Local comercial,5,Ineficiente
+133.66,true,6,Departamento,1,Moderado
+288.10,true,5,Casa,8,Moderado
+463.93,true,19,Local comercial,6,Moderado
+117.88,true,6,Departamento,3,Eficiente
+474.76,false,12,Casa,8,Ineficiente
+606.34,true,9,Local comercial,11,Ineficiente
+172.79,true,12,Departamento,6,Eficiente
+493.10,false,17,Casa,2,Ineficiente
+511.61,true,19,Local comercial,3,Ineficiente
+215.10,true,9,Departamento,4,Ineficiente
+216.52,false,12,Casa,5,Eficiente
+350.04,false,19,Local comercial,3,Eficiente
+277.44,true,8,Departamento,6,Ineficiente
+247.12,false,10,Casa,2,Ineficiente
+440.59,true,12,Local comercial,7,Moderado
+177.21,false,9,Departamento,2,Eficiente
+371.36,false,14,Casa,3,Ineficiente
+415.11,true,10,Local comercial,8,Eficiente
+270.88,true,12,Departamento,5,Ineficiente
+308.85,false,11,Casa,8,Eficiente
+437.17,true,9,Local comercial,3,Ineficiente
+99.84,true,6,Departamento,2,Eficiente
+459.88,true,15,Casa,6,Ineficiente
+456.29,false,23,Local comercial,5,Moderado
+275.52,true,7,Departamento,7,Moderado
+312.05,true,16,Casa,7,Eficiente
+601.25,true,19,Local comercial,4,Ineficiente
+207.24,false,11,Departamento,7,Eficiente
+240.58,false,9,Casa,6,Eficiente
+653.75,true,12,Local comercial,9,Ineficiente
+123.71,false,4,Departamento,2,Eficiente
+323.25,true,17,Casa,8,Eficiente
+352.07,true,11,Local comercial,12,Eficiente
+245.47,true,11,Departamento,4,Moderado
+390.83,false,14,Casa,5,Moderado
+339.59,false,11,Local comercial,6,Eficiente
+172.83,false,5,Departamento,3,Ineficiente
+324.56,true,12,Casa,5,Ineficiente
+778.15,false,17,Local comercial,8,Ineficiente
+233.95,false,7,Departamento,6,Ineficiente
+409.86,true,15,Casa,2,Ineficiente
+266.26,false,13,Local comercial,7,Eficiente
+182.04,true,12,Departamento,1,Eficiente
+389.53,true,13,Casa,10,Eficiente
+582.06,true,14,Local comercial,6,Ineficiente
+187.15,false,9,Departamento,2,Ineficiente
+238.20,true,16,Casa,4,Eficiente
+509.32,false,11,Local comercial,5,Ineficiente
+129.76,false,5,Departamento,6,Eficiente
+259.19,true,10,Casa,8,Eficiente
+467.30,true,8,Local comercial,9,Ineficiente
+185.41,true,9,Departamento,1,Ineficiente
+138.49,false,5,Casa,3,Eficiente
+161.74,false,6,Local comercial,3,Eficiente
+233.78,true,5,Departamento,6,Ineficiente
+540.26,true,8,Casa,10,Ineficiente
+369.76,false,8,Local comercial,6,Moderado
+248.15,false,10,Departamento,7,Moderado
+307.30,false,12,Casa,2,Ineficiente
+265.54,true,9,Local comercial,3,Moderado
+107.60,true,4,Departamento,5,Eficiente
+190.80,false,12,Casa,2,Eficiente
+548.64,true,15,Local comercial,6,Ineficiente
+145.27,false,4,Departamento,4,Eficiente
+293.35,false,14,Casa,7,Eficiente
+239.99,true,8,Local comercial,3,Moderado
+166.98,false,8,Departamento,5,Eficiente
+346.16,false,14,Casa,6,Eficiente
+747.72,true,21,Local comercial,8,Ineficiente
+316.25,false,4,Departamento,7,Ineficiente
+380.27,false,9,Casa,7,Ineficiente
+680.34,false,21,Local comercial,4,Ineficiente
+105.64,false,7,Departamento,2,Eficiente
+426.38,true,17,Casa,7,Moderado
+498.81,true,19,Local comercial,12,Eficiente
+186.72,false,6,Departamento,4,Moderado
+534.83,true,20,Casa,10,Eficiente
+770.63,true,24,Local comercial,9,Ineficiente
+122.62,false,6,Departamento,6,Eficiente
+208.09,true,5,Casa,7,Eficiente
+359.89,false,9,Local comercial,3,Ineficiente
+172.20,false,5,Departamento,3,Ineficiente
+294.46,false,18,Casa,5,Eficiente
+323.79,true,10,Local comercial,4,Eficiente
+203.20,true,3,Departamento,6,Ineficiente
+272.50,true,7,Casa,9,Eficiente
+257.71,false,10,Local comercial,8,Eficiente
+335.28,true,12,Departamento,7,Ineficiente
+544.96,true,20,Casa,4,Ineficiente
+707.76,true,21,Local comercial,9,Ineficiente
+153.60,false,3,Departamento,3,Ineficiente
+195.81,true,6,Casa,4,Moderado
+530.63,true,19,Local comercial,10,Eficiente
+253.70,false,12,Departamento,5,Moderado
+447.90,false,10,Casa,6,Ineficiente
+313.87,true,10,Local comercial,6,Eficiente
+270.74,true,5,Departamento,7,Moderado
+372.23,true,7,Casa,9,Ineficiente
+575.47,false,18,Local comercial,5,Ineficiente
+128.07,false,6,Departamento,3,Eficiente
+290.30,false,15,Casa,2,Moderado
+396.22,true,8,Local comercial,6,Ineficiente
+132.27,false,6,Departamento,5,Eficiente
+319.17,true,13,Casa,3,Moderado
+592.00,false,21,Local comercial,3,Ineficiente
+114.99,true,3,Departamento,3,Moderado
+311.58,true,11,Casa,7,Eficiente
+385.81,false,10,Local comercial,4,Ineficiente
+122.74,true,4,Departamento,5,Eficiente
+345.54,true,17,Casa,9,Eficiente
+477.22,true,11,Local comercial,5,Ineficiente
+265.17,false,4,Departamento,6,Ineficiente
+320.69,true,9,Casa,4,Ineficiente
+577.30,true,22,Local comercial,8,Eficiente
+159.27,true,8,Departamento,5,Eficiente
+484.07,false,17,Casa,5,Moderado
+423.24,true,10,Local comercial,12,Eficiente
+133.91,true,3,Departamento,2,Moderado
+264.48,false,7,Casa,9,Eficiente
+362.14,false,15,Local comercial,5,Eficiente
+112.68,false,4,Departamento,1,Moderado
+554.33,true,20,Casa,6,Ineficiente
+300.53,true,10,Local comercial,4,Eficiente
+273.83,false,7,Departamento,4,Ineficiente
+417.51,true,9,Casa,9,Ineficiente
+549.17,false,16,Local comercial,8,Moderado
+254.85,false,7,Departamento,6,Ineficiente
+276.39,false,12,Casa,10,Eficiente
+313.25,true,18,Local comercial,5,Eficiente
+240.38,true,9,Departamento,7,Eficiente
+356.06,true,19,Casa,10,Eficiente
+400.78,true,9,Local comercial,9,Moderado
+162.38,false,4,Departamento,3,Moderado
+390.35,false,20,Casa,3,Moderado
+498.08,true,21,Local comercial,5,Moderado
+306.80,true,12,Departamento,7,Ineficiente
+539.84,true,18,Casa,9,Ineficiente
+384.75,false,19,Local comercial,7,Eficiente
+159.89,false,4,Departamento,3,Ineficiente
+566.78,true,19,Casa,8,Ineficiente
+345.51,false,11,Local comercial,3,Moderado
+138.83,false,7,Departamento,2,Moderado
+781.82,true,20,Casa,10,Ineficiente
+712.37,true,19,Local comercial,8,Ineficiente
+294.25,true,11,Departamento,7,Ineficiente
+513.61,true,9,Casa,7,Ineficiente
+590.83,false,16,Local comercial,3,Ineficiente
+319.97,true,10,Departamento,7,Ineficiente
+617.31,true,18,Casa,6,Ineficiente
+382.27,true,10,Local comercial,10,Eficiente
+214.48,false,6,Departamento,6,Moderado
+473.97,false,10,Casa,8,Ineficiente
+358.04,false,24,Local comercial,3,Eficiente
+261.90,true,7,Departamento,5,Ineficiente
+570.11,true,19,Casa,8,Ineficiente
+795.02,true,19,Local comercial,11,Ineficiente
+210.11,false,10,Departamento,4,Moderado
+587.97,true,18,Casa,8,Ineficiente
+734.62,true,19,Local comercial,7,Ineficiente
+83.24,true,4,Departamento,1,Eficiente
+369.08,false,5,Casa,8,Ineficiente
+545.77,true,23,Local comercial,4,Moderado
+159.11,false,3,Departamento,6,Eficiente
+585.00,true,19,Casa,10,Ineficiente
+438.81,true,9,Local comercial,8,Moderado
+171.48,false,9,Departamento,1,Moderado
+489.18,false,13,Casa,6,Ineficiente
+538.40,false,19,Local comercial,6,Moderado
+135.95,false,3,Departamento,1,Ineficiente
+637.65,false,15,Casa,7,Ineficiente
+550.56,true,13,Local comercial,11,Ineficiente
+260.77,true,3,Departamento,7,Ineficiente
+418.42,false,17,Casa,4,Moderado
+392.95,false,19,Local comercial,6,Eficiente
+263.62,true,4,Departamento,6,Ineficiente
+397.14,true,13,Casa,10,Eficiente
+290.65,false,8,Local comercial,3,Ineficiente
+166.01,false,5,Departamento,1,Ineficiente
+259.63,false,7,Casa,8,Eficiente
+689.50,false,20,Local comercial,8,Ineficiente
+199.57,false,7,Departamento,2,Ineficiente
+244.82,true,17,Casa,6,Eficiente
+455.73,true,10,Local comercial,3,Ineficiente
+103.51,true,4,Departamento,4,Eficiente
+352.09,false,13,Casa,4,Ineficiente
+310.15,false,12,Local comercial,9,Eficiente
+158.89,true,4,Departamento,4,Ineficiente
+598.79,true,17,Casa,7,Ineficiente
+530.26,false,11,Local comercial,7,Ineficiente
+223.94,false,12,Departamento,7,Eficiente
+300.76,true,16,Casa,9,Eficiente
+341.24,false,22,Local comercial,7,Eficiente
+141.59,true,3,Departamento,5,Eficiente
+209.60,false,16,Casa,3,Eficiente
+239.07,false,8,Local comercial,5,Eficiente
+122.64,true,4,Departamento,3,Eficiente
+732.80,true,20,Casa,8,Ineficiente
+569.15,false,14,Local comercial,5,Ineficiente
+231.72,false,7,Departamento,4,Ineficiente
+353.54,true,14,Casa,4,Ineficiente
+519.81,true,19,Local comercial,10,Eficiente
+209.96,false,8,Departamento,5,Moderado
+444.04,true,16,Casa,7,Moderado
+399.57,true,7,Local comercial,11,Eficiente
+137.08,false,11,Departamento,3,Eficiente
+315.67,true,15,Casa,8,Eficiente
+354.43,true,12,Local comercial,8,Eficiente
+99.07,true,3,Departamento,3,Eficiente
+425.70,false,19,Casa,7,Eficiente
+391.20,true,12,Local comercial,11,Eficiente
+318.27,true,12,Departamento,7,Moderado
+395.07,true,18,Casa,8,Eficiente
+313.56,true,7,Local comercial,10,Eficiente
+85.65,false,4,Departamento,1,Eficiente
+213.21,true,17,Casa,5,Eficiente
+603.46,false,24,Local comercial,3,Ineficiente
+115.76,false,9,Departamento,1,Eficiente
+218.59,false,5,Casa,3,Ineficiente
+477.93,true,15,Local comercial,7,Moderado
+182.70,true,11,Departamento,7,Eficiente
+656.91,true,14,Casa,9,Ineficiente
+291.69,true,9,Local comercial,8,Eficiente
+169.85,false,3,Departamento,2,Ineficiente
+411.53,false,18,Casa,5,Ineficiente
+872.24,false,17,Local comercial,11,Ineficiente
+281.65,false,7,Departamento,7,Ineficiente
+375.41,false,7,Casa,6,Ineficiente
+343.37,true,18,Local comercial,7,Eficiente
+116.11,false,10,Departamento,1,Eficiente
+442.03,true,18,Casa,9,Moderado
+567.72,true,24,Local comercial,10,Eficiente
+144.52,false,10,Departamento,2,Eficiente
+278.12,true,7,Casa,7,Eficiente
+279.09,false,12,Local comercial,4,Eficiente
+166.17,false,3,Departamento,6,Eficiente
+373.06,false,20,Casa,3,Moderado
+851.84,true,22,Local comercial,11,Ineficiente
+195.05,false,10,Departamento,6,Eficiente
+273.78,false,9,Casa,5,Moderado
+365.39,true,22,Local comercial,6,Eficiente
+209.40,true,9,Departamento,2,Ineficiente
+343.04,false,8,Casa,4,Ineficiente
+208.06,false,13,Local comercial,3,Eficiente
+278.36,false,11,Departamento,4,Ineficiente
+264.03,true,7,Casa,7,Moderado
+455.08,true,19,Local comercial,11,Eficiente
+139.17,true,4,Departamento,1,Ineficiente
+352.94,false,11,Casa,6,Moderado
+498.15,true,22,Local comercial,12,Eficiente
+164.95,false,3,Departamento,6,Eficiente
+121.15,false,6,Casa,2,Eficiente
+504.43,false,9,Local comercial,7,Ineficiente
+214.83,false,9,Departamento,4,Ineficiente
+300.28,true,13,Casa,9,Eficiente
+446.70,true,15,Local comercial,12,Eficiente
+220.83,true,11,Departamento,6,Eficiente
+243.89,false,12,Casa,4,Eficiente
+725.26,true,16,Local comercial,10,Ineficiente
+141.81,false,9,Departamento,3,Eficiente
+169.33,true,7,Casa,4,Eficiente
+632.09,true,17,Local comercial,10,Ineficiente
+191.98,false,10,Departamento,1,Moderado
+422.10,true,14,Casa,5,Ineficiente
+307.67,false,9,Local comercial,4,Eficiente
+235.30,false,10,Departamento,6,Eficiente
+550.73,true,20,Casa,6,Ineficiente
+691.55,true,15,Local comercial,8,Ineficiente
+223.27,false,12,Departamento,4,Moderado
+278.07,false,5,Casa,4,Ineficiente
+392.80,true,10,Local comercial,8,Moderado
+157.76,false,9,Departamento,3,Eficiente
+437.81,false,17,Casa,3,Ineficiente
+683.28,true,20,Local comercial,11,Ineficiente
+264.62,true,8,Departamento,4,Ineficiente
+417.31,false,14,Casa,5,Ineficiente
+588.60,true,9,Local comercial,9,Ineficiente
+206.55,false,8,Departamento,3,Moderado
+459.65,true,9,Casa,9,Ineficiente
+367.06,false,23,Local comercial,5,Eficiente
+99.63,false,7,Departamento,1,Eficiente
+193.86,false,8,Casa,2,Moderado
+291.16,false,6,Local comercial,3,Ineficiente
+355.37,true,11,Departamento,6,Ineficiente
+309.87,true,13,Casa,4,Moderado
+431.82,false,8,Local comercial,7,Ineficiente
+224.76,true,6,Departamento,7,Moderado
+235.88,false,8,Casa,6,Eficiente
+653.80,true,19,Local comercial,8,Ineficiente
+122.34,false,6,Departamento,3,Eficiente
+347.53,false,14,Casa,3,Ineficiente
+742.18,false,23,Local comercial,5,Ineficiente
+106.46,false,4,Departamento,2,Eficiente
+427.24,true,16,Casa,9,Moderado
+441.73,false,19,Local comercial,10,Eficiente
+183.05,true,9,Departamento,1,Ineficiente
+401.65,true,12,Casa,10,Moderado
+603.46,false,24,Local comercial,7,Moderado
+285.55,false,9,Departamento,6,Ineficiente
+377.41,false,19,Casa,2,Ineficiente
+309.49,true,9,Local comercial,8,Eficiente
+199.22,false,10,Departamento,6,Eficiente
+272.01,true,6,Casa,5,Ineficiente
+640.58,false,21,Local comercial,5,Ineficiente
+196.49,true,5,Departamento,3,Ineficiente
+249.66,true,5,Casa,9,Eficiente
+341.87,true,6,Local comercial,5,Moderado
+180.00,false,6,Departamento,2,Ineficiente
+458.97,false,19,Casa,8,Eficiente
+601.62,true,21,Local comercial,5,Ineficiente
+319.64,true,7,Departamento,7,Ineficiente
+275.64,false,8,Casa,8,Eficiente
+447.57,true,13,Local comercial,5,Moderado
+142.44,false,10,Departamento,4,Eficiente
+400.08,true,20,Casa,7,Eficiente
+374.97,true,9,Local comercial,10,Eficiente
+121.61,false,7,Departamento,4,Eficiente
+337.88,true,14,Casa,2,Ineficiente
+506.81,false,20,Local comercial,3,Moderado
+204.89,false,10,Departamento,3,Eficiente
+367.48,true,11,Casa,7,Moderado
+410.48,false,11,Local comercial,5,Moderado
+227.09,true,10,Departamento,6,Eficiente
+522.36,false,14,Casa,8,Ineficiente
+659.15,true,18,Local comercial,10,Moderado
+201.68,true,11,Departamento,7,Eficiente
+393.05,true,15,Casa,7,Moderado
+229.71,true,7,Local comercial,3,Eficiente
+189.36,true,4,Departamento,4,Ineficiente
+279.79,false,12,Casa,3,Eficiente
+342.09,false,19,Local comercial,4,Eficiente
+168.71,true,4,Departamento,4,Ineficiente
+190.49,false,5,Casa,4,Moderado
+391.25,true,10,Local comercial,12,Eficiente
+271.94,false,10,Departamento,6,Ineficiente
+382.25,true,18,Casa,10,Eficiente
+174.87,false,6,Local comercial,4,Eficiente
+134.05,true,3,Departamento,3,Moderado
+443.74,false,7,Casa,7,Ineficiente
+755.79,true,22,Local comercial,10,Moderado
+291.06,false,10,Departamento,5,Ineficiente
+222.55,false,9,Casa,3,Eficiente
+449.10,true,8,Local comercial,12,Moderado
+108.01,false,4,Departamento,1,Moderado
+278.20,false,15,Casa,2,Eficiente
+629.06,true,14,Local comercial,9,Ineficiente
+124.11,false,5,Departamento,3,Eficiente
+416.89,true,14,Casa,8,Ineficiente
+792.20,true,9,Local comercial,12,Ineficiente
+75.41,false,3,Departamento,1,Eficiente
+281.79,false,6,Casa,4,Ineficiente
+396.97,true,7,Local comercial,6,Ineficiente
+189.93,true,12,Departamento,6,Eficiente
+474.39,true,7,Casa,8,Ineficiente
+407.74,true,23,Local comercial,10,Eficiente
+122.18,true,3,Departamento,4,Eficiente
+669.46,true,20,Casa,6,Ineficiente
+339.57,false,6,Local comercial,3,Ineficiente
+267.11,true,11,Departamento,5,Ineficiente
+367.50,true,5,Casa,10,Ineficiente
+324.83,true,10,Local comercial,9,Eficiente
+172.00,false,10,Departamento,1,Eficiente
+326.68,true,11,Casa,7,Eficiente
+543.40,true,8,Local comercial,12,Ineficiente
+177.80,false,11,Departamento,5,Eficiente
+219.33,false,12,Casa,2,Moderado
+409.37,false,15,Local comercial,3,Ineficiente
+164.49,false,6,Departamento,3,Moderado
+228.14,false,8,Casa,3,Moderado
+627.31,true,21,Local comercial,8,Ineficiente
+259.79,true,8,Departamento,7,Ineficiente
+274.27,true,13,Casa,7,Eficiente
+625.52,true,17,Local comercial,9,Moderado
+141.09,false,4,Departamento,2,Moderado
+478.82,true,14,Casa,10,Ineficiente
+367.73,false,10,Local comercial,3,Ineficiente
+108.44,false,10,Departamento,1,Eficiente
+307.51,true,13,Casa,8,Eficiente
+743.89,true,14,Local comercial,12,Ineficiente
+173.20,false,9,Departamento,4,Eficiente
+346.64,false,18,Casa,10,Eficiente
+389.74,true,17,Local comercial,3,Eficiente
+292.65,true,7,Departamento,7,Ineficiente
+493.89,true,15,Casa,8,Ineficiente
+329.94,true,7,Local comercial,4,Ineficiente
+249.05,true,7,Departamento,7,Moderado
+434.47,false,13,Casa,4,Ineficiente
+428.26,false,13,Local comercial,5,Ineficiente
+126.38,false,7,Departamento,1,Eficiente
+250.59,true,17,Casa,2,Eficiente
+546.27,true,14,Local comercial,12,Moderado
+262.74,false,8,Departamento,7,Moderado
+444.03,false,5,Casa,9,Ineficiente
+682.69,true,21,Local comercial,11,Moderado
+194.30,true,4,Departamento,3,Ineficiente
+352.57,false,19,Casa,4,Eficiente
+396.02,false,21,Local comercial,5,Eficiente
+277.14,false,12,Departamento,6,Ineficiente
+350.88,true,10,Casa,10,Eficiente
+887.92,false,23,Local comercial,6,Ineficiente
+192.19,true,7,Departamento,1,Ineficiente
+228.93,false,6,Casa,5,Moderado
+392.04,true,9,Local comercial,11,Eficiente
+177.70,true,8,Departamento,7,Eficiente
+392.34,false,18,Casa,6,Moderado
+540.29,true,17,Local comercial,8,Eficiente
+121.35,false,7,Departamento,5,Eficiente
+291.38,false,9,Casa,2,Ineficiente
+612.25,true,22,Local comercial,11,Eficiente
+204.82,true,6,Departamento,4,Ineficiente
+282.00,true,9,Casa,8,Eficiente
+375.42,true,8,Local comercial,6,Moderado
+188.61,true,11,Departamento,6,Eficiente
+331.58,true,6,Casa,9,Moderado
+590.79,true,14,Local comercial,6,Ineficiente
+159.21,true,8,Departamento,2,Eficiente
+597.58,true,19,Casa,7,Ineficiente
+548.12,true,20,Local comercial,9,Moderado
+113.38,true,4,Departamento,3,Eficiente
+602.72,true,18,Casa,5,Ineficiente
+725.08,true,23,Local comercial,6,Ineficiente
+178.45,false,5,Departamento,5,Eficiente
+317.64,false,8,Casa,3,Ineficiente
+587.61,true,24,Local comercial,10,Eficiente
+142.99,false,5,Departamento,4,Moderado
+531.70,false,20,Casa,3,Ineficiente
+343.08,false,6,Local comercial,5,Ineficiente
+211.63,false,9,Departamento,4,Ineficiente
+415.82,false,12,Casa,6,Ineficiente
+871.56,true,16,Local comercial,12,Ineficiente
+150.02,true,3,Departamento,1,Ineficiente
+452.52,true,18,Casa,9,Eficiente
+562.75,true,21,Local comercial,5,Ineficiente
+211.18,false,11,Departamento,1,Moderado
+332.85,true,16,Casa,9,Eficiente
+454.43,true,24,Local comercial,7,Eficiente
+151.19,false,8,Departamento,1,Moderado
+487.77,false,18,Casa,6,Ineficiente
+455.08,true,10,Local comercial,3,Ineficiente
+214.42,true,6,Departamento,4,Ineficiente
+215.57,false,15,Casa,3,Eficiente
+370.75,true,14,Local comercial,10,Eficiente
+144.54,true,7,Departamento,5,Eficiente
+366.47,false,13,Casa,4,Ineficiente
+491.98,true,11,Local comercial,3,Ineficiente
+219.39,true,11,Departamento,5,Moderado
+361.06,false,5,Casa,7,Ineficiente
+522.50,true,19,Local comercial,10,Moderado
+155.50,true,4,Departamento,6,Eficiente
+311.32,true,18,Casa,9,Eficiente
+508.13,false,14,Local comercial,4,Ineficiente
+202.45,false,6,Departamento,6,Moderado
+517.87,true,13,Casa,9,Ineficiente
+523.28,false,8,Local comercial,8,Ineficiente
+259.49,false,11,Departamento,3,Ineficiente
+156.17,false,6,Casa,2,Eficiente
+418.45,false,13,Local comercial,6,Moderado
+146.72,true,5,Departamento,6,Eficiente
+316.87,true,7,Casa,10,Eficiente
+370.13,true,19,Local comercial,4,Eficiente
+136.17,false,5,Departamento,1,Ineficiente
+504.94,true,12,Casa,7,Ineficiente
+422.77,true,15,Local comercial,6,Moderado
+192.44,false,9,Departamento,5,Eficiente
+290.84,true,12,Casa,3,Moderado
+430.01,true,20,Local comercial,8,Eficiente
+203.34,true,10,Departamento,3,Ineficiente
+411.80,true,9,Casa,9,Moderado
+484.09,false,19,Local comercial,6,Moderado
+139.62,false,9,Departamento,1,Eficiente
+444.33,true,15,Casa,8,Moderado
+290.42,false,14,Local comercial,3,Eficiente
+136.64,false,3,Departamento,3,Moderado
+317.58,true,10,Casa,10,Eficiente
+604.28,true,16,Local comercial,5,Ineficiente
+202.75,true,3,Departamento,7,Ineficiente
+515.70,false,16,Casa,10,Moderado
+868.55,true,17,Local comercial,11,Ineficiente
+290.62,true,9,Departamento,7,Ineficiente
+452.69,true,16,Casa,7,Ineficiente
+289.69,true,6,Local comercial,3,Ineficiente
+125.97,false,4,Departamento,5,Eficiente
+415.70,false,14,Casa,6,Ineficiente
+471.46,false,13,Local comercial,3,Ineficiente
+253.21,true,9,Departamento,6,Ineficiente
+304.02,false,13,Casa,3,Ineficiente
+488.56,false,19,Local comercial,3,Moderado
+111.99,true,5,Departamento,1,Moderado
+256.18,true,14,Casa,7,Eficiente
+639.52,true,14,Local comercial,10,Ineficiente
+153.96,false,12,Departamento,4,Eficiente
+662.61,true,18,Casa,10,Ineficiente
+913.45,true,23,Local comercial,11,Ineficiente
+136.63,true,9,Departamento,3,Eficiente
+275.40,false,12,Casa,2,Moderado
+625.85,true,21,Local comercial,12,Eficiente
+125.28,false,4,Departamento,1,Ineficiente
+413.38,false,20,Casa,5,Ineficiente
+872.54,true,21,Local comercial,11,Ineficiente
+159.26,true,3,Departamento,7,Eficiente
+341.92,false,15,Casa,4,Moderado
+556.12,false,19,Local comercial,3,Ineficiente
+246.05,true,10,Departamento,5,Ineficiente
+468.59,true,15,Casa,9,Moderado
+295.21,false,8,Local comercial,4,Eficiente
+93.75,false,3,Departamento,2,Eficiente
+412.19,false,19,Casa,3,Moderado
+726.34,true,22,Local comercial,10,Moderado
+190.91,false,9,Departamento,1,Ineficiente
+420.72,true,13,Casa,10,Eficiente
+293.45,false,11,Local comercial,5,Eficiente
+220.90,true,12,Departamento,6,Eficiente
+544.15,false,19,Casa,5,Ineficiente
+375.72,true,10,Local comercial,5,Moderado
+119.68,false,8,Departamento,4,Eficiente
+277.82,true,5,Casa,6,Ineficiente
+641.01,true,23,Local comercial,10,Ineficiente
+202.30,false,12,Departamento,2,Moderado
+245.31,true,12,Casa,7,Eficiente
+508.15,true,15,Local comercial,9,Eficiente
+216.23,true,9,Departamento,3,Ineficiente
+221.76,false,7,Casa,4,Eficiente
+528.72,true,14,Local comercial,12,Moderado
+220.63,true,9,Departamento,3,Moderado
+467.72,true,13,Casa,9,Ineficiente
+276.43,true,12,Local comercial,4,Eficiente
+328.67,false,10,Departamento,7,Ineficiente
+243.74,true,6,Casa,4,Moderado
+420.99,true,21,Local comercial,8,Eficiente
+283.40,false,11,Departamento,4,Ineficiente
+411.49,true,16,Casa,6,Moderado
+495.51,true,12,Local comercial,5,Ineficiente
+272.22,true,9,Departamento,5,Ineficiente
+309.32,true,8,Casa,10,Eficiente
+715.04,true,17,Local comercial,10,Ineficiente
+286.35,true,6,Departamento,5,Ineficiente
+410.18,true,11,Casa,8,Ineficiente
+241.21,true,6,Local comercial,6,Eficiente
+173.89,false,12,Departamento,3,Eficiente
+301.94,false,13,Casa,10,Eficiente
+532.08,true,14,Local comercial,10,Ineficiente
+156.86,true,7,Departamento,3,Moderado
+343.07,true,5,Casa,9,Moderado
+526.57,true,21,Local comercial,11,Eficiente
+217.19,false,12,Departamento,6,Eficiente
+197.17,false,9,Casa,3,Eficiente
+414.19,false,20,Local comercial,3,Moderado
+198.98,true,6,Departamento,6,Eficiente
+330.50,true,15,Casa,4,Eficiente
+494.59,true,6,Local comercial,9,Ineficiente
+99.96,true,4,Departamento,2,Eficiente
+244.28,false,13,Casa,3,Eficiente
+569.48,true,12,Local comercial,11,Ineficiente
+96.74,false,3,Departamento,3,Eficiente
+289.35,true,19,Casa,3,Eficiente
+250.40,true,8,Local comercial,5,Eficiente
+171.63,false,3,Departamento,7,Eficiente
+688.80,false,16,Casa,9,Ineficiente
+355.75,true,15,Local comercial,6,Eficiente
+117.14,true,3,Departamento,4,Eficiente
+393.34,false,15,Casa,8,Eficiente
+344.39,false,12,Local comercial,5,Moderado
+144.85,false,4,Departamento,4,Eficiente
+473.80,false,19,Casa,4,Moderado
+530.05,true,10,Local comercial,11,Ineficiente
+205.54,true,8,Departamento,6,Eficiente
+635.88,true,15,Casa,10,Ineficiente
+342.26,true,8,Local comercial,11,Eficiente
+152.34,false,7,Departamento,1,Ineficiente
+375.19,false,20,Casa,4,Eficiente
+428.35,true,18,Local comercial,12,Eficiente
+218.87,false,8,Departamento,7,Moderado
+310.10,false,15,Casa,3,Eficiente
+665.11,true,20,Local comercial,11,Moderado
+229.99,true,12,Departamento,4,Moderado
+513.43,true,17,Casa,9,Ineficiente
+360.04,true,16,Local comercial,10,Eficiente
+191.00,true,6,Departamento,7,Moderado
+352.46,true,13,Casa,8,Moderado
+525.99,true,15,Local comercial,12,Eficiente
+223.05,false,12,Departamento,7,Eficiente
+170.84,false,6,Casa,3,Eficiente
+326.89,true,17,Local comercial,10,Eficiente
+87.38,false,5,Departamento,2,Eficiente
+234.02,true,12,Casa,5,Eficiente
+543.37,false,23,Local comercial,8,Eficiente
+177.71,true,10,Departamento,5,Eficiente
+391.76,true,20,Casa,8,Eficiente
+553.84,false,9,Local comercial,9,Ineficiente
+358.08,true,9,Departamento,7,Ineficiente
+403.25,true,18,Casa,8,Moderado
+434.70,false,24,Local comercial,3,Eficiente
+191.60,false,6,Departamento,3,Ineficiente
+318.70,true,17,Casa,3,Moderado
+293.99,false,7,Local comercial,6,Eficiente
+144.85,false,5,Departamento,4,Eficiente
+386.77,false,20,Casa,2,Moderado
+333.27,true,11,Local comercial,9,Eficiente
+170.63,true,4,Departamento,3,Ineficiente
+324.77,false,17,Casa,2,Moderado
+797.18,false,18,Local comercial,10,Ineficiente
+169.74,true,9,Departamento,4,Moderado
+347.31,true,8,Casa,9,Moderado
+395.98,true,16,Local comercial,11,Eficiente
+244.93,true,9,Departamento,5,Ineficiente
+300.50,false,9,Casa,2,Ineficiente
+565.51,true,14,Local comercial,6,Ineficiente
+140.74,false,10,Departamento,4,Eficiente
+476.26,true,20,Casa,9,Moderado
+409.99,true,17,Local comercial,7,Eficiente
+134.55,false,3,Departamento,5,Eficiente
+203.48,true,5,Casa,9,Eficiente
+423.91,true,9,Local comercial,8,Ineficiente
+105.57,false,6,Departamento,2,Eficiente
+375.91,true,9,Casa,9,Eficiente
+985.38,true,20,Local comercial,12,Ineficiente
+182.71,true,11,Departamento,5,Eficiente
+298.15,true,6,Casa,4,Ineficiente
+345.61,true,9,Local comercial,9,Eficiente
+215.92,false,7,Departamento,4,Ineficiente
+452.90,true,13,Casa,3,Ineficiente
+694.90,true,12,Local comercial,12,Ineficiente
+313.27,true,11,Departamento,7,Ineficiente
+477.04,true,16,Casa,9,Moderado
+478.97,true,11,Local comercial,7,Moderado
+175.82,false,5,Departamento,6,Moderado
+228.01,true,5,Casa,8,Eficiente
+448.28,false,16,Local comercial,4,Ineficiente
+139.35,false,6,Departamento,1,Ineficiente
+507.79,true,19,Casa,8,Moderado
+545.81,false,21,Local comercial,11,Eficiente
+202.96,false,10,Departamento,2,Moderado
+403.39,true,10,Casa,8,Ineficiente
+730.17,true,24,Local comercial,4,Ineficiente
+130.17,true,4,Departamento,2,Eficiente
+270.51,true,14,Casa,7,Eficiente
+509.05,true,24,Local comercial,5,Moderado
+202.38,false,3,Departamento,7,Moderado
+379.39,true,12,Casa,8,Moderado
+403.09,false,9,Local comercial,4,Ineficiente
+292.41,false,12,Departamento,3,Ineficiente
+375.15,true,17,Casa,10,Eficiente
+330.64,true,14,Local comercial,8,Eficiente
+172.18,true,8,Departamento,5,Eficiente
+586.51,true,17,Casa,9,Ineficiente
+383.01,true,20,Local comercial,5,Eficiente
+334.10,true,11,Departamento,7,Ineficiente
+491.75,true,8,Casa,8,Ineficiente
+349.80,true,19,Local comercial,6,Eficiente
+312.84,true,12,Departamento,5,Moderado
+261.18,false,18,Casa,2,Eficiente
+455.81,false,21,Local comercial,4,Moderado
+314.25,true,9,Departamento,5,Ineficiente
+336.81,true,10,Casa,9,Eficiente
+325.10,false,21,Local comercial,6,Eficiente
+93.05,false,3,Departamento,2,Eficiente
+363.05,true,19,Casa,5,Moderado
+641.25,true,9,Local comercial,12,Ineficiente
+97.97,false,5,Departamento,2,Eficiente
+317.46,true,6,Casa,8,Moderado
+360.79,true,18,Local comercial,4,Eficiente
+212.11,true,11,Departamento,1,Ineficiente
+244.55,true,5,Casa,9,Eficiente
+547.12,false,18,Local comercial,3,Ineficiente
+141.54,true,10,Departamento,4,Eficiente
+251.54,true,13,Casa,3,Moderado
+380.31,false,16,Local comercial,5,Eficiente
+146.37,true,4,Departamento,3,Moderado
+334.63,true,20,Casa,5,Eficiente
+464.40,true,20,Local comercial,8,Eficiente
+162.87,false,7,Departamento,5,Eficiente
+337.54,false,14,Casa,2,Moderado
+474.06,true,15,Local comercial,7,Ineficiente
+195.46,true,10,Departamento,6,Eficiente
+233.25,true,9,Casa,4,Eficiente
+276.52,true,13,Local comercial,3,Eficiente
+179.57,false,12,Departamento,1,Moderado
+722.61,true,17,Casa,9,Ineficiente
+537.42,true,10,Local comercial,12,Moderado
+344.42,true,9,Departamento,7,Ineficiente
+287.69,true,20,Casa,4,Eficiente
+301.53,false,8,Local comercial,8,Eficiente
+156.72,true,7,Departamento,5,Eficiente
+467.23,true,11,Casa,7,Ineficiente
+429.74,true,6,Local comercial,11,Eficiente
+115.08,true,3,Departamento,4,Eficiente
+418.29,true,7,Casa,6,Ineficiente
+476.19,true,23,Local comercial,4,Moderado
+120.51,false,6,Departamento,2,Eficiente
+266.48,true,12,Casa,5,Eficiente
+378.19,true,14,Local comercial,11,Eficiente
+92.56,false,4,Departamento,2,Eficiente
+471.04,true,12,Casa,9,Ineficiente
+312.34,true,7,Local comercial,8,Eficiente
+110.90,false,4,Departamento,4,Eficiente
+438.11,true,11,Casa,9,Moderado
+517.91,true,9,Local comercial,10,Moderado
+267.87,true,12,Departamento,7,Eficiente
+383.68,true,18,Casa,6,Eficiente
+639.09,true,21,Local comercial,11,Eficiente
+188.45,false,11,Departamento,2,Moderado
+671.74,false,14,Casa,9,Ineficiente
+529.68,false,21,Local comercial,3,Moderado
+151.53,false,10,Departamento,2,Moderado
+337.10,true,14,Casa,3,Ineficiente
+709.86,false,23,Local comercial,5,Ineficiente
+183.02,false,6,Departamento,3,Ineficiente
+389.40,true,20,Casa,3,Moderado
+604.35,false,24,Local comercial,5,Ineficiente
+168.52,false,5,Departamento,7,Eficiente
+417.50,true,20,Casa,8,Eficiente
+534.21,true,14,Local comercial,10,Eficiente
+194.26,true,7,Departamento,3,Ineficiente
+531.32,true,19,Casa,6,Ineficiente
+404.53,false,6,Local comercial,9,Eficiente
+195.42,true,5,Departamento,4,Ineficiente
+286.55,true,11,Casa,5,Eficiente
+368.21,false,17,Local comercial,3,Eficiente
+174.26,true,11,Departamento,5,Eficiente
+283.21,false,19,Casa,6,Eficiente
+1040.64,true,21,Local comercial,12,Ineficiente
+200.64,true,9,Departamento,6,Eficiente
+248.64,false,17,Casa,2,Eficiente
+494.30,true,23,Local comercial,8,Eficiente
+231.79,false,5,Departamento,6,Ineficiente
+289.14,true,18,Casa,4,Eficiente
+455.41,true,12,Local comercial,11,Eficiente
+263.29,true,11,Departamento,7,Moderado
+211.46,false,14,Casa,2,Eficiente
+657.07,true,16,Local comercial,8,Ineficiente
+125.49,false,5,Departamento,3,Eficiente
+463.79,false,11,Casa,6,Ineficiente
+301.58,true,10,Local comercial,4,Moderado
+197.20,false,10,Departamento,7,Eficiente
+199.46,false,16,Casa,2,Eficiente
+512.10,true,22,Local comercial,8,Eficiente
+260.03,false,8,Departamento,6,Moderado
+535.30,true,8,Casa,10,Ineficiente
+706.33,true,8,Local comercial,12,Ineficiente
+171.23,true,4,Departamento,7,Eficiente
+283.52,true,19,Casa,4,Eficiente
+731.15,true,24,Local comercial,8,Ineficiente
+101.22,false,9,Departamento,1,Eficiente
+282.09,false,17,Casa,2,Moderado
+404.29,true,14,Local comercial,6,Eficiente
+283.29,true,10,Departamento,6,Ineficiente
+300.61,false,16,Casa,4,Eficiente
+471.90,false,11,Local comercial,4,Ineficiente
+271.97,false,3,Departamento,7,Ineficiente
+332.72,false,15,Casa,7,Eficiente
+568.98,true,11,Local comercial,9,Ineficiente
+219.09,false,8,Departamento,1,Ineficiente
+403.35,false,8,Casa,8,Ineficiente
+440.99,false,12,Local comercial,9,Moderado
+169.13,true,6,Departamento,7,Eficiente
+316.51,true,10,Casa,10,Eficiente
+349.59,true,12,Local comercial,4,Eficiente
+125.31,false,8,Departamento,4,Eficiente
+620.98,true,16,Casa,9,Ineficiente
+256.80,false,6,Local comercial,3,Moderado
+202.76,false,4,Departamento,3,Ineficiente
+335.29,false,18,Casa,6,Eficiente
+561.60,false,18,Local comercial,10,Eficiente
+123.54,false,8,Departamento,1,Eficiente
+230.67,true,5,Casa,4,Ineficiente
+373.74,true,7,Local comercial,3,Ineficiente
+124.26,true,7,Departamento,3,Eficiente
+382.92,true,10,Casa,4,Ineficiente
+611.48,true,11,Local comercial,8,Ineficiente
+154.55,false,3,Departamento,4,Ineficiente
+365.14,false,13,Casa,7,Eficiente
+685.10,true,21,Local comercial,3,Ineficiente
+209.97,false,3,Departamento,5,Ineficiente
+315.41,false,10,Casa,4,Ineficiente
+370.64,false,8,Local comercial,9,Moderado
+321.22,true,9,Departamento,7,Ineficiente
+345.27,true,5,Casa,6,Ineficiente
+587.00,true,10,Local comercial,8,Ineficiente
+216.78,true,4,Departamento,4,Ineficiente
+365.91,false,11,Casa,4,Ineficiente
+233.80,true,10,Local comercial,6,Eficiente
+133.67,true,9,Departamento,3,Eficiente
+338.40,false,10,Casa,6,Moderado
+929.63,true,24,Local comercial,11,Ineficiente
+107.65,false,5,Departamento,3,Eficiente
+215.81,true,6,Casa,8,Eficiente
+425.00,false,11,Local comercial,3,Ineficiente
+144.90,false,6,Departamento,2,Moderado
+603.17,false,20,Casa,7,Ineficiente
+728.30,true,24,Local comercial,9,Moderado
+151.60,true,7,Departamento,5,Eficiente
+466.46,false,15,Casa,7,Ineficiente
+782.40,true,21,Local comercial,11,Ineficiente
+279.52,true,8,Departamento,7,Ineficiente
+238.12,false,18,Casa,2,Eficiente
+412.61,false,20,Local comercial,4,Eficiente
+242.29,false,8,Departamento,3,Ineficiente
+487.63,true,7,Casa,10,Ineficiente
+485.60,false,22,Local comercial,6,Eficiente
+127.34,true,3,Departamento,2,Moderado
+356.01,true,9,Casa,10,Moderado
+662.82,true,23,Local comercial,6,Moderado
+190.83,false,8,Departamento,2,Ineficiente
+378.04,true,12,Casa,4,Moderado
+664.27,false,12,Local comercial,7,Ineficiente
+278.59,true,7,Departamento,4,Ineficiente
+414.45,false,19,Casa,7,Eficiente
+331.07,true,8,Local comercial,7,Eficiente
+204.95,false,12,Departamento,5,Moderado
+462.59,true,9,Casa,9,Ineficiente
+420.97,true,13,Local comercial,9,Moderado
+151.27,false,12,Departamento,2,Eficiente
+335.29,false,13,Casa,4,Ineficiente
+285.08,true,10,Local comercial,6,Eficiente
+112.15,false,8,Departamento,1,Eficiente
+327.87,true,8,Casa,9,Eficiente
+374.39,true,9,Local comercial,11,Eficiente
+226.02,false,8,Departamento,3,Ineficiente
+484.40,true,8,Casa,9,Ineficiente
+394.31,false,21,Local comercial,7,Eficiente
+310.01,true,12,Departamento,5,Ineficiente
+299.52,true,20,Casa,8,Eficiente
+422.90,false,14,Local comercial,7,Eficiente
+169.94,false,7,Departamento,3,Ineficiente
+454.42,true,20,Casa,5,Moderado
+428.19,true,14,Local comercial,4,Moderado
+280.04,true,12,Departamento,7,Moderado
+359.72,true,17,Casa,2,Ineficiente
+544.69,true,9,Local comercial,12,Ineficiente
+246.06,true,8,Departamento,5,Moderado
+324.33,false,17,Casa,2,Moderado
+899.96,true,20,Local comercial,12,Ineficiente
+167.82,false,9,Departamento,6,Eficiente
+445.85,false,15,Casa,3,Ineficiente
+533.99,true,20,Local comercial,7,Eficiente
+152.65,false,6,Departamento,3,Eficiente
+414.90,false,13,Casa,4,Ineficiente
+640.26,true,16,Local comercial,9,Ineficiente
+276.45,false,10,Departamento,7,Ineficiente
+460.64,true,12,Casa,7,Ineficiente
+489.13,true,8,Local comercial,9,Ineficiente
+190.48,false,9,Departamento,2,Moderado
+654.73,true,15,Casa,9,Ineficiente
+309.98,false,16,Local comercial,3,Eficiente
+316.18,true,11,Departamento,6,Ineficiente
+303.83,true,10,Casa,8,Eficiente
+661.96,true,8,Local comercial,12,Ineficiente
+188.94,false,5,Departamento,6,Moderado
+487.27,true,17,Casa,3,Ineficiente
+594.27,true,15,Local comercial,12,Eficiente
+159.72,true,6,Departamento,4,Moderado
+291.49,false,13,Casa,2,Ineficiente
+435.55,true,13,Local comercial,6,Ineficiente
+183.86,false,6,Departamento,2,Ineficiente
+715.82,true,20,Casa,9,Ineficiente
+567.88,true,12,Local comercial,9,Moderado
+268.34,true,12,Departamento,4,Ineficiente
+499.27,true,16,Casa,6,Ineficiente
+611.09,true,13,Local comercial,8,Ineficiente
+192.78,true,5,Departamento,3,Ineficiente
+332.23,true,9,Casa,3,Ineficiente
+729.07,false,23,Local comercial,8,Moderado
+251.47,true,8,Departamento,6,Moderado
+283.03,true,12,Casa,9,Eficiente
+820.07,true,20,Local comercial,10,Ineficiente
+130.15,false,5,Departamento,1,Ineficiente
+331.80,true,16,Casa,9,Eficiente
+331.68,true,17,Local comercial,4,Eficiente
+211.14,true,3,Departamento,6,Ineficiente
+322.56,false,9,Casa,8,Eficiente
+659.66,false,15,Local comercial,8,Ineficiente
+200.01,true,9,Departamento,2,Ineficiente
+310.58,true,15,Casa,2,Ineficiente
+667.07,true,24,Local comercial,4,Ineficiente
+157.08,true,11,Departamento,4,Eficiente
+296.03,false,10,Casa,4,Moderado
+340.23,false,9,Local comercial,8,Moderado
+244.04,true,9,Departamento,7,Moderado
+246.29,false,15,Casa,4,Eficiente
+386.89,true,19,Local comercial,7,Eficiente
+182.95,false,6,Departamento,2,Ineficiente
+325.12,true,15,Casa,9,Eficiente
+338.60,false,7,Local comercial,11,Eficiente
+129.74,false,3,Departamento,5,Eficiente
+189.96,true,5,Casa,7,Eficiente
+419.52,true,21,Local comercial,5,Eficiente
+245.95,false,5,Departamento,5,Ineficiente
+434.39,true,10,Casa,10,Moderado
+641.93,true,7,Local comercial,11,Ineficiente
+124.56,false,7,Departamento,3,Eficiente
+176.91,false,10,Casa,3,Eficiente
+526.65,true,16,Local comercial,10,Eficiente
+148.97,true,10,Departamento,1,Eficiente
+402.82,false,16,Casa,4,Moderado
+504.71,false,18,Local comercial,3,Ineficiente
+347.28,true,10,Departamento,7,Ineficiente
+354.07,false,8,Casa,10,Eficiente
+755.39,true,22,Local comercial,12,Moderado
+176.87,false,11,Departamento,6,Eficiente
+315.94,true,11,Casa,6,Moderado
+389.77,false,8,Local comercial,10,Eficiente
+301.74,false,10,Departamento,5,Ineficiente
+243.56,false,14,Casa,2,Eficiente
+429.17,true,8,Local comercial,7,Moderado
+222.95,false,5,Departamento,6,Moderado
+341.69,true,6,Casa,6,Ineficiente
+522.23,true,7,Local comercial,9,Ineficiente
+291.09,true,11,Departamento,3,Ineficiente
+477.36,true,8,Casa,9,Ineficiente
+358.07,true,8,Local comercial,6,Ineficiente
+103.72,false,3,Departamento,1,Ineficiente
+397.43,false,14,Casa,2,Ineficiente
+443.00,false,16,Local comercial,5,Eficiente
+113.59,false,9,Departamento,1,Eficiente
+528.74,true,13,Casa,8,Ineficiente
+624.98,true,15,Local comercial,6,Ineficiente
+219.89,false,9,Departamento,6,Moderado
+302.10,true,13,Casa,5,Eficiente
+405.73,false,6,Local comercial,9,Moderado
+84.50,false,6,Departamento,1,Eficiente
+290.48,false,20,Casa,3,Eficiente
+435.35,true,14,Local comercial,9,Eficiente
+218.13,false,12,Departamento,3,Moderado
+235.28,true,11,Casa,3,Eficiente
+341.32,false,22,Local comercial,3,Eficiente
+217.16,true,3,Departamento,7,Ineficiente
+266.37,true,7,Casa,5,Moderado
+582.12,true,10,Local comercial,10,Ineficiente
+350.06,false,11,Departamento,7,Ineficiente
+246.16,false,6,Casa,2,Ineficiente
+450.23,true,11,Local comercial,8,Ineficiente
+236.42,false,9,Departamento,4,Moderado
+313.32,true,12,Casa,4,Ineficiente
+563.22,true,20,Local comercial,3,Ineficiente
+188.64,false,12,Departamento,5,Eficiente
+296.42,false,15,Casa,2,Moderado
+621.66,true,23,Local comercial,3,Ineficiente
+113.73,false,8,Departamento,3,Eficiente
+150.95,false,12,Casa,2,Eficiente
+852.11,true,18,Local comercial,12,Ineficiente
+161.72,true,3,Departamento,5,Ineficiente
+474.13,true,20,Casa,8,Eficiente
+658.24,true,13,Local comercial,10,Ineficiente
+275.18,false,10,Departamento,4,Ineficiente
+242.66,false,12,Casa,4,Eficiente
+321.95,false,18,Local comercial,7,Eficiente
+177.11,false,7,Departamento,2,Ineficiente
+387.10,false,12,Casa,8,Eficiente
+544.26,true,18,Local comercial,9,Moderado
+221.99,false,9,Departamento,4,Ineficiente
+430.58,true,9,Casa,10,Ineficiente
+759.26,true,24,Local comercial,6,Ineficiente
+267.62,true,8,Departamento,4,Ineficiente
+378.12,false,16,Casa,6,Moderado
+1003.93,true,23,Local comercial,10,Ineficiente
+188.90,false,12,Departamento,4,Eficiente
+483.94,true,10,Casa,8,Ineficiente
+251.17,true,6,Local comercial,6,Eficiente
+315.78,false,12,Departamento,7,Moderado
+226.66,false,11,Casa,4,Eficiente
+593.85,true,10,Local comercial,10,Ineficiente
+328.06,true,11,Departamento,6,Ineficiente
+245.91,false,7,Casa,3,Ineficiente
+451.33,true,7,Local comercial,8,Ineficiente
+115.49,true,8,Departamento,2,Eficiente
+373.66,true,7,Casa,7,Moderado
+557.70,true,20,Local comercial,10,Eficiente
+242.39,true,4,Departamento,7,Ineficiente
+407.61,false,10,Casa,8,Ineficiente
+619.12,true,11,Local comercial,11,Ineficiente
+337.76,true,7,Departamento,6,Ineficiente
+297.64,false,9,Casa,9,Eficiente
+709.50,true,18,Local comercial,10,Ineficiente
+247.39,true,12,Departamento,6,Moderado
+597.74,false,10,Casa,9,Ineficiente
+936.86,true,24,Local comercial,8,Ineficiente
+148.07,false,4,Departamento,2,Ineficiente
+220.60,true,9,Casa,3,Eficiente
+653.42,true,16,Local comercial,7,Ineficiente
+234.06,true,8,Departamento,5,Ineficiente
+323.36,false,18,Casa,4,Eficiente
+730.25,false,14,Local comercial,11,Ineficiente
+160.06,false,3,Departamento,6,Eficiente
+568.91,false,18,Casa,7,Ineficiente
+352.37,false,20,Local comercial,4,Eficiente
+161.98,true,12,Departamento,1,Eficiente
+448.11,true,11,Casa,9,Ineficiente
+497.73,true,14,Local comercial,9,Moderado
+263.46,true,9,Departamento,4,Ineficiente
+370.01,true,13,Casa,10,Eficiente
+435.38,true,20,Local comercial,4,Eficiente
+237.14,false,11,Departamento,1,Ineficiente
+171.59,false,8,Casa,5,Eficiente
+349.72,true,24,Local comercial,6,Eficiente
+228.47,true,3,Departamento,6,Ineficiente
+329.60,true,7,Casa,4,Ineficiente
+655.54,true,20,Local comercial,8,Ineficiente
+197.88,false,3,Departamento,6,Ineficiente
+183.59,false,7,Casa,4,Eficiente
+304.12,false,19,Local comercial,6,Eficiente
+260.32,true,8,Departamento,6,Ineficiente
+428.72,false,20,Casa,4,Ineficiente
+299.74,true,7,Local comercial,10,Eficiente
+190.58,false,6,Departamento,3,Moderado
+227.06,true,11,Casa,3,Eficiente
+570.34,false,16,Local comercial,6,Ineficiente
+172.52,true,7,Departamento,5,Eficiente
+325.35,true,18,Casa,6,Eficiente
+253.99,false,6,Local comercial,7,Eficiente
+119.90,false,4,Departamento,4,Eficiente
+450.03,true,18,Casa,3,Ineficiente
+374.99,false,6,Local comercial,4,Ineficiente
+321.24,true,8,Departamento,6,Ineficiente
+454.82,true,13,Casa,7,Ineficiente
+539.03,true,17,Local comercial,10,Eficiente
+149.58,true,6,Departamento,2,Ineficiente
+565.47,true,18,Casa,9,Ineficiente
+642.56,true,18,Local comercial,10,Moderado
+261.88,true,5,Departamento,6,Ineficiente
+425.09,true,9,Casa,7,Ineficiente
+664.13,false,18,Local comercial,8,Ineficiente
+121.11,true,5,Departamento,2,Eficiente
+244.22,true,5,Casa,8,Eficiente
+472.87,true,6,Local comercial,10,Ineficiente
+205.73,false,11,Departamento,3,Moderado
+414.64,true,20,Casa,8,Eficiente
+293.45,false,7,Local comercial,8,Eficiente
+211.77,false,10,Departamento,5,Moderado
+570.34,true,20,Casa,5,Ineficiente
+458.45,true,11,Local comercial,8,Ineficiente
+138.28,false,12,Departamento,1,Eficiente
+356.17,false,16,Casa,4,Moderado
+322.13,true,6,Local comercial,10,Eficiente
+338.62,false,8,Departamento,6,Ineficiente
+520.14,true,20,Casa,6,Ineficiente
+444.50,false,12,Local comercial,5,Moderado
+270.92,true,6,Departamento,6,Ineficiente
+263.89,true,12,Casa,9,Eficiente
+597.70,false,22,Local comercial,4,Ineficiente
+226.81,true,4,Departamento,5,Ineficiente
+222.42,false,13,Casa,3,Eficiente
+308.64,false,14,Local comercial,5,Eficiente
+110.22,true,6,Departamento,2,Eficiente
+777.91,true,20,Casa,10,Ineficiente
+510.19,true,21,Local comercial,8,Eficiente
+203.67,true,6,Departamento,5,Ineficiente
+345.99,true,11,Casa,10,Eficiente
+396.24,true,18,Local comercial,9,Eficiente
+93.97,false,7,Departamento,2,Eficiente
+464.15,false,18,Casa,3,Ineficiente
+343.89,true,10,Local comercial,10,Eficiente
+196.01,true,10,Departamento,7,Eficiente
+295.96,true,13,Casa,5,Eficiente
+458.36,false,24,Local comercial,5,Eficiente
+177.76,true,8,Departamento,5,Eficiente
+574.02,false,17,Casa,10,Ineficiente
+587.32,false,18,Local comercial,5,Ineficiente
+120.96,true,7,Departamento,3,Eficiente
+138.88,true,6,Casa,4,Eficiente
+350.52,true,10,Local comercial,4,Ineficiente
+210.65,true,4,Departamento,7,Eficiente
+358.80,true,18,Casa,7,Moderado
+442.93,true,7,Local comercial,11,Moderado
+127.28,true,5,Departamento,5,Eficiente
+242.26,true,10,Casa,3,Eficiente
+241.03,true,13,Local comercial,3,Eficiente
+184.15,false,6,Departamento,4,Ineficiente
+235.91,true,9,Casa,4,Eficiente
+458.54,false,18,Local comercial,3,Moderado
+206.45,false,9,Departamento,5,Moderado
+281.36,true,11,Casa,5,Eficiente
+624.10,true,8,Local comercial,12,Ineficiente
+230.66,false,9,Departamento,2,Ineficiente
+331.19,true,14,Casa,6,Eficiente
+460.52,true,12,Local comercial,12,Eficiente
+189.76,false,7,Departamento,4,Moderado
+387.33,true,19,Casa,10,Eficiente
+482.36,true,7,Local comercial,9,Ineficiente
+175.75,true,6,Departamento,2,Ineficiente
+373.15,true,11,Casa,6,Ineficiente
+533.16,true,13,Local comercial,12,Moderado
+192.63,false,7,Departamento,1,Ineficiente
+340.27,true,11,Casa,9,Eficiente
+575.00,true,18,Local comercial,12,Moderado
+298.37,false,11,Departamento,5,Ineficiente
+158.18,true,12,Casa,3,Eficiente
+695.32,true,6,Local comercial,12,Ineficiente
+135.02,false,3,Departamento,3,Moderado
+279.99,false,10,Casa,3,Ineficiente
+584.97,false,19,Local comercial,8,Ineficiente
+227.66,false,7,Departamento,7,Eficiente
+344.52,true,13,Casa,9,Eficiente
+248.84,true,6,Local comercial,10,Eficiente
+228.70,true,6,Departamento,4,Ineficiente
+379.86,false,13,Casa,6,Moderado
+337.98,false,10,Local comercial,6,Eficiente
+154.04,false,3,Departamento,4,Moderado
+189.27,true,5,Casa,2,Ineficiente
+567.47,true,14,Local comercial,7,Ineficiente
+160.19,false,3,Departamento,6,Eficiente
+315.73,true,19,Casa,2,Moderado
+504.28,true,19,Local comercial,11,Eficiente
+105.13,false,3,Departamento,3,Eficiente
+668.51,true,20,Casa,10,Ineficiente
+722.36,true,23,Local comercial,11,Ineficiente
+164.75,false,9,Departamento,2,Moderado
+519.80,false,16,Casa,6,Ineficiente
+602.14,true,21,Local comercial,11,Moderado
+186.48,false,12,Departamento,3,Eficiente
+574.76,true,19,Casa,9,Ineficiente
+596.01,true,7,Local comercial,8,Ineficiente
+235.12,false,5,Departamento,5,Ineficiente
+384.67,true,10,Casa,4,Ineficiente
+312.09,true,18,Local comercial,4,Eficiente
+258.90,false,11,Departamento,5,Moderado
+601.35,true,13,Casa,10,Ineficiente
+672.20,false,16,Local comercial,10,Ineficiente
+268.10,false,8,Departamento,5,Ineficiente
+431.37,true,12,Casa,7,Ineficiente
+286.00,true,9,Local comercial,6,Eficiente
+321.03,false,6,Departamento,6,Ineficiente
+474.94,false,8,Casa,9,Ineficiente
+551.25,true,15,Local comercial,6,Ineficiente
+227.15,false,11,Departamento,6,Eficiente
+122.75,false,5,Casa,2,Eficiente
+216.29,false,8,Local comercial,4,Eficiente
+212.05,true,8,Departamento,6,Moderado
+372.05,true,15,Casa,8,Moderado
+462.82,true,24,Local comercial,10,Eficiente
+102.28,false,10,Departamento,1,Eficiente
+346.84,true,20,Casa,8,Eficiente
+942.68,true,24,Local comercial,12,Ineficiente
+204.01,false,3,Departamento,4,Ineficiente
+248.14,true,7,Casa,9,Eficiente
+403.33,true,9,Local comercial,10,Eficiente
+189.98,false,10,Departamento,1,Ineficiente
+254.92,true,19,Casa,5,Eficiente
+359.12,true,10,Local comercial,12,Eficiente
+220.67,false,11,Departamento,4,Moderado
+433.13,true,17,Casa,10,Eficiente
+425.71,true,9,Local comercial,11,Moderado
+115.68,false,5,Departamento,1,Moderado
+202.50,false,9,Casa,3,Eficiente
+389.76,true,18,Local comercial,5,Eficiente
+215.18,true,6,Departamento,3,Ineficiente
+577.79,true,12,Casa,9,Ineficiente
+417.85,false,9,Local comercial,5,Ineficiente
+223.65,false,12,Departamento,5,Eficiente
+389.13,true,18,Casa,2,Ineficiente
+432.99,false,23,Local comercial,4,Eficiente
+156.43,true,11,Departamento,6,Eficiente
+375.77,true,16,Casa,9,Eficiente
+317.88,false,10,Local comercial,4,Moderado
+185.91,true,6,Departamento,4,Eficiente
+546.22,false,13,Casa,9,Ineficiente
+534.95,false,24,Local comercial,9,Eficiente
+150.26,false,5,Departamento,3,Moderado
+241.44,false,16,Casa,2,Eficiente
+641.77,true,14,Local comercial,12,Ineficiente
+207.04,false,5,Departamento,3,Ineficiente
+280.99,true,11,Casa,9,Eficiente
+815.72,true,18,Local comercial,11,Ineficiente
+112.73,true,4,Departamento,2,Moderado
+277.74,true,7,Casa,9,Eficiente
+537.93,true,11,Local comercial,6,Ineficiente
+102.26,true,8,Departamento,2,Eficiente
+293.83,true,18,Casa,2,Moderado
+568.36,true,12,Local comercial,8,Ineficiente
+282.23,false,6,Departamento,6,Ineficiente
+329.31,false,18,Casa,4,Eficiente
+247.69,true,8,Local comercial,9,Eficiente
+190.97,true,4,Departamento,6,Ineficiente
+415.37,true,16,Casa,6,Ineficiente
+434.84,true,16,Local comercial,7,Eficiente
+219.15,true,7,Departamento,7,Eficiente
+331.14,true,9,Casa,9,Moderado
+410.72,true,16,Local comercial,11,Eficiente
+162.36,true,7,Departamento,3,Moderado
+369.89,false,15,Casa,7,Eficiente
+490.67,true,15,Local comercial,6,Ineficiente
+187.69,true,7,Departamento,3,Ineficiente
+298.69,false,9,Casa,6,Eficiente
+612.29,true,23,Local comercial,11,Moderado
+264.39,false,11,Departamento,2,Ineficiente
+447.59,true,12,Casa,5,Ineficiente
+451.31,true,11,Local comercial,10,Moderado
+152.46,true,7,Departamento,5,Eficiente
+410.47,false,7,Casa,6,Ineficiente
+513.45,false,18,Local comercial,3,Ineficiente
+185.42,true,10,Departamento,4,Eficiente
+328.99,false,18,Casa,5,Moderado
+623.71,true,21,Local comercial,12,Eficiente
+133.55,false,4,Departamento,2,Ineficiente
+118.75,true,6,Casa,2,Eficiente
+852.13,false,23,Local comercial,7,Ineficiente
+204.13,false,9,Departamento,2,Moderado
+269.99,false,5,Casa,3,Ineficiente
+528.37,true,15,Local comercial,9,Ineficiente
+288.07,false,12,Departamento,7,Eficiente
+270.29,false,12,Casa,4,Eficiente
+419.38,true,13,Local comercial,5,Eficiente
+191.94,false,11,Departamento,5,Eficiente
+473.95,false,13,Casa,9,Ineficiente
+570.94,true,13,Local comercial,6,Ineficiente
+155.55,false,6,Departamento,3,Ineficiente
+298.78,true,18,Casa,8,Eficiente
+309.90,true,8,Local comercial,9,Eficiente
+178.17,true,9,Departamento,7,Eficiente
+415.22,true,13,Casa,5,Ineficiente
+520.77,true,22,Local comercial,8,Moderado
+240.88,true,9,Departamento,7,Eficiente
+283.84,false,7,Casa,8,Eficiente
+561.18,true,16,Local comercial,8,Ineficiente
+267.84,true,6,Departamento,4,Ineficiente
+195.71,false,12,Casa,3,Eficiente
+606.83,true,24,Local comercial,8,Moderado
+188.86,false,10,Departamento,4,Eficiente
+287.58,false,13,Casa,7,Eficiente
+549.63,true,24,Local comercial,11,Eficiente
+103.27,false,3,Departamento,4,Eficiente
+184.32,true,10,Casa,3,Eficiente
+395.83,true,8,Local comercial,11,Eficiente
+171.00,true,9,Departamento,3,Eficiente
+369.84,true,14,Casa,4,Ineficiente
+672.65,true,7,Local comercial,12,Ineficiente
+142.35,true,5,Departamento,3,Moderado
+257.89,false,10,Casa,5,Eficiente
+334.84,true,8,Local comercial,4,Ineficiente
+209.65,false,5,Departamento,5,Moderado
+275.44,false,16,Casa,4,Eficiente
+279.90,true,6,Local comercial,8,Eficiente
+171.70,true,3,Departamento,5,Moderado
+156.65,false,10,Casa,2,Eficiente
+475.22,true,17,Local comercial,12,Eficiente
+161.10,false,5,Departamento,6,Eficiente
+160.80,false,6,Casa,3,Eficiente
+729.11,true,22,Local comercial,10,Moderado
+340.46,true,9,Departamento,5,Ineficiente
+544.05,true,16,Casa,8,Ineficiente
+636.87,true,11,Local comercial,11,Ineficiente
+185.27,false,6,Departamento,1,Ineficiente
+302.25,true,8,Casa,8,Eficiente
+479.03,true,16,Local comercial,10,Eficiente
+207.52,true,5,Departamento,4,Ineficiente
+185.71,true,9,Casa,6,Eficiente
+507.97,true,13,Local comercial,10,Moderado
+185.68,false,10,Departamento,3,Moderado
+380.28,false,6,Casa,5,Ineficiente
+629.22,false,15,Local comercial,8,Ineficiente
+183.00,false,9,Departamento,1,Ineficiente
+269.53,true,20,Casa,2,Eficiente
+397.18,false,16,Local comercial,6,Eficiente
+110.83,true,4,Departamento,2,Eficiente
+332.36,true,5,Casa,10,Eficiente
+634.26,true,20,Local comercial,9,Moderado
+258.55,false,12,Departamento,3,Ineficiente
+439.59,true,8,Casa,9,Ineficiente
+497.42,true,7,Local comercial,11,Moderado
+241.90,true,5,Departamento,7,Ineficiente
+266.89,false,13,Casa,4,Eficiente
+315.38,true,18,Local comercial,7,Eficiente
+87.46,false,3,Departamento,2,Eficiente
+500.81,true,9,Casa,8,Ineficiente
+200.10,false,12,Local comercial,3,Eficiente
+321.35,false,10,Departamento,7,Ineficiente
+332.56,false,10,Casa,9,Moderado
+887.56,true,16,Local comercial,12,Ineficiente
+270.80,true,7,Departamento,5,Ineficiente
+416.99,true,15,Casa,7,Ineficiente
+705.18,true,24,Local comercial,11,Moderado
+122.84,true,6,Departamento,2,Moderado
+553.54,true,15,Casa,10,Ineficiente
+510.99,true,18,Local comercial,3,Ineficiente
+268.62,false,4,Departamento,7,Ineficiente
+488.38,true,12,Casa,5,Ineficiente
+622.53,true,23,Local comercial,11,Moderado
+143.40,false,12,Departamento,3,Eficiente
+466.97,true,20,Casa,3,Ineficiente
+536.78,true,19,Local comercial,9,Moderado
+94.56,false,3,Departamento,3,Eficiente
+425.17,true,20,Casa,8,Moderado
+349.01,false,13,Local comercial,7,Eficiente
+241.87,false,5,Departamento,5,Ineficiente
+164.17,false,8,Casa,3,Eficiente
+954.20,true,23,Local comercial,9,Ineficiente
+76.50,false,5,Departamento,1,Eficiente
+522.09,true,14,Casa,7,Ineficiente
+701.84,true,17,Local comercial,12,Ineficiente
+116.46,false,8,Departamento,1,Eficiente
+264.96,true,6,Casa,2,Ineficiente
+467.05,false,18,Local comercial,10,Eficiente
+132.94,true,11,Departamento,1,Eficiente
+522.48,false,19,Casa,6,Ineficiente
+357.75,true,9,Local comercial,10,Eficiente
+310.35,true,9,Departamento,7,Ineficiente
+480.22,true,19,Casa,7,Ineficiente
+787.31,true,18,Local comercial,9,Ineficiente
+196.84,false,7,Departamento,6,Moderado
+254.81,false,9,Casa,2,Ineficiente
+348.15,false,10,Local comercial,4,Ineficiente
+267.25,true,7,Departamento,7,Moderado
+482.34,true,20,Casa,8,Ineficiente
+632.95,true,23,Local comercial,12,Eficiente
+220.88,false,10,Departamento,6,Moderado
+363.92,false,16,Casa,3,Ineficiente
+546.38,true,14,Local comercial,9,Moderado
+275.25,true,9,Departamento,7,Moderado
+533.65,true,15,Casa,8,Ineficiente
+466.69,false,24,Local comercial,5,Eficiente
+256.39,false,7,Departamento,4,Ineficiente
+227.79,false,9,Casa,2,Moderado
+261.06,true,14,Local comercial,6,Eficiente
+239.20,true,3,Departamento,6,Ineficiente
+446.85,false,16,Casa,7,Ineficiente
+565.33,false,22,Local comercial,6,Ineficiente
+207.49,true,11,Departamento,3,Moderado
+532.30,true,11,Casa,8,Ineficiente
+864.33,true,20,Local comercial,12,Ineficiente
+147.41,false,10,Departamento,1,Moderado
+524.54,true,7,Casa,9,Ineficiente
+510.49,false,24,Local comercial,6,Eficiente
+234.80,true,7,Departamento,3,Ineficiente
+275.97,true,13,Casa,8,Eficiente
+480.42,true,13,Local comercial,10,Moderado
+241.90,true,4,Departamento,7,Ineficiente
+439.85,false,18,Casa,2,Ineficiente
+709.59,true,15,Local comercial,12,Ineficiente
+240.35,true,6,Departamento,5,Ineficiente
+319.49,true,12,Casa,8,Eficiente
+290.75,true,12,Local comercial,3,Eficiente
+208.18,false,6,Departamento,4,Ineficiente
+245.70,true,13,Casa,4,Eficiente
+450.49,true,11,Local comercial,9,Eficiente
+200.38,true,7,Departamento,3,Ineficiente
+292.37,true,7,Casa,4,Ineficiente
+489.42,true,13,Local comercial,4,Ineficiente
+146.74,false,7,Departamento,2,Eficiente
+563.58,true,19,Casa,10,Ineficiente
+267.97,true,8,Local comercial,8,Eficiente
+273.18,false,6,Departamento,5,Ineficiente
+151.06,false,7,Casa,3,Eficiente
+781.83,true,23,Local comercial,6,Ineficiente
+199.09,false,8,Departamento,1,Ineficiente
+444.36,true,18,Casa,3,Ineficiente
+397.91,false,12,Local comercial,5,Moderado
+321.78,true,12,Departamento,6,Ineficiente
+412.17,true,12,Casa,9,Eficiente
+319.73,false,17,Local comercial,6,Eficiente
+333.65,false,12,Departamento,3,Ineficiente
+641.51,true,15,Casa,8,Ineficiente
+566.98,false,20,Local comercial,4,Moderado
+279.25,false,11,Departamento,7,Moderado
+428.64,true,15,Casa,3,Ineficiente
+449.11,false,16,Local comercial,6,Moderado
+147.62,false,3,Departamento,7,Eficiente
+225.04,true,9,Casa,6,Eficiente
+556.40,false,16,Local comercial,9,Eficiente
+120.94,true,10,Departamento,3,Eficiente
+539.51,false,14,Casa,7,Ineficiente
+694.84,true,22,Local comercial,12,Eficiente
+175.20,true,4,Departamento,3,Ineficiente
+266.41,true,10,Casa,5,Eficiente
+597.95,true,14,Local comercial,7,Ineficiente
+225.45,true,4,Departamento,7,Moderado
+562.60,true,14,Casa,10,Ineficiente
+398.23,true,7,Local comercial,7,Ineficiente
+137.63,false,7,Departamento,6,Eficiente
+215.58,false,5,Casa,3,Ineficiente
+614.62,true,18,Local comercial,11,Moderado
+182.14,false,11,Departamento,7,Eficiente
+229.90,false,8,Casa,2,Ineficiente
+373.95,true,11,Local comercial,11,Eficiente
+275.92,true,11,Departamento,3,Ineficiente
+352.96,true,11,Casa,9,Moderado
+444.57,true,18,Local comercial,6,Eficiente
+211.91,true,9,Departamento,5,Eficiente
+311.08,true,12,Casa,3,Ineficiente
+351.20,false,21,Local comercial,3,Eficiente
+280.66,false,7,Departamento,6,Ineficiente
+239.33,false,8,Casa,5,Eficiente
+285.17,true,13,Local comercial,3,Moderado
+184.49,false,6,Departamento,3,Ineficiente
+149.39,false,8,Casa,2,Eficiente
+269.74,true,10,Local comercial,5,Eficiente
+177.08,false,8,Departamento,3,Moderado
+429.55,true,13,Casa,9,Ineficiente
+494.08,true,12,Local comercial,9,Ineficiente
+193.37,true,6,Departamento,4,Moderado
+183.98,false,13,Casa,2,Eficiente
+382.59,true,7,Local comercial,10,Moderado
+136.55,false,7,Departamento,2,Moderado
+241.68,true,5,Casa,9,Eficiente
+578.10,true,20,Local comercial,8,Moderado
+225.01,true,7,Departamento,7,Eficiente
+304.73,true,20,Casa,5,Eficiente
+640.23,true,13,Local comercial,10,Ineficiente
+268.07,false,11,Departamento,6,Ineficiente
+335.34,false,13,Casa,3,Moderado
+616.07,false,15,Local comercial,9,Ineficiente
+94.26,false,4,Departamento,2,Eficiente
+448.80,true,10,Casa,9,Ineficiente
+377.18,true,16,Local comercial,11,Eficiente
+181.07,false,6,Departamento,2,Ineficiente
+492.19,true,18,Casa,6,Moderado
+456.97,true,18,Local comercial,12,Eficiente
+227.03,false,10,Departamento,5,Eficiente
+451.73,true,15,Casa,7,Moderado
+393.13,true,21,Local comercial,6,Eficiente
+97.55,false,4,Departamento,1,Eficiente
+344.66,true,6,Casa,5,Ineficiente
+365.17,true,8,Local comercial,4,Moderado
+111.98,true,5,Departamento,2,Eficiente
+293.23,false,6,Casa,6,Moderado
+455.06,true,14,Local comercial,12,Eficiente
+139.59,false,6,Departamento,5,Eficiente
+288.87,false,12,Casa,2,Moderado
+592.30,true,6,Local comercial,10,Ineficiente
+117.77,false,8,Departamento,1,Eficiente
+389.22,false,13,Casa,2,Ineficiente
+687.15,true,20,Local comercial,11,Ineficiente
+130.80,true,12,Departamento,1,Eficiente
+200.71,true,10,Casa,5,Eficiente
+259.94,false,12,Local comercial,6,Eficiente
+116.62,true,10,Departamento,2,Eficiente
+465.18,true,11,Casa,7,Ineficiente
+553.46,true,19,Local comercial,5,Ineficiente
+127.53,false,10,Departamento,4,Eficiente
+241.24,false,10,Casa,8,Eficiente
+232.94,true,8,Local comercial,5,Eficiente
+159.65,true,5,Departamento,3,Moderado
+532.16,false,15,Casa,9,Moderado
+620.03,true,24,Local comercial,6,Moderado
+146.11,false,10,Departamento,3,Eficiente
+278.11,false,5,Casa,5,Ineficiente
+601.11,true,20,Local comercial,4,Ineficiente
+130.45,false,5,Departamento,1,Moderado
+420.06,true,8,Casa,10,Ineficiente
+361.52,false,10,Local comercial,3,Ineficiente
+146.84,false,5,Departamento,2,Moderado
+241.14,true,7,Casa,5,Eficiente
+503.52,false,23,Local comercial,4,Moderado
+148.48,false,5,Departamento,1,Ineficiente
+310.14,true,9,Casa,5,Moderado
+529.75,false,20,Local comercial,4,Moderado
+285.93,false,8,Departamento,4,Ineficiente
+393.49,false,15,Casa,2,Ineficiente
+287.38,false,6,Local comercial,3,Ineficiente
+193.66,false,12,Departamento,1,Moderado
+457.57,true,8,Casa,9,Ineficiente
+705.95,true,7,Local comercial,12,Ineficiente
+229.56,true,8,Departamento,4,Ineficiente
+348.78,false,14,Casa,6,Moderado
+530.69,true,10,Local comercial,12,Moderado
+154.60,true,10,Departamento,5,Eficiente
+431.98,true,14,Casa,10,Eficiente
+297.32,false,21,Local comercial,3,Eficiente
+251.48,false,12,Departamento,1,Ineficiente
+369.73,true,17,Casa,7,Eficiente
+472.14,true,22,Local comercial,7,Eficiente
+93.24,false,4,Departamento,2,Eficiente
+352.00,true,12,Casa,7,Eficiente
+602.61,true,11,Local comercial,12,Moderado
+124.15,true,3,Departamento,6,Eficiente
+641.55,true,18,Casa,10,Ineficiente
+650.69,true,6,Local comercial,12,Ineficiente
+138.71,false,11,Departamento,2,Eficiente
+260.02,true,6,Casa,3,Ineficiente
+430.83,true,9,Local comercial,11,Eficiente
+288.24,true,7,Departamento,7,Ineficiente
+450.18,true,20,Casa,5,Ineficiente
+382.48,true,12,Local comercial,11,Eficiente
+167.43,false,5,Departamento,6,Moderado
+382.68,true,14,Casa,4,Ineficiente
+382.47,true,15,Local comercial,9,Eficiente
+267.64,true,9,Departamento,7,Ineficiente
+458.15,false,18,Casa,5,Ineficiente
+357.00,true,8,Local comercial,10,Moderado
+178.60,false,9,Departamento,2,Eficiente
+223.75,false,14,Casa,2,Eficiente
+475.17,true,17,Local comercial,8,Eficiente
+155.70,false,3,Departamento,6,Eficiente
+459.63,true,13,Casa,6,Ineficiente
+314.44,true,22,Local comercial,3,Eficiente
+148.47,true,6,Departamento,5,Eficiente
+428.48,true,13,Casa,7,Moderado
+402.27,false,7,Local comercial,8,Ineficiente
+136.13,false,7,Departamento,2,Eficiente
+405.87,true,16,Casa,5,Moderado
+295.90,true,9,Local comercial,9,Eficiente
+112.18,false,4,Departamento,1,Moderado
+434.90,true,19,Casa,3,Ineficiente
+459.17,true,13,Local comercial,12,Eficiente
+208.21,false,6,Departamento,2,Ineficiente
+189.60,true,6,Casa,8,Eficiente
+596.82,true,8,Local comercial,12,Ineficiente
+195.83,false,8,Departamento,4,Moderado
+731.93,true,18,Casa,10,Ineficiente
+455.08,false,6,Local comercial,5,Ineficiente
+148.42,false,3,Departamento,5,Moderado
+337.01,false,9,Casa,10,Eficiente
+847.62,true,21,Local comercial,10,Ineficiente
+274.00,true,12,Departamento,1,Ineficiente
+349.67,true,11,Casa,8,Eficiente
+371.77,false,7,Local comercial,4,Ineficiente
+188.15,true,11,Departamento,6,Eficiente
+337.23,false,14,Casa,5,Moderado
+471.37,true,6,Local comercial,12,Moderado
+155.02,true,5,Departamento,7,Eficiente
+216.59,false,9,Casa,3,Eficiente
+281.43,false,19,Local comercial,4,Eficiente
+208.19,false,7,Departamento,2,Ineficiente
+314.44,true,6,Casa,7,Ineficiente
+691.06,true,13,Local comercial,10,Ineficiente
+173.67,true,3,Departamento,5,Ineficiente
+489.52,false,18,Casa,2,Ineficiente
+407.79,true,7,Local comercial,11,Moderado
+133.42,true,12,Departamento,1,Eficiente
+426.08,false,9,Casa,9,Ineficiente
+410.76,true,9,Local comercial,5,Ineficiente
+149.94,true,8,Departamento,1,Moderado
+368.29,false,18,Casa,3,Moderado
+508.91,true,23,Local comercial,5,Moderado
+139.13,true,7,Departamento,3,Eficiente
+685.64,false,14,Casa,10,Ineficiente
+540.02,true,12,Local comercial,8,Ineficiente
+153.03,true,11,Departamento,6,Eficiente
+264.86,true,12,Casa,7,Eficiente
+663.31,true,17,Local comercial,10,Moderado
+203.09,false,3,Departamento,5,Moderado
+395.32,false,7,Casa,6,Ineficiente
+558.97,true,20,Local comercial,7,Moderado
+306.48,true,12,Departamento,6,Ineficiente
+450.93,true,17,Casa,6,Moderado
+462.48,true,20,Local comercial,4,Moderado
+235.15,false,8,Departamento,5,Moderado
+190.39,true,9,Casa,7,Eficiente
+815.71,true,22,Local comercial,7,Ineficiente
+160.74,false,6,Departamento,2,Ineficiente
+424.16,true,12,Casa,6,Ineficiente
+487.63,true,18,Local comercial,12,Eficiente
+303.42,false,12,Departamento,6,Moderado
+506.82,false,17,Casa,3,Ineficiente
+389.13,true,6,Local comercial,10,Eficiente
+202.06,true,6,Departamento,5,Ineficiente
+437.37,true,16,Casa,5,Ineficiente
+263.43,true,6,Local comercial,7,Eficiente
+359.33,false,9,Departamento,6,Ineficiente
+570.02,false,18,Casa,7,Ineficiente
+508.41,true,10,Local comercial,9,Moderado
+190.79,true,5,Departamento,4,Ineficiente
+300.45,true,17,Casa,8,Eficiente
+320.13,true,12,Local comercial,3,Moderado
+206.33,false,5,Departamento,7,Eficiente
+430.07,false,15,Casa,3,Ineficiente
+697.90,true,18,Local comercial,11,Ineficiente
+289.03,true,7,Departamento,7,Ineficiente
+151.04,true,5,Casa,4,Eficiente
+783.89,true,22,Local comercial,9,Ineficiente
+143.85,false,4,Departamento,1,Ineficiente
+356.73,false,11,Casa,3,Ineficiente
+409.35,false,16,Local comercial,3,Eficiente
+131.58,true,3,Departamento,5,Eficiente
+372.17,false,7,Casa,7,Ineficiente
+546.32,true,22,Local comercial,6,Moderado
+188.06,false,9,Departamento,6,Eficiente
+388.66,false,13,Casa,6,Moderado
+610.17,false,15,Local comercial,9,Ineficiente
+204.30,true,5,Departamento,6,Moderado
+285.35,false,9,Casa,4,Ineficiente
+979.49,true,21,Local comercial,10,Ineficiente
