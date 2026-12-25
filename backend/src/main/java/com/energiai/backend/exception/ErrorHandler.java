@@ -8,6 +8,7 @@ import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.method.annotation.MethodArgumentTypeMismatchException;
 
 import java.util.List;
 
@@ -57,8 +58,25 @@ public class ErrorHandler {
         return buildResponse(HttpStatus.SERVICE_UNAVAILABLE, ex.getMessage());
     }
 
+    @ExceptionHandler(MethodArgumentTypeMismatchException.class)
+    public ResponseEntity<ErrorResponse> handleTypeMismatch(MethodArgumentTypeMismatchException ex) {
+        return buildResponse(HttpStatus.BAD_REQUEST, "El valor de '" + ex.getName() + "' no es válido");
+    }
+
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ErrorResponse> handleInternalError(Exception ex) {
+        // Spring's own web errors (unknown route, wrong method...) already carry their status.
+        if (ex instanceof org.springframework.web.ErrorResponse webError) {
+            HttpStatus status = HttpStatus.valueOf(webError.getStatusCode().value());
+            String message = switch (status) {
+                case NOT_FOUND -> "Ruta no encontrada";
+                case METHOD_NOT_ALLOWED -> "Método no permitido para esta ruta";
+                case UNSUPPORTED_MEDIA_TYPE -> "Envía el cuerpo como application/json";
+                default -> "La solicitud no es válida";
+            };
+            return ResponseEntity.status(status).headers(webError.getHeaders())
+                    .body(new ErrorResponse(status.value(), status.getReasonPhrase(), message));
+        }
         return buildResponse(HttpStatus.INTERNAL_SERVER_ERROR, "Error interno del servidor");
     }
 
