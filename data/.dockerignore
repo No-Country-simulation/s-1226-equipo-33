@@ -1,0 +1,6 @@
+artefactos/
+crudos/
+__pycache__/
+.venv/
+*.ipynb
+*.md
