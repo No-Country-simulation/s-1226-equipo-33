@@ -56,10 +56,6 @@ export function getCategoryColor(category: string): string {
   }
 }
 
-export function calculatePercentage(value: number): string {
-  return `${Math.round(value * 100)}%`;
-}
-
 export function debounce<T extends (...args: unknown[]) => unknown>(
   fn: T,
   delay: number

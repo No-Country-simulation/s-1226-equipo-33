@@ -203,7 +203,6 @@ export function HistoryPage() {
                   <th className="px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider">Categoría</th>
                   <th className="px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider">Consumo (kWh)</th>
                   <th className="px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider">Costo estimado</th>
-                  <th className="px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider">Confianza</th>
                   <th className="px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wider">Acciones</th>
                 </tr>
               </thead>
@@ -221,9 +220,6 @@ export function HistoryPage() {
                     </td>
                     <td className="px-4 py-4 text-sm text-gray-900 font-medium">
                       {formatCurrency(analysis.costo_estimado_mensual)}
-                    </td>
-                    <td className="px-4 py-4 text-sm text-gray-600">
-                      {Math.round(analysis.probabilidad * 100)}%
                     </td>
                     <td className="px-4 py-4">
                       <div className="flex items-center gap-2">

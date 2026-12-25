@@ -5,7 +5,7 @@ import { Button } from '../components/ui/Button';
 import { Badge } from '../components/ui/Badge';
 import { Icon } from '../components/ui/Icon';
 import { CATEGORY_CONFIG, REFERENCE_RATE } from '../constants';
-import { formatCurrency, formatDate, calculatePercentage } from '../utils/helpers';
+import { formatCurrency, formatDate } from '../utils/helpers';
 import { cn } from '../utils/helpers';
 import type { AnalysisDraft, EnergyAnalysisResponse } from '../types';
 import { api } from '../services/api';
@@ -91,7 +91,6 @@ function ResultDetail({ id, draft, initialSaveError }: {
   }
   
   const config = CATEGORY_CONFIG[analysis.categoria as keyof typeof CATEGORY_CONFIG];
-  const probabilityPercent = calculatePercentage(analysis.probabilidad);
   const nationalAvgKwh = 350;
   const diffFromAvg = analysis.consumo_kwh - nationalAvgKwh;
   const potentialMonthlySaving = Math.round(analysis.consumo_kwh * 0.15) * REFERENCE_RATE;
@@ -132,16 +131,18 @@ function ResultDetail({ id, draft, initialSaveError }: {
                 Perfil: <span className={config.textClass}>{analysis.categoria}</span>
               </h2>
               <p className="mt-1 text-gray-600">{config.description}</p>
+              {analysis.probabilidad < 0.6 && (
+                <p className="mt-2 text-sm text-gray-600">
+                  Tu caso está cerca del límite entre categorías. Tómalo como una orientación.
+                </p>
+              )}
             </div>
           </div>
           
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-current/20">
             <div>
-              <p className="text-sm text-gray-500">Confianza del modelo</p>
-              <p className="text-3xl font-bold text-gray-900">{probabilityPercent}</p>
-              <p className="text-sm text-gray-500 mt-1">
-                Probabilidad de {analysis.probabilidad >= 0.8 ? 'alta' : analysis.probabilidad >= 0.6 ? 'media' : 'baja'} fiabilidad
-              </p>
+              <p className="text-sm text-gray-500">Consumo mensual</p>
+              <p className="text-3xl font-bold text-gray-900">{analysis.consumo_kwh.toLocaleString('es-AR')} kWh</p>
             </div>
             <div>
               <p className="text-sm text-gray-500">Costo mensual estimado</p>
@@ -215,8 +216,7 @@ function ResultDetail({ id, draft, initialSaveError }: {
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-3 text-sm text-gray-600">
-          <p><strong>Categoría:</strong> Se clasifica según tu consumo mensual, uso en horario pico (18-22hs), cantidad de equipos, horas de alto consumo y tipo de inmueble.</p>
-          <p><strong>Probabilidad:</strong> Confianza del modelo en la clasificación (0-100%).</p>
+          <p><strong>Categoría:</strong> Se clasifica según tu consumo mensual, uso en horario pico (18:00–23:00), cantidad de equipos, horas de alto consumo y tipo de inmueble.</p>
           <p><strong>Costo estimado:</strong> Consumo (kWh) × {formatCurrency(REFERENCE_RATE)}/kWh. Tu factura real puede variar según tu distribuidora, subsidios, impuestos y cargos fijos.</p>
           <p><strong>Recomendaciones:</strong> Generadas con criterios prácticos de eficiencia energética residencial y comercial.</p>
         </CardContent>
