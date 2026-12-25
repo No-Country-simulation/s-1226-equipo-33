@@ -42,6 +42,15 @@ public class AnalysisService {
 
     @Transactional
     public AnalysisResponse analyze(Long userId, AnalysisRequest request) {
+        return new AnalysisResponse(analysisRepository.save(calculate(userId, request)));
+    }
+
+    @Transactional(readOnly = true)
+    public AnalysisResponse preview(AnalysisRequest request) {
+        return new AnalysisResponse(calculate(null, request));
+    }
+
+    private Analysis calculate(Long userId, AnalysisRequest request) {
         BigDecimal hoursInPeak = null;
         boolean peakHoursUsage = request.usoHorarioPico();
 
@@ -65,7 +74,7 @@ public class AnalysisService {
                 .multiply(kwhRate)
                 .setScale(2, RoundingMode.HALF_UP);
 
-        Analysis analysis = new Analysis(
+        return new Analysis(
                 userId,
                 request.consumoKwh(),
                 peakHoursUsage,
@@ -82,8 +91,6 @@ public class AnalysisService {
                 LocalDateTime.now(TIME_ZONE).withNano(0),
                 recommendations
         );
-
-        return new AnalysisResponse(analysisRepository.save(analysis));
     }
 
     @Transactional(readOnly = true)
