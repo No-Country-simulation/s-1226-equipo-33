@@ -1,6 +1,6 @@
 import type { EnergyAnalysisRequest, EnergyAnalysisResponse, CSVRow, CSVProcessResult } from '../types';
 import { api } from './api';
-import { REFERENCE_RATE } from '../constants';
+import { PROPERTY_TYPES, REFERENCE_RATE } from '../constants';
 
 export function parseCSV(csvText: string): CSVRow[] {
   const lines = csvText.trim().split('\n');
@@ -30,9 +30,10 @@ export function parseCSV(csvText: string): CSVRow[] {
 export function validateCSVRow(row: CSVRow): { valid: boolean; errors: string[]; request?: EnergyAnalysisRequest } {
   const errors: string[] = [];
   
-  const consumo_kwh = parseFloat(row.consumo_kwh);
-  if (isNaN(consumo_kwh) || consumo_kwh <= 0) {
-    errors.push('consumo_kwh debe ser un número mayor que 0');
+  const consumo_kwh = Number(row.consumo_kwh);
+  if (!Number.isFinite(consumo_kwh) || consumo_kwh <= 0 || consumo_kwh > 99_999_999.99 ||
+      Math.abs(consumo_kwh * 100 - Math.round(consumo_kwh * 100)) > 1e-5) {
+    errors.push('consumo_kwh debe ser positivo, con hasta ocho enteros y dos decimales');
   }
   
   const uso_horario_pico = row.uso_horario_pico.toLowerCase();
@@ -40,8 +41,8 @@ export function validateCSVRow(row: CSVRow): { valid: boolean; errors: string[];
     errors.push('uso_horario_pico debe ser true/false, sí/no, o 1/0');
   }
   
-  const cantidad_equipos = parseInt(row.cantidad_equipos, 10);
-  if (isNaN(cantidad_equipos) || cantidad_equipos < 0) {
+  const cantidad_equipos = Number(row.cantidad_equipos);
+  if (!row.cantidad_equipos || !Number.isInteger(cantidad_equipos) || cantidad_equipos < 0 || cantidad_equipos > 2_147_483_647) {
     errors.push('cantidad_equipos debe ser un entero >= 0');
   }
   
@@ -50,9 +51,9 @@ export function validateCSVRow(row: CSVRow): { valid: boolean; errors: string[];
     errors.push('tipo_inmueble debe ser: Casa, Departamento o Local comercial');
   }
   
-  const horas_alto_consumo = parseFloat(row.horas_alto_consumo);
-  if (isNaN(horas_alto_consumo) || horas_alto_consumo < 0 || horas_alto_consumo > 24) {
-    errors.push('horas_alto_consumo debe ser un número entre 0 y 24');
+  const horas_alto_consumo = Number(row.horas_alto_consumo);
+  if (!row.horas_alto_consumo || !Number.isInteger(horas_alto_consumo) || horas_alto_consumo < 0 || horas_alto_consumo > 24) {
+    errors.push('horas_alto_consumo debe ser un entero entre 0 y 24');
   }
   
   if (errors.length > 0) {
