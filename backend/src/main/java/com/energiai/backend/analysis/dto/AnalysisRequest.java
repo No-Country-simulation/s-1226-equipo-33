@@ -8,6 +8,7 @@ import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.PositiveOrZero;
 import jakarta.validation.constraints.Size;
 
@@ -31,7 +32,9 @@ public record AnalysisRequest(
 
         @JsonProperty("tipo_inmueble")
         @Schema(example = "Casa")
-        @NotBlank @Size(max = 30)
+        @NotBlank
+        @Pattern(regexp = "\\s*(Casa|Departamento|Local comercial)\\s*",
+                message = "debe ser Casa, Departamento o Local comercial")
         String tipoInmueble,
 
         @JsonProperty("horas_alto_consumo")
