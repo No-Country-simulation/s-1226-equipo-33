@@ -56,14 +56,7 @@ export function useEnergyForm(initialData?: Partial<EnergyAnalysisRequest>) {
   }, [formData]);
   
   const validateAll = useCallback((): boolean => {
-    const requestData: EnergyAnalysisRequest = {
-      consumo_kwh: Number(formData.consumo_kwh),
-      uso_horario_pico: formData.uso_horario_pico,
-      cantidad_equipos: Number(formData.cantidad_equipos),
-      tipo_inmueble: formData.tipo_inmueble as EnergyAnalysisRequest['tipo_inmueble'],
-      horas_alto_consumo: Number(formData.horas_alto_consumo),
-    };
-    const newErrors = validateForm(requestData);
+    const newErrors = validateForm(formData);
     setErrors(newErrors);
     setTouched({
       consumo_kwh: true,

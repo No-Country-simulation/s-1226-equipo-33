@@ -1,3 +1,4 @@
+import { PROPERTY_TYPES } from '../constants';
 import type { EnergyAnalysisRequest, ValidationErrors } from '../types';
 
 export function validateField(
@@ -12,6 +13,9 @@ export function validateField(
       }
       if (isNaN(num) || num <= 0) {
         return 'El consumo debe ser un número mayor que 0';
+      }
+      if (Math.abs(num * 100 - Math.round(num * 100)) > 1e-7) {
+        return 'Usa como máximo dos decimales';
       }
       if (num > 10000) {
         return 'El consumo parece demasiado alto (máx. 10000 kWh)';
@@ -47,8 +51,7 @@ export function validateField(
       if (!value || value === '') {
         return 'Selecciona un tipo de inmueble';
       }
-      const validTypes = ['Casa', 'Departamento', 'PH', 'Local comercial'];
-      if (!validTypes.includes(value as string)) {
+      if (!PROPERTY_TYPES.some(type => type.value === value)) {
         return 'Tipo de inmueble no válido';
       }
       return null;
@@ -59,8 +62,8 @@ export function validateField(
       if (value === '' || value === null || value === undefined) {
         return 'Las horas de alto consumo son obligatorias';
       }
-      if (isNaN(num) || num < 0 || num > 24) {
-        return 'Debe ser un número entre 0 y 24';
+      if (!Number.isInteger(num) || num < 0 || num > 24) {
+        return 'Debe ser un número entero entre 0 y 24';
       }
       return null;
     }
@@ -70,7 +73,7 @@ export function validateField(
   }
 }
 
-export function validateForm(data: EnergyAnalysisRequest): ValidationErrors {
+export function validateForm(data: Record<keyof EnergyAnalysisRequest, unknown>): ValidationErrors {
   const errors: ValidationErrors = {};
   
   (Object.keys(data) as Array<keyof EnergyAnalysisRequest>).forEach(key => {
